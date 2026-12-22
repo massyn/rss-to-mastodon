@@ -32,7 +32,7 @@ class FeedItem:
     
     def __post_init__(self):
         if not self.content_hash:
-            self.content_hash = hashlib.md5(f"{self.link}{self.title}".encode()).hexdigest()
+            self.content_hash = hashlib.sha256(f"{self.link}{self.title}".encode()).hexdigest()
 
 class RSSReader:
     def __init__(self, max_retries: int = 3, retry_delay: int = 5):
