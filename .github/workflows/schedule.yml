@@ -43,10 +43,13 @@ jobs:
     needs: build
     runs-on: ubuntu-latest
     steps:
-      - name: Send Slack Failure Notification
-        uses: rtCamp/action-slack-notify@v2
+      - name: Notify ntfy (failure)
         env:
-          SLACK_WEBHOOK: ${{ secrets.SLACK_WEBHOOK_URL }}
-          SLACK_MESSAGE: "🚨 *Build Failed!* ❌\n*Repo:* ${{ github.repository }}\n*Branch:* ${{ github.ref }}\n*Commit:* ${{ github.sha }}"
-          SLACK_COLOR: "#FF0000"
-    
+          NTFY_BUILD: ${{ secrets.NTFY_BUILD }}
+        run: |
+          curl -fsS --max-time 20 \
+            -H "Title: rss-to-mastodon" \
+            -H "Priority: high" \
+            -H "Tags: rotating_light" \
+            -d "Run failed: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}" \
+            "https://ntfy.sh/${NTFY_BUILD:?secret is not set}"
