@@ -1,0 +1,7 @@
+pyyaml
+dateparser
+feedparser
+Mastodon.py
+urllib3>=2.8.1  # not directly required, pinned by Snyk to avoid a vulnerability
+python-dotenv
+idna>=3.22 # not directly required, pinned by Snyk to avoid a vulnerability
