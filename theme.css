@@ -1,0 +1,244 @@
+/* massyn.net theme. Load after Bootstrap 5.3; pages set data-bs-theme="dark" on <html>.
+   Copied from https://github.com/massyn/style - see README.md there for how to use it. */
+
+/* Dark navy theme (pages set data-bs-theme="dark"): the blue gradient navbar over a navy page, with
+   lighter navy cards and panels, so pictures stand out. */
+:root,
+[data-bs-theme="dark"] {
+  --primary-color: #0d3b66;
+  --secondary-color: #1e5f99;
+  --accent-color: #2980b9;
+  --page-colour: #0b1626;
+  --surface-colour: #13233a;
+  --line-colour: #253a59;
+  --soft-colour: #8fb8e8; /* blue that reads on the navy: links, outlines, icons */
+  --wash-colour: rgba(143, 184, 232, 0.12);
+
+  --bs-body-bg: var(--page-colour);
+  --bs-body-bg-rgb: 11, 22, 38;
+  --bs-body-color: #e8eef6;
+  --bs-body-color-rgb: 232, 238, 246;
+  --bs-secondary-color: #8fa3bd;
+  --bs-secondary-bg: var(--surface-colour);
+  --bs-tertiary-bg: var(--surface-colour);
+  --bs-border-color: var(--line-colour);
+  --bs-link-color: var(--soft-colour);
+  --bs-link-color-rgb: 143, 184, 232;
+  --bs-link-hover-color: #c3daf5;
+  --bs-link-hover-color-rgb: 195, 218, 245;
+}
+
+body {
+  min-height: 100vh;
+}
+
+.navbar {
+  background: linear-gradient(135deg, var(--primary-color) 0%, var(--secondary-color) 100%);
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.15);
+}
+.navbar-brand { font-weight: 600; font-size: 1.5rem; }
+
+.card {
+  border: none;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.35);
+  background-color: var(--surface-colour);
+}
+
+.offcanvas,
+.offcanvas-lg { --bs-offcanvas-bg: var(--surface-colour); }
+
+.list-group {
+  --bs-list-group-bg: var(--surface-colour);
+  --bs-list-group-action-hover-bg: var(--wash-colour);
+  --bs-list-group-active-bg: var(--secondary-color);
+  --bs-list-group-active-border-color: var(--secondary-color);
+}
+
+.btn-primary {
+  --bs-btn-color: #fff;
+  --bs-btn-hover-color: #fff;
+  --bs-btn-active-color: #fff;
+  --bs-btn-disabled-color: #fff;
+  background: linear-gradient(135deg, var(--secondary-color) 0%, var(--accent-color) 100%);
+  border: none;
+}
+.btn-primary:hover,
+.btn-primary:active,
+.btn-primary:focus-visible {
+  color: #fff;
+  background: linear-gradient(135deg, var(--accent-color) 0%, var(--secondary-color) 100%);
+  box-shadow: 0 4px 8px rgba(13, 59, 102, 0.3);
+}
+
+.btn-outline-secondary {
+  --bs-btn-color: var(--soft-colour);
+  --bs-btn-border-color: var(--secondary-color);
+  --bs-btn-hover-color: #fff;
+  --bs-btn-hover-bg: var(--secondary-color);
+  --bs-btn-hover-border-color: var(--secondary-color);
+  --bs-btn-active-color: #fff;
+  --bs-btn-active-bg: var(--accent-color);
+  --bs-btn-active-border-color: var(--accent-color);
+  --bs-btn-disabled-color: var(--soft-colour);
+  --bs-btn-disabled-border-color: var(--secondary-color);
+}
+
+.pagination {
+  --bs-pagination-bg: var(--surface-colour);
+  --bs-pagination-disabled-bg: var(--surface-colour);
+  --bs-pagination-hover-bg: var(--line-colour);
+  --bs-pagination-color: var(--soft-colour);
+  --bs-pagination-hover-color: #fff;
+  --bs-pagination-focus-color: #fff;
+  --bs-pagination-active-bg: var(--secondary-color);
+  --bs-pagination-active-border-color: var(--secondary-color);
+}
+
+.form-control:focus,
+.form-select:focus {
+  border-color: var(--accent-color);
+  box-shadow: 0 0 0 0.25rem rgba(41, 128, 185, 0.25);
+}
+
+body {
+  padding-left: env(safe-area-inset-left);
+  padding-right: env(safe-area-inset-right);
+  padding-bottom: env(safe-area-inset-bottom);
+  -webkit-tap-highlight-color: transparent;
+}
+
+.navbar { padding-top: max(0.5rem, env(safe-area-inset-top)); }
+.search-form { max-width: 36rem; margin-left: auto; }
+.search-form .form-control { font-size: 16px; } /* 16px stops iOS zooming into the field */
+
+/* Small print, one-line names and headings of filter groups. */
+.x-small { font-size: 0.75rem; }
+.min-w-0 { min-width: 0; }
+.tile-name {
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.filter-heading {
+  font-size: 0.75rem;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  color: var(--bs-secondary-color);
+}
+
+.page-link { min-width: 44px; text-align: center; }
+
+/* Picture tiles and the badge over a still of something that moves. */
+.tile { overflow: hidden; transition: transform 0.2s, box-shadow 0.2s; }
+.tile:hover { transform: translateY(-2px); box-shadow: 0 4px 12px rgba(0, 0, 0, 0.5); }
+.tile:active { transform: scale(0.97); }
+.tile-badge {
+  position: absolute;
+  font-size: 2.5rem;
+  color: rgba(255, 255, 255, 0.85);
+  text-shadow: 0 0 8px rgba(0, 0, 0, 0.6);
+}
+
+/* Ratings: one colour per level, shared by the buttons and the tile marker. */
+.rating-1 { --rating-colour: #e5484d; }
+.rating-2 { --rating-colour: #f08c3a; }
+.rating-3 { --rating-colour: #8b949e; }
+.rating-4 { --rating-colour: #46b36b; }
+.rating-5 { --rating-colour: #ff6b9a; }
+
+.rating { display: flex; gap: 0.25rem; }
+.rating-btn {
+  min-width: 44px;
+  min-height: 44px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.35rem;
+  color: var(--bs-secondary-color);
+}
+.rating-btn i { font-size: 1.4rem; }
+.rating-btn[aria-pressed="true"] { color: var(--rating-colour); background: var(--wash-colour); }
+
+/* Tags are solid teal pills with a # in front, so they read as tags and not as buttons or fields.
+   A tag that is in the current filter turns amber. */
+:root {
+  --tag-colour: #0f766e;
+  --tag-active: #f59e0b;
+}
+
+.tag-bar { max-width: 36rem; }
+.tag-input {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.35rem;
+  padding: 0.25rem 0.5rem;
+  cursor: text;
+}
+.tag-input:focus-within {
+  border-color: var(--tag-colour);
+  box-shadow: 0 0 0 0.25rem rgba(15, 118, 110, 0.25);
+}
+.tag-input-field {
+  flex: 1 1 8rem;
+  min-width: 6rem;
+  min-height: 1.75rem;
+  border: 0;
+  outline: 0;
+  padding: 0;
+  background: transparent;
+  color: inherit;
+  font-size: 1rem; /* 16px or more stops iPad Safari zooming in on focus */
+}
+.tag-pill {
+  display: inline-flex;
+  align-items: center;
+  padding: 0 0.15rem 0 0.65rem;
+  border: 1px solid var(--tag-colour);
+  border-radius: 999px;
+  background: var(--tag-colour);
+  color: #fff;
+  font-size: 0.9rem;
+  font-weight: 500;
+}
+.tag-pill::before { content: "#"; opacity: 0.65; margin-right: 0.1rem; }
+.tag-label {
+  border: 0;
+  background: transparent;
+  color: inherit;
+  padding: 0.25rem 0;
+  min-height: 1.75rem;
+  font: inherit;
+}
+.tag-remove {
+  border: 0;
+  background: transparent;
+  color: rgba(255, 255, 255, 0.7);
+  font-size: 1.15rem;
+  line-height: 1;
+  padding: 0 0.4rem;
+  min-width: 1.75rem;
+  min-height: 1.75rem;
+}
+.tag-remove:hover { color: #fff; }
+.tag-pill.is-fixed { padding-right: 0.65rem; opacity: 0.85; }
+.tag-pill.is-active { background: var(--tag-active); border-color: var(--tag-active); color: #1f2937; }
+.tag-pill.is-active .tag-remove { color: rgba(31, 41, 55, 0.7); }
+.tag-pill.is-active .tag-remove:hover { color: #000; }
+.tag-bar .form-control { font-size: 1rem; }
+
+/* Choice chips: picking tags to navigate by. */
+.choice-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  min-height: 44px;
+  padding: 0 0.9rem;
+  border: 1px solid var(--tag-colour);
+  border-radius: 999px;
+  background: transparent;
+  color: inherit;
+}
+.choice-chip.is-selected { background: var(--tag-colour); color: #fff; }
+.choice-count { color: var(--bs-secondary-color); font-size: 0.8rem; }
