@@ -166,8 +166,10 @@ class MessageFormatter:
             msg += f"{emoji} {item.feed_title}: {item.title}\n   {item.link}\n\n"
             
         msg += "#InfoSec #SecurityNews"
-        
-        return self._truncate_text(msg, self.max_length)
+
+        # Reserve room for the link, so a long digest only loses items
+        footer = "\n\n📰 Archive: https://massyn.github.io/rss-to-mastodon/"
+        return self._truncate_text(msg, self.max_length - len(footer)) + footer
         
     def _get_feed_emoji(self, feed_title: str) -> str:
         feed_title_lower = feed_title.lower()

@@ -37,7 +37,7 @@ article {{ overflow-wrap: anywhere; }}
 </div>
 </nav>
 <main class="container feed py-3">
-<p class="text-body-secondary">Everything posted to <a href="https://infosec.exchange/@securityuser">@securityuser</a>. Times are UTC.</p>
+<p class="text-body-secondary">Everything posted to <a rel="me" href="https://infosec.exchange/@securityfeed">Mastodon</a>. Times are UTC.</p>
 <div class="months d-flex flex-wrap gap-2">{nav}</div>
 {body}
 </main>
