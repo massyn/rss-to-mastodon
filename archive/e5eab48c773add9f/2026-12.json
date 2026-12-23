@@ -1,0 +1,13 @@
+{
+  "feed_url": "https://www.microsoft.com/en-us/security/blog/feed/",
+  "feed_title": "Microsoft Security Blog",
+  "items": [
+    {
+      "link": "https://www.microsoft.com/en-us/security/blog/2026/12/22/defending-against-critical-json-parse-vulnerability-node-js/",
+      "title": "Defending against a critical JSON.parse vulnerability in Node.js",
+      "published": "2026-12-23T02:43:08+00:00",
+      "posted": "2026-12-23T03:35:42+00:00",
+      "summary": "CVE-2026-143945 lets unauthenticated attackers crash Node.js apps and, under specific conditions, run code. Learn how to find, patch, and protect affected apps. The post Defending against a critical JSON.parse vulnerability in Node.js appeared first on Microsoft Security Blog."
+    }
+  ]
+}

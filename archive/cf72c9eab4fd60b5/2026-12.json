@@ -1,0 +1,13 @@
+{
+  "feed_url": "https://www.itnews.com.au/RSS/rss.ashx?type=Category&ID=32",
+  "feed_title": "iTnews - Security",
+  "items": [
+    {
+      "link": "https://www.itnews.com.au/news/asic-finance-to-pause-some-online-services-for-over-a-week-631249?utm_source=feed&utm_medium=rss&utm_campaign=iTnews+Security+feed",
+      "title": "ASIC, Finance to pause some online services for over a week",
+      "published": "2026-12-23T04:02:00+00:00",
+      "posted": "2026-12-23T03:35:42+00:00",
+      "summary": "On ASD advice."
+    }
+  ]
+}

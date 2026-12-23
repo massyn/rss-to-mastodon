@@ -1,0 +1,34 @@
+{
+  "feed_url": "https://securityboulevard.com/feed/",
+  "feed_title": "Security Boulevard",
+  "items": [
+    {
+      "link": "https://securityboulevard.com/2026/12/i-built-an-ai-tool-to-audit-537-security-predictions-boring-beat-bold-by-31-points-part-1/",
+      "title": "I Built an AI Tool to Audit 537 Security Predictions: Boring Beat Bold by 31 Points. (Part 1)",
+      "published": "2026-12-22T21:35:27+00:00",
+      "posted": "2026-12-23T03:35:42+00:00",
+      "summary": "Every December, cybersecurity fires up its favorite seasonal contraption: the December Fortune-Cookie Machine. Blogs, webinars, and glossy PDFs promise twelve months of bold foresight. Then January arrives, the PDFs vanish into marketing folders, and almost nobody checks the receipts.I used… The..."
+    },
+    {
+      "link": "https://securityboulevard.com/2026/12/are-passkeys-quantum-safe-post-quantum-passkeys-with-ml-dsa-hypr/",
+      "title": "Are Passkeys Quantum-Safe? Post-Quantum Passkeys with ML-DSA | HYPR",
+      "published": "2026-12-23T01:30:13+00:00",
+      "posted": "2026-12-23T03:35:42+00:00",
+      "summary": "By Ben Rousseau, Senior Software Architect, and Max Simon, Senior Engineering Manager, HYPR Short answer: today’s passkeys use classical signature algorithms, such as ES256 (P-256), that a large enough quantum computer could forge. HYPR now offers a preview of post-quantum… The post Are Passkeys..."
+    },
+    {
+      "link": "https://securityboulevard.com/2026/12/third-party-risk-management-has-an-accountability-problem/",
+      "title": "Third-Party Risk Management Has an Accountability Problem",
+      "published": "2026-12-23T01:39:44+00:00",
+      "posted": "2026-12-23T03:35:42+00:00",
+      "summary": "A company can have a vendor inventory, a review workflow, insurance certificates on file and a stack of completed questionnaires, and still not be able to answer a basic question: How much risk is it actually carrying because of those vendors? That gap can become apparent after the fact, when a..."
+    },
+    {
+      "link": "https://securityboulevard.com/2026/12/u-s-intelligence-finds-restricted-nvidia-chips-in-iranian-attack-drones-report/",
+      "title": "U.S. Intelligence Finds Restricted NVIDIA Chips in Iranian Attack Drones: Report",
+      "published": "2026-12-23T02:56:07+00:00",
+      "posted": "2026-12-23T03:35:42+00:00",
+      "summary": "U.S. intelligence agencies examining Iranian-made drones intercepted in the Middle East have uncovered advanced artificial intelligence (AI) chips manufactured by NVIDIA Corp., raising urgent alarms about the global smuggling of sensitive American technology. The discovery is particularly troubling..."
+    }
+  ]
+}
