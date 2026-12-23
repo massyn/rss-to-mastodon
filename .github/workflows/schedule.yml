@@ -27,13 +27,16 @@ jobs:
     - name: Publish
       run: |
         python rss-reader.py && curl -fsS -m 10 --retry 5 -o /dev/null $HEALTHCHECK
-    - name: Keep-alive commit
+    - name: Archive feeds
+      run: |
+        python archive.py
+    - name: Commit archive and keep-alive
       run: |
         date -u > _last_run.txt
         git config user.name "github-actions[bot]"
         git config user.email "github-actions[bot]@users.noreply.github.com"
-        git add _last_run.txt
-        git commit -m "chore: keep-alive [skip ci]"
+        git add _last_run.txt archive
+        git commit -m "chore: archive feeds [skip ci]"
         git push
   notify-on-failure:
     if: failure()
