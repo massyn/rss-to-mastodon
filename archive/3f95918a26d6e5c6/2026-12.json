@@ -1,0 +1,41 @@
+{
+  "feed_url": "https://www.securityweek.com/feed/",
+  "feed_title": "SecurityWeek",
+  "items": [
+    {
+      "link": "https://www.securityweek.com/critical-trellix-vulnerabilities-linked-to-zero-day-attacks/",
+      "title": "Critical Trellix Vulnerabilities Linked to Zero-Day Attacks",
+      "published": "2026-12-23T06:47:22+00:00",
+      "posted": "2026-12-23T15:28:23+00:00",
+      "summary": "The cybersecurity firm has patched three HX appliance flaws, but it’s unclear how many of them were exploited before fixes arrived. The post Critical Trellix Vulnerabilities Linked to Zero-Day Attacks appeared first on SecurityWeek."
+    },
+    {
+      "link": "https://www.securityweek.com/voya-financial-discloses-data-breach-impacting-thousands/",
+      "title": "Voya Financial Discloses Data Breach Impacting Thousands",
+      "published": "2026-12-23T09:15:10+00:00",
+      "posted": "2026-12-23T15:28:23+00:00",
+      "summary": "Hackers accessed two Voya portals in October and stole financial advisors’ personal data, including Social Security numbers. The post Voya Financial Discloses Data Breach Impacting Thousands appeared first on SecurityWeek."
+    },
+    {
+      "link": "https://www.securityweek.com/cisa-calls-for-urgent-patching-of-servicenow-flaw-exploited-as-zero-day/",
+      "title": "CISA Calls for Urgent Patching of ServiceNow Flaw Exploited as Zero-Day",
+      "published": "2026-12-23T09:22:29+00:00",
+      "posted": "2026-12-23T15:28:23+00:00",
+      "summary": "The sandbox escape could allow remote, unauthenticated attackers to execute arbitrary code on affected instances. The post CISA Calls for Urgent Patching of ServiceNow Flaw Exploited as Zero-Day appeared first on SecurityWeek."
+    },
+    {
+      "link": "https://www.securityweek.com/vendor-breach-puts-up-to-27-57-million-sompo-records-at-risk/",
+      "title": "Vendor Breach Puts Up to 27.57 Million Sompo Records at Risk",
+      "published": "2026-12-23T11:49:58+00:00",
+      "posted": "2026-12-23T15:28:23+00:00",
+      "summary": "Hackers breached i-entry, a customer survey system operated by third-party service provider Scala Communications. The post Vendor Breach Puts Up to 27.57 Million Sompo Records at Risk appeared first on SecurityWeek."
+    },
+    {
+      "link": "https://www.securityweek.com/ai-assisted-campaign-targets-aerospace-and-defense-firms-in-us-europe/",
+      "title": "AI-Assisted Campaign Targets Aerospace and Defense Firms in US, Europe",
+      "published": "2026-12-23T13:49:52+00:00",
+      "posted": "2026-12-23T15:28:23+00:00",
+      "summary": "The attackers targeted more than 130 organizations, including component suppliers, weapons manufacturers, and policy institutions. The post AI-Assisted Campaign Targets Aerospace and Defense Firms in US, Europe appeared first on SecurityWeek."
+    }
+  ]
+}

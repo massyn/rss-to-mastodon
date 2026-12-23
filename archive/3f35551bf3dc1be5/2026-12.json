@@ -1,0 +1,13 @@
+{
+  "feed_url": "https://therecord.media/feed/",
+  "feed_title": "The Record from Recorded Future News",
+  "items": [
+    {
+      "link": "https://therecord.media/hackers-test-bank-accounts-after-cyberattack-on-french-accounting-firm",
+      "title": "Hackers test bank accounts after cyberattack on French accounting software firm",
+      "published": "2026-12-23T14:33:00+00:00",
+      "posted": "2026-12-23T15:28:23+00:00",
+      "summary": "Cegid, a Lyon-based maker of accounting and payroll software that says it has 750,000 customers in 130 countries, said it was “investigating a security problem\" affecting two of its services."
+    }
+  ]
+}

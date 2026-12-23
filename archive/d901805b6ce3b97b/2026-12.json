@@ -29,6 +29,76 @@
       "published": "2026-12-23T02:56:07+00:00",
       "posted": "2026-12-23T03:35:42+00:00",
       "summary": "U.S. intelligence agencies examining Iranian-made drones intercepted in the Middle East have uncovered advanced artificial intelligence (AI) chips manufactured by NVIDIA Corp., raising urgent alarms about the global smuggling of sensitive American technology. The discovery is particularly troubling..."
+    },
+    {
+      "link": "https://securityboulevard.com/2026/12/how-to-make-sure-every-large-file-transfer-email-gets-delivered/",
+      "title": "How to Make Sure Every Large File Transfer Email Gets Delivered",
+      "published": "2026-12-23T11:11:33+00:00",
+      "posted": "2026-12-23T15:28:23+00:00",
+      "summary": "Key Takeaways A completed upload doesn’t mean the large file transfer email was delivered. Upload, delivery, and download are separate stages to troubleshoot. Transfer notifications may come from your own mail servers or from the provider’s, so check the headers… The post How to Make Sure Every..."
+    },
+    {
+      "link": "https://securityboulevard.com/2026/12/its-10-p-m-do-you-know-what-your-crypto-is-doing/",
+      "title": "It’s 10 p.m. Do you know what your crypto is doing?",
+      "published": "2026-12-23T12:00:00+00:00",
+      "posted": "2026-12-23T15:28:23+00:00",
+      "summary": "Before you can migrate to post-quantum cryptography, you need to know which cryptographic algorithms your code uses. Today we’re releasing Cryptogrep, a static analysis tool that finds and inventories cryptographic use across an entire codebase. It lets you identify use… The post It’s 10 p.m. Do..."
+    },
+    {
+      "link": "https://securityboulevard.com/2026/12/anthropics-offer-to-fund-biology-research/",
+      "title": "Anthropic’s Offer to Fund Biology Research",
+      "published": "2026-12-23T12:01:00+00:00",
+      "posted": "2026-12-23T15:28:23+00:00",
+      "summary": "This essay was written with Barath Raghavan, and originally appeared in The Guardian. AI is coming for biology. Last week, Anthropic announced new possible breakthroughs in biology research, ones that might have been under our noses all along. By trawling… The post Anthropic’s Offer to Fund Biology..."
+    },
+    {
+      "link": "https://securityboulevard.com/2026/12/why-email-results-differ-by-region-even-when-dmarc-passes/",
+      "title": "Why Email Results Differ by Region, Even When DMARC Passes",
+      "published": "2026-12-23T12:48:58+00:00",
+      "posted": "2026-12-23T15:28:23+00:00",
+      "summary": "Key Takeaways A recipient’s location doesn’t change your SPF, DKIM, or DMARC results. The receiving server checks them when your message arrives. Results differ by region because mailbox providers, corporate filters, sending servers, and recipient engagement differ. DMARC confirms that… The post..."
+    },
+    {
+      "link": "https://securityboulevard.com/2026/12/cybersecurity-had-a-tough-year-thats-why-im-betting-on-the-defenders/",
+      "title": "Cybersecurity Had a Tough Year. That’s Why I’m Betting on the Defenders.",
+      "published": "2026-12-23T13:00:00+00:00",
+      "posted": "2026-12-23T15:28:23+00:00",
+      "summary": "I have spent the better part of the last 30-plus years in cybersecurity. Somewhere along the way, I learned to be very careful about declaring any particular year the worst year we have ever had in cybersecurity. There is always next year. Having said that, 2026 is going to be a tough act to..."
+    },
+    {
+      "link": "https://securityboulevard.com/2026/12/survey-surfaces-spike-in-application-security-testing/",
+      "title": "Survey Surfaces Spike in Application Security Testing",
+      "published": "2026-12-23T13:59:00+00:00",
+      "posted": "2026-12-23T15:28:23+00:00",
+      "summary": "A survey of 918 application security specialists finds nearly two thirds (64%) have more testing work than they did a year ago, but 41% said those tests are not as investigative or deep as they should be. Conducted by PortSwigger, a provider of a penetration testing toolkit, the survey also finds..."
+    },
+    {
+      "link": "https://securityboulevard.com/2026/12/oh-snapigee-how-a-vulnerability-chain-left-customer-data-exposed-in-google-clouds-api-gateway/",
+      "title": "Oh SnApigee! How a vulnerability chain left customer data exposed in Google Cloud’s API gateway",
+      "published": "2026-12-23T14:00:00+00:00",
+      "posted": "2026-12-23T15:28:23+00:00",
+      "summary": "Tenable Research uncovered a chain of vulnerabilities in GCP’s API management platform, Apigee, that could have allowed an attacker with routine API proxy-deployment permissions to escape the runtime sandbox, take over a victim’s entire Apigee organization, and ultimately read sensitive… The post..."
+    },
+    {
+      "link": "https://securityboulevard.com/2026/12/best-of-2026-anthropic-reports-ai-safety-threshold-reached-ahead-of-ipo/",
+      "title": "Best of 2026: Anthropic Reports AI Safety Threshold Reached Ahead of IPO",
+      "published": "2026-12-23T14:00:00+00:00",
+      "posted": "2026-12-23T15:28:23+00:00",
+      "summary": "Editor’s note: Originally published November 11, 2026, this was one of Security Boulevard’s most-read stories of the year. Anthropic has disclosed that its AI models have reached a critical internal safety threshold, raising concerns about the company’s ability to maintain human oversight as it..."
+    },
+    {
+      "link": "https://securityboulevard.com/2026/12/holiday-security-coverage-for-ai-agents-and-saas/",
+      "title": "Holiday Security Coverage for AI Agents and SaaS",
+      "published": "2026-12-23T14:00:43+00:00",
+      "posted": "2026-12-23T15:28:23+00:00",
+      "summary": "Holiday AI security coverage is the operating plan for agents, integrations, and connected identities that remain active while staffing is reduced. It establishes who is available, which actions they may authorize, where evidence is accessible, and how critical access can… The post Holiday Security..."
+    },
+    {
+      "link": "https://securityboulevard.com/2026/12/daily-ot-security-news-december-23-2026/",
+      "title": "Daily OT Security News: December 23, 2026",
+      "published": "2026-12-23T14:12:47+00:00",
+      "posted": "2026-12-23T15:28:23+00:00",
+      "summary": "Daily OT Security News: December 23, 2026 December 23, 2026 daily edition, prepared for 06:00 PST (14:00 UTC). Today’s topics include South Korea’s joint public-private investigation into attacks on LG Energy Solution, LG CNS and LG Electronics; ransomware at smart-meter… The post Daily OT Security..."
     }
   ]
 }

@@ -1,0 +1,13 @@
+{
+  "feed_url": "https://blog.malwarebytes.com/feed/",
+  "feed_title": "Malwarebytes",
+  "items": [
+    {
+      "link": "https://www.malwarebytes.com/blog/bugs/2026/12/apple-fixes-exploited-iphone-flaw-in-latest-security-update",
+      "title": "Apple fixes exploited iPhone flaw in latest security update",
+      "published": "2026-12-23T12:05:48+00:00",
+      "posted": "2026-12-23T15:28:23+00:00",
+      "summary": "Update now: Apple has released security fixes for iPhone, iPad, Mac, and other devices, including a flaw used in targeted attacks."
+    }
+  ]
+}
