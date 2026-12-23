@@ -12,6 +12,7 @@ from dataclasses import dataclass
 from mastodon import Mastodon
 import socket
 from dotenv import load_dotenv
+from archive import write_item
 
 load_dotenv()
 socket.setdefaulttimeout(10)          # seconds  ← change once, applies everywhere
@@ -29,6 +30,7 @@ class FeedItem:
     link: str
     published_date: datetime.datetime
     content_hash: str
+    feed_url: str = ''
     
     def __post_init__(self):
         if not self.content_hash:
@@ -257,6 +259,7 @@ class RSSMastodonBot:
         self.rss_reader = RSSReader()
         self.formatter = MessageFormatter()
         self.seen_items: Set[str] = set()  # In-memory deduplication
+        self.archive_failed = False
         
     def _load_config(self) -> Dict:
         try:
@@ -283,6 +286,15 @@ class RSSMastodonBot:
                 logging.debug(f"Skipping duplicate item: {item.title}")
         return unique_items
         
+    def _archive(self, items: List[FeedItem]):
+        """Record posted items. A failure must not stop the remaining posts."""
+        for item in items:
+            try:
+                write_item(item)
+            except Exception:
+                logging.exception(f"Could not archive {item.link}")
+                self.archive_failed = True
+
     def run(self):
         logging.info("Starting RSS Mastodon Bot")
         
@@ -322,6 +334,8 @@ class RSSMastodonBot:
                 
                 feed = self.rss_reader.read_rss(rss_url)
                 items = self.rss_reader.filter_rss(feed, last_post_time)
+                for item in items:
+                    item.feed_url = rss_url
                 all_items.extend(items)
                 
             # Deduplicate items
@@ -342,12 +356,14 @@ class RSSMastodonBot:
                 for item in unique_items:
                     msg = self.formatter.format_individual(item)
                     logging.info(f"Posting: {item.title}")
-                    client.post_status(msg)
+                    if client.post_status(msg):
+                        self._archive([item])
                     time.sleep(1)  # Rate limiting
             else:
                 logging.info(f"Posting digest with {len(unique_items)} items")
                 msg = self.formatter.format_digest(unique_items, section)
-                client.post_status(msg)
+                if client.post_status(msg):
+                    self._archive(unique_items)
                 
         logging.info("RSS Mastodon Bot completed")
         
@@ -395,6 +411,8 @@ class RSSMastodonBot:
 def main(config_path: str):
     bot = RSSMastodonBot(config_path)
     bot.run()
+    if bot.archive_failed:
+        raise SystemExit(1)
     
 def test(config_path: str):
     bot = RSSMastodonBot(config_path)

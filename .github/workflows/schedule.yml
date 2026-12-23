@@ -27,11 +27,11 @@ jobs:
     - name: Publish
       run: |
         python rss-reader.py && curl -fsS -m 10 --retry 5 -o /dev/null $HEALTHCHECK
-    - name: Archive feeds
-      run: |
-        python archive.py
     - name: Commit archive and keep-alive
+      # Also after a failed Publish, so items already posted are still recorded
+      if: success() || failure()
       run: |
+        mkdir -p archive
         date -u > _last_run.txt
         git config user.name "github-actions[bot]"
         git config user.email "github-actions[bot]@users.noreply.github.com"
