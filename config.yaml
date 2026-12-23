@@ -18,7 +18,10 @@ security:
   - https://redcanary.com/feed/
   - https://securityboulevard.com/feed/
   - https://haveibeenpwned.com/feed/breaches/
-  #- https://isc.sans.edu/rssfeed.xml
+  - https://isc.sans.edu/rssfeed.xml
+  - https://blog.talosintelligence.com/rss/
+  - https://kb.cert.org/vuls/atomfeed/
+  - https://projectzero.google/feed.xml
   #- https://www.nist.gov/news-events/cybersecurity/rss.xml
   #- https://azurecomcdn.azureedge.net/en-us/updates/feed/?query=security 
 # massyn:
