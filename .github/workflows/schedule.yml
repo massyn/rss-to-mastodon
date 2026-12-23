@@ -38,9 +38,29 @@ jobs:
         git add _last_run.txt archive
         git commit -m "chore: archive feeds [skip ci]"
         git push
+    - name: Render site
+      run: |
+        python render.py
+    - name: Upload site
+      uses: actions/upload-pages-artifact@v5
+      with:
+        path: site
+  deploy-pages:
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v5
   notify-on-failure:
     if: failure()
-    needs: build
+    needs: [build, deploy-pages]
     runs-on: ubuntu-latest
     steps:
       - name: Notify ntfy (failure)
