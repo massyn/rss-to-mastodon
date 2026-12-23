@@ -99,6 +99,76 @@
       "published": "2026-12-23T14:12:47+00:00",
       "posted": "2026-12-23T15:28:23+00:00",
       "summary": "Daily OT Security News: December 23, 2026 December 23, 2026 daily edition, prepared for 06:00 PST (14:00 UTC). Today’s topics include South Korea’s joint public-private investigation into attacks on LG Energy Solution, LG CNS and LG Electronics; ransomware at smart-meter… The post Daily OT Security..."
+    },
+    {
+      "link": "https://securityboulevard.com/2026/12/the-outages-of-2026-11-failures-in-the-providers-words/",
+      "title": "The Outages of 2026: 11 Failures, in the Providers’ Words",
+      "published": "2026-12-23T16:30:00+00:00",
+      "posted": "2026-12-23T21:01:23+00:00",
+      "summary": "In 2026 the outages that providers explained in full came down to two things. A change escaped its safety checks, or the backup path failed at the one moment it was needed. Outage Atlas holds eleven published incidents that started… The post The Outages of 2026: 11 Failures, in the Providers’ Words..."
+    },
+    {
+      "link": "https://securityboulevard.com/2026/12/us-state-ai-laws-and-the-compliance-patchwork-kovrr/",
+      "title": "US State AI Laws and the Compliance Patchwork | Kovrr",
+      "published": "2026-12-23T16:39:48+00:00",
+      "posted": "2026-12-23T21:01:23+00:00",
+      "summary": "Colorado passed the first comprehensive state AI law in May 2024, and organizations spent the following year building impact assessment processes against it. Those obligations never took effect. The statute was delayed twice, blocked by a federal court, then repealed… The post US State AI Laws and..."
+    },
+    {
+      "link": "https://securityboulevard.com/2026/12/ai-regulations-frameworks-building-risk-readiness-kovrr-2/",
+      "title": "AI Regulations & Frameworks: Building Risk Readiness | Kovrr",
+      "published": "2026-12-23T16:42:32+00:00",
+      "posted": "2026-12-23T21:01:23+00:00",
+      "summary": "‍TL;DR‍AI governance and oversight have become a business imperative as regulators and standards bodies establish expectations worldwide.Laws such as the EU AI Act and national initiatives in the US, UK, Canada, Australia, and Japan are shaping a global regulatory patchwork.Frameworks… The post AI..."
+    },
+    {
+      "link": "https://securityboulevard.com/2026/12/ai-acceptable-use-policy-sample-wording-and-enforcement/",
+      "title": "AI Acceptable Use Policy: Sample Wording and Enforcement",
+      "published": "2026-12-23T16:53:47+00:00",
+      "posted": "2026-12-23T21:01:23+00:00",
+      "summary": "An AI acceptable use policy is a written set of rules for how employees may use AI at work. It names the approved tools, the accounts to use them with, the data that must stay out of prompts, and the… The post AI Acceptable Use Policy: Sample Wording and Enforcement appeared first on Security..."
+    },
+    {
+      "link": "https://securityboulevard.com/2026/12/before-you-wrap-that-bargain-tablet-or-tv-box-some-come-with-malware-built-in/",
+      "title": "Before You Wrap That Bargain Tablet or TV Box: Some Come With Malware Built In",
+      "published": "2026-12-23T17:17:02+00:00",
+      "posted": "2026-12-23T21:01:23+00:00",
+      "summary": "Bottom line up front Some cheap, off-brand Android tablets, TV streaming boxes, projectors and digital picture frames come with malware already inside, put there before the device ever reaches the store. This month Germany’s national cybersecurity agency, the BSI, took… The post Before You Wrap..."
+    },
+    {
+      "link": "https://securityboulevard.com/2026/12/best-of-2026-hackers-hide-malware-in-optimizely-code-hit-178-major-websites/",
+      "title": "Best of 2026: Hackers Hide Malware in Optimizely Code, Hit 178 Major Websites",
+      "published": "2026-12-23T18:00:00+00:00",
+      "posted": "2026-12-23T21:01:23+00:00",
+      "summary": "Hackers exploited a vulnerability in Optimizely to plant crypto- and information-stealing malware in the websites of 178 well-known companies like CNN, Salesforce, HSBC, and Zoom, which unknowingly passed the malicious code onto visitors. The post Best of 2026: Hackers Hide Malware in Optimizely..."
+    },
+    {
+      "link": "https://securityboulevard.com/2026/12/post-quantum-safe-does-not-mean-cryptographically-secure/",
+      "title": "Post-Quantum Safe Does Not Mean Cryptographically Secure",
+      "published": "2026-12-23T18:32:28+00:00",
+      "posted": "2026-12-23T21:01:23+00:00",
+      "summary": "About the author: Greg Akers is an advisor to Dispersive® Stealth Networking and the former Senior Vice President and CTO of Advanced Security Research & Government at Cisco. He has spent decades in cybersecurity and critical infrastructure protection, including advising the… The post Post-Quantum..."
+    },
+    {
+      "link": "https://securityboulevard.com/2026/12/palo-alto-networks-to-acquire-terra-security-to-boost-ai-powered-penetration-testing/",
+      "title": "Palo Alto Networks to Acquire Terra Security to Boost AI-Powered Penetration Testing",
+      "published": "2026-12-23T19:11:01+00:00",
+      "posted": "2026-12-23T21:01:23+00:00",
+      "summary": "Palo Alto Networks announced plans to acquire Terra Security, a cybersecurity startup that uses AI agents to simulate attacks against enterprise infrastructure. The deal will boost Palo Alto Networks’ capabilities in offensive security, which focuses on simulating cyberattacks to find security..."
+    },
+    {
+      "link": "https://securityboulevard.com/2026/12/linux-kernel-disclosures-expose-548-security-vulnerabilities-including-longstanding-flaws/",
+      "title": "Linux Kernel Disclosures Expose 548 Security Vulnerabilities, Including Longstanding Flaws",
+      "published": "2026-12-23T19:11:57+00:00",
+      "posted": "2026-12-23T21:01:23+00:00",
+      "summary": "The Linux kernel development team published 548 security vulnerability identifiers on Dec. 22, highlighting the security weaknesses in the open source OS that supports much of enterprise infrastructure. The vulnerabilities include flaws that could enable unauthorized access to kernel memory and..."
+    },
+    {
+      "link": "https://securityboulevard.com/2026/12/my-2027-security-predictions-refined-by-my-own-machine-part-2/",
+      "title": "My 2027 Security Predictions, Refined By My Own Machine (Part 2)",
+      "published": "2026-12-23T19:16:52+00:00",
+      "posted": "2026-12-23T21:01:23+00:00",
+      "summary": "In Part 1 (“I Built an AI Tool to Audit 537 Security Predictions: Boring Beat Bold by 31 Points.”), I audited 537 verified historical security predictions with CyberOracle and found an industry hitting 65.9% accuracy, mostly on boring calls.Now it is… The post My 2027 Security Predictions, Refined..."
     }
   ]
 }

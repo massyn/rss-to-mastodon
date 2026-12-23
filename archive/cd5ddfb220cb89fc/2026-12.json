@@ -1,0 +1,20 @@
+{
+  "feed_url": "https://techcrunch.com/category/security/feed/",
+  "feed_title": "Security News | TechCrunch",
+  "items": [
+    {
+      "link": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
+      "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
+      "published": "2026-12-23T16:43:29+00:00",
+      "posted": "2026-12-23T21:01:23+00:00",
+      "summary": "AI-powered hacking tools are allowing attackers, including nation-states, to accelerate their campaigns and exploit overlooked security weaknesses."
+    },
+    {
+      "link": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
+      "title": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
+      "published": "2026-12-23T18:12:10+00:00",
+      "posted": "2026-12-23T21:01:23+00:00",
+      "summary": "Palo Alto Networks said the purchase will help organizations patch security flaws before AI attackers can exploit them."
+    }
+  ]
+}
