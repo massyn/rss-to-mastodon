@@ -169,6 +169,76 @@
       "published": "2026-12-23T19:16:52+00:00",
       "posted": "2026-12-23T21:01:23+00:00",
       "summary": "In Part 1 (“I Built an AI Tool to Audit 537 Security Predictions: Boring Beat Bold by 31 Points.”), I audited 537 verified historical security predictions with CyberOracle and found an industry hitting 65.9% accuracy, mostly on boring calls.Now it is… The post My 2027 Security Predictions, Refined..."
+    },
+    {
+      "link": "https://securityboulevard.com/2026/12/anthropics-222-cryptography-research-results/",
+      "title": "Anthropic’s 222 Cryptography Research Results",
+      "published": "2026-12-24T12:07:46+00:00",
+      "posted": "2026-12-24T15:22:45+00:00",
+      "summary": "Without fanfare or explanation, Anthropic created a Github repository with 222 cryptography research papers. Initial perusals aren’t very positive: Takeaway: AI-assisted theorem proving is genuinely useful for formalizing well-scoped mathematics, and some of the pure-math and complexity notes in..."
+    },
+    {
+      "link": "https://securityboulevard.com/2026/12/docker-security-best-practices-a-2026-checklist-for-secure-containers/",
+      "title": "Docker Security Best Practices: A 2026 Checklist for Secure Containers",
+      "published": "2026-12-24T13:00:00+00:00",
+      "posted": "2026-12-24T15:22:45+00:00",
+      "summary": "TL;DR18% of scanned Docker images held secrets: GitGuardian's State of Secrets Sprawl 2026 report found 23,000 secrets in images on exposed, self-hosted Docker registries, and 15% of them were still valid.Four layers to harden: Docker's default isolation only goes so… The post Docker Security Best..."
+    },
+    {
+      "link": "https://securityboulevard.com/2026/12/password-spraying-with-ai-how-it-works-and-how-to-stop-it/",
+      "title": "Password Spraying with AI: How It Works and How to Stop It",
+      "published": "2026-12-24T14:00:00+00:00",
+      "posted": "2026-12-24T15:22:45+00:00",
+      "summary": "Password spraying tries a small number of likely passwords against many accounts, instead of many passwords against one, so that no single account trips a lockout. AI makes the guesses better by building candidates from public details about the company… The post Password Spraying with AI: How It..."
+    },
+    {
+      "link": "https://securityboulevard.com/2026/12/keycloak-saml-broker-for-b2b-saas-when-it-works-when-it-breaks/",
+      "title": "Keycloak SAML Broker for B2B SaaS: When It Works, When It Breaks",
+      "published": "2026-12-24T14:00:00+00:00",
+      "posted": "2026-12-24T15:22:45+00:00",
+      "summary": "When an engineering team wants enterprise SSO without paying per connection, Keycloak is usually the first thing they reach for. You put it in front of your app, add each customer’s Okta, Entra or AD FS as a SAML identity… The post Keycloak SAML Broker for B2B SaaS: When It Works, When It Breaks..."
+    },
+    {
+      "link": "https://securityboulevard.com/2026/12/best-of-2026-delinea-acquries-strongdm-to-secure-access-to-it-infrastructure/",
+      "title": "Best of 2026: Delinea Acquires StrongDM to Secure Access to IT Infrastructure",
+      "published": "2026-12-24T14:00:00+00:00",
+      "posted": "2026-12-24T15:22:45+00:00",
+      "summary": "Delinea announces the acquisition of StrongDM to enhance its privileged access management platform, offering just-in-time access for IT infrastructure and improving cybersecurity for human and non-human identities. The post Best of 2026: Delinea Acquires StrongDM to Secure Access to IT..."
+    },
+    {
+      "link": "https://securityboulevard.com/2026/12/daily-ot-security-news-december-24-2026/",
+      "title": "Daily OT Security News: December 24, 2026",
+      "published": "2026-12-24T14:13:46+00:00",
+      "posted": "2026-12-24T15:22:45+00:00",
+      "summary": "Daily OT Security News: December 24, 2026 December 24, 2026 daily edition, prepared for 06:00 PST (14:00 UTC). Today’s topics include PSE’s website outage, confirmation that grid operations remained normal, and Poland’s holiday cyberattack precautions; exploited network appliance vulnerabilities,..."
+    },
+    {
+      "link": "https://securityboulevard.com/2026/12/12-webhook-security-mistakes-and-how-to-verify-signatures/",
+      "title": "12 Webhook Security Mistakes and How to Verify Signatures",
+      "published": "2026-12-24T14:30:00+00:00",
+      "posted": "2026-12-24T15:22:45+00:00",
+      "summary": "A webhook endpoint is a public URL that does something whenever a request shows up. The signature check is the only thing between your database and the internet. And the bugs are rarely exotic. The body got parsed before it… The post 12 Webhook Security Mistakes and How to Verify Signatures..."
+    },
+    {
+      "link": "https://securityboulevard.com/2026/12/service-account-key-theft-how-it-works-and-how-to-stop-it/",
+      "title": "Service Account Key Theft: How It Works and How to Stop It",
+      "published": "2026-12-24T14:30:00+00:00",
+      "posted": "2026-12-24T15:22:45+00:00",
+      "summary": "Service account key theft happens when a long-lived credential for a non-human account, such as a JSON key file or an API key, leaks from a repository, a build log, a laptop or a container image, and an attacker uses… The post Service Account Key Theft: How It Works and How to Stop It appeared..."
+    },
+    {
+      "link": "https://securityboulevard.com/2026/12/insecure-deserialization-and-xxe-the-bugs-hiding-in-saml-and-xml-parsers/",
+      "title": "Insecure Deserialization and XXE: The Bugs Hiding in SAML and XML Parsers",
+      "published": "2026-12-24T15:00:00+00:00",
+      "posted": "2026-12-24T15:22:45+00:00",
+      "summary": "XXE and insecure deserialization are two ways a parser does more than read data: an XML parser fetches files and URLs the attacker names, and a deserializer rebuilds objects that run attacker-chosen code. You close both by turning off DTD… The post Insecure Deserialization and XXE: The Bugs Hiding..."
+    },
+    {
+      "link": "https://securityboulevard.com/2026/12/api-authentication-security-checklist-25-items-before-a-pentest/",
+      "title": "API Authentication Security Checklist: 25 Items Before a Pentest",
+      "published": "2026-12-24T15:00:00+00:00",
+      "posted": "2026-12-24T15:22:45+00:00",
+      "summary": "Run this before a pentest or an enterprise customer’s security review. There are 25 items in eight sections, and each one has a test you can finish in an afternoon with a plain pass or fail. You end up with… The post API Authentication Security Checklist: 25 Items Before a Pentest appeared first on..."
     }
   ]
 }

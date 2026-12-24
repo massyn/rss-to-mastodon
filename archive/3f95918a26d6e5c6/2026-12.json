@@ -36,6 +36,41 @@
       "published": "2026-12-23T13:49:52+00:00",
       "posted": "2026-12-23T15:28:23+00:00",
       "summary": "The attackers targeted more than 130 organizations, including component suppliers, weapons manufacturers, and policy institutions. The post AI-Assisted Campaign Targets Aerospace and Defense Firms in US, Europe appeared first on SecurityWeek."
+    },
+    {
+      "link": "https://www.securityweek.com/open-source-projects-fix-21000-issues-reported-by-anthropics-ai-scanner/",
+      "title": "Open Source Projects Fix 21,000 Issues Reported by Anthropic’s AI Scanner",
+      "published": "2026-12-24T06:29:15+00:00",
+      "posted": "2026-12-24T15:22:45+00:00",
+      "summary": "Open source maintainers have patched roughly a quarter of the 85,000-plus reports sent by Anthropic’s OSS Scanner since October. The post Open Source Projects Fix 21,000 Issues Reported by Anthropic’s AI Scanner appeared first on SecurityWeek."
+    },
+    {
+      "link": "https://www.securityweek.com/palo-alto-networks-to-acquire-terra-security-in-reported-500-million-deal/",
+      "title": "Palo Alto Networks to Acquire Terra Security in Reported $500 Million Deal",
+      "published": "2026-12-24T08:59:53+00:00",
+      "posted": "2026-12-24T15:22:45+00:00",
+      "summary": "The acquisition will bring Terra’s AI-powered penetration testing and red teaming capabilities to the Cortex platform. The post Palo Alto Networks to Acquire Terra Security in Reported $500 Million Deal appeared first on SecurityWeek."
+    },
+    {
+      "link": "https://www.securityweek.com/scylladb-cloud-breach-exposes-customer-data-and-source-code/",
+      "title": "ScyllaDB Cloud Breach Exposes Customer Data and Source Code",
+      "published": "2026-12-24T12:19:04+00:00",
+      "posted": "2026-12-24T15:22:45+00:00",
+      "summary": "A threat actor exploited a zero-day vulnerability and gained access to ScyllaDB’s development, CI/CD, and production environments. The post ScyllaDB Cloud Breach Exposes Customer Data and Source Code appeared first on SecurityWeek."
+    },
+    {
+      "link": "https://www.securityweek.com/three-movable-type-vulnerabilities-exploited-in-attacks/",
+      "title": "Three Movable Type Vulnerabilities Exploited in Attacks",
+      "published": "2026-12-24T12:25:47+00:00",
+      "posted": "2026-12-24T15:22:45+00:00",
+      "summary": "The vulnerabilities allow attackers to execute OS commands and obtain sensitive information. The post Three Movable Type Vulnerabilities Exploited in Attacks appeared first on SecurityWeek."
+    },
+    {
+      "link": "https://www.securityweek.com/cisa-orders-urgent-fixes-for-two-quantum-catdv-zero-days/",
+      "title": "CISA Orders Urgent Fixes for Two Quantum CatDV Zero-Days",
+      "published": "2026-12-24T12:34:14+00:00",
+      "posted": "2026-12-24T15:22:45+00:00",
+      "summary": "The vulnerabilities could allow attackers to create administrator accounts and use them to access the application. The post CISA Orders Urgent Fixes for Two Quantum CatDV Zero-Days appeared first on SecurityWeek."
     }
   ]
 }
