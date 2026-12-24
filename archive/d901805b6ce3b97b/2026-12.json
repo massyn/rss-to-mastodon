@@ -239,6 +239,34 @@
       "published": "2026-12-24T15:00:00+00:00",
       "posted": "2026-12-24T15:22:45+00:00",
       "summary": "Run this before a pentest or an enterprise customer’s security review. There are 25 items in eight sections, and each one has a test you can finish in an afternoon with a plain pass or fail. You end up with… The post API Authentication Security Checklist: 25 Items Before a Pentest appeared first on..."
+    },
+    {
+      "link": "https://securityboulevard.com/2026/12/ai-security-posture-management-aispm-an-eight-phase-guide-to-auditing-agent-access/",
+      "title": "AI Security Posture Management (AISPM): An Eight-Phase Guide to Auditing Agent Access",
+      "published": "2026-12-24T16:00:00+00:00",
+      "posted": "2026-12-24T20:59:41+00:00",
+      "summary": "TL;DRYou already have an AI security posture: Your company has one whether it was planned or not. You just haven't measured it yet.Every agent decision shifts it: Each API key handed to an agent, MCP server connected, or command allowed… The post AI Security Posture Management (AISPM): An..."
+    },
+    {
+      "link": "https://securityboulevard.com/2026/12/an-accounting-firm-waited-16-months-to-report-a-breach-it-cost-550000-what-every-firm-holding-client-data-should-learn/",
+      "title": "An Accounting Firm Waited 16 Months to Report a Breach. It Cost $550,000: What Every Firm Holding Client Data Should Learn",
+      "published": "2026-12-24T16:00:00+00:00",
+      "posted": "2026-12-24T20:59:41+00:00",
+      "summary": "Bottom line up front On December 11, 2026, the New York Attorney General announced that Sax LLP, a New Jersey CPA and advisory firm, will pay $550,000 over a 2024 ransomware attack that exposed Social Security numbers, driver’s license numbers… The post An Accounting Firm Waited 16 Months to Report..."
+    },
+    {
+      "link": "https://securityboulevard.com/2026/12/best-of-2026-anthropic-didnt-kill-cybersecurity-it-just-reminded-us-there-are-two-doors/",
+      "title": "Best of 2026: Anthropic Didn’t Kill Cybersecurity. It Just Reminded Us There Are Two Doors",
+      "published": "2026-12-24T18:00:00+00:00",
+      "posted": "2026-12-24T20:59:41+00:00",
+      "summary": "Anthropic’s Claude Code Security sparked a sharp SaaS market selloff, but investors missed a critical reality: AI code scanning addresses only half of modern cyberattacks. Identity, credentials, and human factors remain the dominant breach vectors. The post Best of 2026: Anthropic Didn’t Kill..."
+    },
+    {
+      "link": "https://securityboulevard.com/2026/12/how-to-measure-incident-response-maturity-in-90-days/",
+      "title": "How to Measure Incident Response Maturity in 90 Days",
+      "published": "2026-12-24T18:15:35+00:00",
+      "posted": "2026-12-24T20:59:41+00:00",
+      "summary": "A payments vendor reports possible customer data exposure. Security assigns an owner, but legal and payments operations work from different facts. Communications chases approvals, and counsel cannot tell whether a notification clock has started. Two days later, another vendor incident… The post How..."
     }
   ]
 }

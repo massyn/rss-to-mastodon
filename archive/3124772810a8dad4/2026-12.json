@@ -8,6 +8,13 @@
       "published": "2026-12-23T18:38:13+00:00",
       "posted": "2026-12-23T21:01:23+00:00",
       "summary": "In December 2026, the Redwire extortion group claimed to have breached tool manufacturer Stanley Black & Decker, the parent company of brands including DeWalt, Craftsman and Black+Decker. Redwire subsequently published over 7M support tickets and 9M customer records allegedly sourced from the..."
+    },
+    {
+      "link": "https://haveibeenpwned.com/Breach/CCIJP",
+      "title": "CCIJP - 84,944 breached accounts",
+      "published": "2026-12-24T16:26:38+00:00",
+      "posted": "2026-12-24T20:59:41+00:00",
+      "summary": "In December 2026, data from the Commission de la carte d'identité des journalistes professionnels (CCIJP) was published to a hacking forum. Responsible for issuing press cards to professional journalists in France, the CCIJP confirmed that a compromised account had been used to access other users'..."
     }
   ]
 }
