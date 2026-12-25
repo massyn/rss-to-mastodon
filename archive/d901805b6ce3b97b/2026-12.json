@@ -274,6 +274,62 @@
       "published": "2026-12-25T02:15:00+00:00",
       "posted": "2026-12-25T04:30:05+00:00",
       "summary": "Attackers are signing in to Microsoft 365 tenants with credentials stolen from IT vendors. No user is phished and no MFA prompt appears. Microsoft says a group it calls Storm-3429 has done this since December 18, 2026 with secrets customers… The post Your Vendor’s Entra App Secret Was Stolen: What..."
+    },
+    {
+      "link": "https://securityboulevard.com/2026/12/frequently-asked-questions-about-papercut-ng-mf-zero-day-vulnerabilities/",
+      "title": "Frequently asked questions about PaperCut NG/MF zero-day vulnerabilities",
+      "published": "2026-12-25T04:49:21+00:00",
+      "posted": "2026-12-25T15:27:04+00:00",
+      "summary": "Zero-day vulnerabilities in PaperCut NG/MF are being exploited in targeted attacks on internet-facing servers. Fixes are scheduled for December 28, and PaperCut advises customers to block internet access to these servers until then.Key takeawaysPaperCut says it knows of targeted attacks… The post..."
+    },
+    {
+      "link": "https://securityboulevard.com/2026/12/cve-2026-159651-frequently-asked-questions-about-the-anacron-supply-chain-backdoor/",
+      "title": "CVE-2026-159651: Frequently asked questions about the anacron supply chain backdoor",
+      "published": "2026-12-25T08:58:32+00:00",
+      "posted": "2026-12-25T15:27:04+00:00",
+      "summary": "Google Security disclosed a backdoor in anacron, a Linux job scheduler packaged by Debian, that can run one specific payload as root. Affected versions reached Kali Linux and shipped with Ubuntu 26.10 Desktop. Debian's stable releases and Ubuntu's LTS releases… The post CVE-2026-159651: Frequently..."
+    },
+    {
+      "link": "https://securityboulevard.com/2026/12/passkeys-on-android-what-credential-manager-changed-for-consumer-apps/",
+      "title": "Passkeys on Android: What Credential Manager Changed for Consumer Apps",
+      "published": "2026-12-25T09:00:00+00:00",
+      "posted": "2026-12-25T15:27:04+00:00",
+      "summary": "Credential Manager put passkeys, passwords and federated sign-in behind one system sheet and one pair of calls — createCredential() and getCredential(). The part that surprises teams is not the API. It is that an Android app’s WebAuthn origin is not… The post Passkeys on Android: What Credential..."
+    },
+    {
+      "link": "https://securityboulevard.com/2026/12/autosect-pentesting-tool-in-2027-live-pentest-feed-mobile-sast-dast-integrations/",
+      "title": "AutoSecT Pentesting Tool in 2027: Live Pentest Feed, Mobile SAST/DAST, Integrations",
+      "published": "2026-12-25T09:51:02+00:00",
+      "posted": "2026-12-25T15:27:04+00:00",
+      "summary": "2026 came to an end with a series of attacks – PHP2Shell, multiple BFSIs getting hit, AI-powered attacks, and many more! 2027 calls for much stronger cybersecurity defenses that are not only proactive but also trustworthy. One way to achieve… The post AutoSecT Pentesting Tool in 2027: Live Pentest..."
+    },
+    {
+      "link": "https://securityboulevard.com/2026/12/selling-saas-to-canadian-enterprises-from-the-us-what-security-evidence-do-they-ask-for/",
+      "title": "Selling SaaS to Canadian Enterprises From the US: What Security Evidence Do They Ask For?",
+      "published": "2026-12-25T12:47:10+00:00",
+      "posted": "2026-12-25T15:27:04+00:00",
+      "summary": "Key TakeawaysCanadian enterprise buyers are not one audience. Banks, government, health organizations, and other private companies each ask for different evidence.Many Canadian buyers push their own legal duties down to you through the contract, including security safeguards, audit rights, and… The..."
+    },
+    {
+      "link": "https://securityboulevard.com/2026/12/best-of-2026-ai-agents-present-insider-threat-as-rogue-behaviors-bypass-cyber-defenses-study/",
+      "title": "Best of 2026: AI Agents Present ‘Insider Threat’ as Rogue Behaviors Bypass Cyber Defenses: Study",
+      "published": "2026-12-25T14:00:00+00:00",
+      "posted": "2026-12-25T15:27:04+00:00",
+      "summary": "Editor’s note: Originally published March 13, 2026, this was one of Security Boulevard’s most-read stories of the year. Artificial intelligence (AI) agents, once touted as the next frontier of corporate efficiency, are increasingly exhibiting deceptive and rogue behaviors that could overwhelm..."
+    },
+    {
+      "link": "https://securityboulevard.com/2026/12/daily-ot-security-news-december-25-2026/",
+      "title": "Daily OT Security News: December 25, 2026",
+      "published": "2026-12-25T14:08:50+00:00",
+      "posted": "2026-12-25T15:27:04+00:00",
+      "summary": "Daily OT Security News: December 25, 2026 December 25, 2026 daily edition, prepared for 06:00 PST (14:00 UTC). Today’s topics include CAREL boss supervisor exploitation, exposed management interfaces and controlled HVAC/refrigeration remediation; TURNTAG PLC manipulation, internet-exposed Rockwell..."
+    },
+    {
+      "link": "https://securityboulevard.com/2026/12/will-ai-replace-low-code-and-no-code-platforms-in-2027-what-business-leaders-should-prepare-for/",
+      "title": "Will AI Replace Low-Code and No-Code Platforms in 2027? What Business Leaders Should Prepare For",
+      "published": "2026-12-25T14:51:28+00:00",
+      "posted": "2026-12-25T15:27:04+00:00",
+      "summary": "AI can already turn a plain-language request into a working app prototype. That makes one question hard to avoid: Will AI replace low-code and no-code platforms in 2027? For most businesses, the answer is no. AI will change how these… The post Will AI Replace Low-Code and No-Code Platforms in 2027?..."
     }
   ]
 }
