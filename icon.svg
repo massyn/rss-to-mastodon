@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-label="RSS feed">
+  <rect width="256" height="256" rx="55" fill="#f78422"/>
+  <circle cx="68" cy="189" r="24" fill="#fff"/>
+  <path d="M160 213h-34a82 82 0 0 0-82-82V97a116 116 0 0 1 116 116z" fill="#fff"/>
+  <path d="M184 213A140 140 0 0 0 44 73V38a175 175 0 0 1 175 175z" fill="#fff"/>
+</svg>
