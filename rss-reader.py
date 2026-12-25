@@ -168,7 +168,7 @@ class MessageFormatter:
         msg += "#InfoSec #SecurityNews"
 
         # Reserve room for the link, so a long digest only loses items
-        footer = "\n\n📰 Archive: https://massyn.github.io/rss-to-mastodon/"
+        footer = "\n\n📰 Archive: https://rss.massyn.net/"
         return self._truncate_text(msg, self.max_length - len(footer)) + footer
         
     def _get_feed_emoji(self, feed_title: str) -> str:
@@ -426,4 +426,4 @@ if __name__ == '__main__':
     if len(sys.argv) > 1 and sys.argv[1] == 'test':
         test('config.yaml')
     else:
-        main('config.yaml')
+        main('config.yaml')

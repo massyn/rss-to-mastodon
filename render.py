@@ -12,45 +12,68 @@ from pathlib import Path
 logger = logging.getLogger(__name__)
 
 PAGE = """<!doctype html>
-<html lang="en" data-bs-theme="dark">
+<html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="theme-color" content="#0d3b66">
+<meta name="theme-color" content="#202327" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#18191c" media="(prefers-color-scheme: dark)">
 <title>Security News: {month}</title>
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css">
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+<script>
+// Follow the device's light/dark setting; set before the body renders so there is no flash
+(function () {{
+  const dark = window.matchMedia("(prefers-color-scheme: dark)");
+  const apply = () => document.documentElement.setAttribute("data-bs-theme", dark.matches ? "dark" : "light");
+  apply();
+  dark.addEventListener("change", apply);
+}})();
+</script>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
 <link rel="stylesheet" href="theme.css">
-<style>
-.feed {{ max-width: 720px; }}
-.search-form .form-control, .months .btn {{ min-height: 44px; }}
-article {{ overflow-wrap: anywhere; }}
-</style>
+<link rel="icon" type="image/svg+xml" href="icon.svg">
 </head>
 <body>
-<nav class="navbar sticky-top" data-bs-theme="dark">
-<div class="container feed flex-nowrap gap-2">
-<a class="navbar-brand" href="index.html" aria-label="Security News"><i class="bi bi-shield-lock"></i><span class="d-none d-sm-inline ms-2">Security News</span></a>
-<div class="search-form flex-grow-1">
-<input type="search" class="form-control" id="filter" placeholder="Filter this month" aria-label="Filter this month">
+<nav class="navbar navbar-dark app-navbar sticky-top" data-bs-theme="dark">
+<div class="container flex-nowrap gap-2">
+<a class="navbar-brand d-flex align-items-center gap-2" href="index.html" aria-label="Security News"><img src="icon.svg" alt="" width="28" height="28"><span class="brand-text">Security News</span></a>
+<div class="navbar-search" role="search">
+<select class="form-select form-select-sm" id="feed" aria-label="Filter by feed"><option value="">All feeds</option>{feeds}</select>
+<input type="search" class="form-control form-control-sm" id="filter" placeholder="Search this month" aria-label="Search this month">
 </div>
 </div>
 </nav>
-<main class="container feed py-3">
+<main class="py-4">
+<div class="container">
+<div class="row justify-content-center">
+<div class="col-12 col-lg-8">
 <p class="text-body-secondary">Everything posted to <a rel="me" href="https://infosec.exchange/@securityfeed">Mastodon</a>. Times are UTC.</p>
 <div class="months d-flex flex-wrap gap-2">{nav}</div>
 {body}
+<p class="text-body-secondary text-center py-5" id="no-match" hidden>No posts match your filters.</p>
+</div>
+</div>
+</div>
 </main>
 <script>
-document.getElementById("filter").addEventListener("input", (event) => {{
-  const wanted = event.target.value.toLowerCase();
+const feed = document.getElementById("feed");
+const search = document.getElementById("filter");
+function applyFilters() {{
+  const wanted = search.value.toLowerCase();
+  const cards = document.querySelectorAll("article");
+  for (const card of cards) {{
+    card.hidden = (feed.value !== "" && card.dataset.feed !== feed.value)
+      || !card.textContent.toLowerCase().includes(wanted);
+  }}
   for (const section of document.querySelectorAll("section")) {{
-    for (const card of section.querySelectorAll("article")) {{
-      card.hidden = !card.textContent.toLowerCase().includes(wanted);
-    }}
     section.hidden = !section.querySelector("article:not([hidden])");
   }}
-}});
+  document.getElementById("no-match").hidden =
+    !cards.length || Boolean(document.querySelector("article:not([hidden])"));
+}}
+feed.addEventListener("change", applyFilters);
+search.addEventListener("input", applyFilters);
+// The browser may restore the previous choices when navigating back
+window.addEventListener("pageshow", applyFilters);
 </script>
 </body>
 </html>
@@ -70,21 +93,32 @@ def render_card(item: dict) -> str:
     published = datetime.datetime.fromisoformat(item["published"])
     title = escape(item["title"])
     # Links come from third-party feeds, so only web addresses become clickable
+    more = ""
     if item["link"].startswith(("https://", "http://")):
-        title = f'<a href="{escape(item["link"])}" rel="noopener">{title}</a>'
+        link = f'href="{escape(item["link"])}" rel="noopener"'
+        title = f'<a {link} class="text-decoration-none card-title-link">{title}</a>'
+        more = f'<a {link} class="small fw-semibold text-decoration-none">Read full article ↗</a>'
     summary = escape(re.sub(r"<[^>]+>", "", item["summary"]))
+    source = escape(item["source"])
     return (
-        '<article class="card mb-3"><div class="card-body">'
-        f'<div class="small text-body-secondary">{escape(item["source"])} · {published:%H:%M}</div>'
-        f'<h3 class="h6 my-1">{title}</h3>'
-        f'<p class="card-text">{summary}</p>'
+        f'<article class="card timeline-card mb-4" data-feed="{source}"><div class="card-body">'
+        '<div class="d-flex align-items-center gap-2 mb-2">'
+        '<span class="rounded-circle bg-secondary text-white fw-bold d-inline-flex '
+        f'align-items-center justify-content-center feed-avatar">{escape(item["source"][:1].upper())}</span>'
+        '<div class="d-flex flex-column lh-sm">'
+        f'<span class="fw-semibold small">{source}</span>'
+        f'<span class="small text-body-secondary">{published:%H:%M}</span>'
+        "</div></div>"
+        f'<h3 class="h5 fw-bold mb-2">{title}</h3>'
+        f'<p class="card-text text-body-secondary mb-2">{summary}</p>'
+        f"{more}"
         "</div></article>"
     )
 
 
 def render_month(month: str, items: list[dict], months: list[str]) -> str:
     nav = " ".join(
-        f'<a class="btn btn-outline-secondary{" active" if other == month else ""}" '
+        f'<a class="btn btn-outline-primary{" active" if other == month else ""}" '
         f'href="{other}.html">{other}</a>'
         for other in months
     )
@@ -97,7 +131,13 @@ def render_month(month: str, items: list[dict], months: list[str]) -> str:
         + "\n</section>"
         for day, cards in days.items()
     )
-    return PAGE.format(month=month, nav=nav, body=body or "<p>Nothing yet.</p>")
+    feeds = "".join(
+        f"<option>{escape(source)}</option>"
+        for source in sorted({item["source"] for item in items}, key=str.casefold)
+    )
+    return PAGE.format(
+        month=month, feeds=feeds, nav=nav, body=body or "<p>Nothing yet.</p>"
+    )
 
 
 def main() -> None:
@@ -121,7 +161,8 @@ def main() -> None:
     )
     for name, content in pages.items():
         (site_dir / name).write_text(content, encoding="utf-8", newline="\n")
-    shutil.copy(Path(__file__).parent / "theme.css", site_dir)
+    for asset in ("theme.css", "icon.svg"):
+        shutil.copy(Path(__file__).parent / asset, site_dir)
     logger.info("Rendered %d pages into %s", len(pages), site_dir)
 
 
