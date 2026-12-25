@@ -267,6 +267,13 @@
       "published": "2026-12-24T18:15:35+00:00",
       "posted": "2026-12-24T20:59:41+00:00",
       "summary": "A payments vendor reports possible customer data exposure. Security assigns an owner, but legal and payments operations work from different facts. Communications chases approvals, and counsel cannot tell whether a notification clock has started. Two days later, another vendor incident… The post How..."
+    },
+    {
+      "link": "https://securityboulevard.com/2026/12/your-vendors-entra-app-secret-was-stolen-what-to-rotate-and-what-only-the-vendor-can/",
+      "title": "Your Vendor’s Entra App Secret Was Stolen: What to Rotate, and What Only the Vendor Can",
+      "published": "2026-12-25T02:15:00+00:00",
+      "posted": "2026-12-25T04:30:05+00:00",
+      "summary": "Attackers are signing in to Microsoft 365 tenants with credentials stolen from IT vendors. No user is phished and no MFA prompt appears. Microsoft says a group it calls Storm-3429 has done this since December 18, 2026 with secrets customers… The post Your Vendor’s Entra App Secret Was Stolen: What..."
     }
   ]
 }
