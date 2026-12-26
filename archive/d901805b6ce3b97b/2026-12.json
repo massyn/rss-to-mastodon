@@ -358,6 +358,13 @@
       "published": "2026-12-26T14:00:00+00:00",
       "posted": "2026-12-26T14:39:16+00:00",
       "summary": "Researchers with Cyata and BlueRock uncovered vulnerabilities in MCP servers from Anthropic and Microsoft, feeding ongoing security worries about MCP and other agentic AI tools and their dual natures as both key parts of the evolving AI world and easy targets for threat actors. The post Best of..."
+    },
+    {
+      "link": "https://securityboulevard.com/2026/12/best-of-2026-u-s-officials-consider-three-day-patch-rule-in-wake-of-anthropics-mythos/",
+      "title": "Best of 2026: U.S. Officials Consider Three-Day Patch Rule in Wake of Anthropic’s Mythos",
+      "published": "2026-12-26T18:00:00+00:00",
+      "posted": "2026-12-26T19:54:28+00:00",
+      "summary": "Reuters reported that U.S. cybersecurity officials are weighing cutting the time federal agencies have to fix critical vulnerabilities from two weeks to three days after Anthropic's Mythos AI model raises the specter of even faster attacks. Security pros say the idea is a good one, but it may be..."
     }
   ]
 }
