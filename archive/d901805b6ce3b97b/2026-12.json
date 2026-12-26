@@ -337,6 +337,27 @@
       "published": "2026-12-25T18:00:00+00:00",
       "posted": "2026-12-25T21:02:07+00:00",
       "summary": "Building an AI SOC analyst is easy to prototype but difficult to operate. Security teams must weigh proof, memory, reasoning, accountability, integrations and cost before deciding whether to build or buy. The post Best of 2026: The AI SOC Question Nobody Asks Until Month Six appeared first on..."
+    },
+    {
+      "link": "https://securityboulevard.com/2026/12/what-happens-when-your-bank-goes-offline-and-what-to-do-about-it/",
+      "title": "What Happens When Your Bank Goes Offline, and What to Do About It",
+      "published": "2026-12-26T04:30:00+00:00",
+      "posted": "2026-12-26T14:39:16+00:00",
+      "summary": "The short answer When your bank goes offline, your money is still there. What you lose is access: the app, the website, sometimes your debit card, and sometimes the paycheck you expected that morning. Deposit insurance does not cover that… The post What Happens When Your Bank Goes Offline, and What..."
+    },
+    {
+      "link": "https://securityboulevard.com/2026/12/pci-dss-asv-scans-vs-penetration-testing-what-does-your-security-program-actually-need/",
+      "title": "PCI DSS ASV Scans vs. Penetration Testing: What Does Your Security Program Actually Need?",
+      "published": "2026-12-26T05:59:24+00:00",
+      "posted": "2026-12-26T14:39:16+00:00",
+      "summary": "Organisations that handle payment card information must protect their systems against cyber threats, data breaches, and unauthorised access. A single security weakness in a payment environment can expose sensitive cardholder information and affect customer trust. This makes regular security..."
+    },
+    {
+      "link": "https://securityboulevard.com/2026/12/best-of-2026-anthropic-microsoft-mcp-server-flaws-shine-a-light-on-ai-security-risks/",
+      "title": "Best of 2026: Anthropic, Microsoft MCP Server Flaws Shine a Light on AI Security Risks",
+      "published": "2026-12-26T14:00:00+00:00",
+      "posted": "2026-12-26T14:39:16+00:00",
+      "summary": "Researchers with Cyata and BlueRock uncovered vulnerabilities in MCP servers from Anthropic and Microsoft, feeding ongoing security worries about MCP and other agentic AI tools and their dual natures as both key parts of the evolving AI world and easy targets for threat actors. The post Best of..."
     }
   ]
 }
