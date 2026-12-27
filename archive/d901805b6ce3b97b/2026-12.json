@@ -365,6 +365,13 @@
       "published": "2026-12-26T18:00:00+00:00",
       "posted": "2026-12-26T19:54:28+00:00",
       "summary": "Reuters reported that U.S. cybersecurity officials are weighing cutting the time federal agencies have to fix critical vulnerabilities from two weeks to three days after Anthropic's Mythos AI model raises the specter of even faster attacks. Security pros say the idea is a good one, but it may be..."
+    },
+    {
+      "link": "https://securityboulevard.com/2026/12/why-first-security-audits-fail/",
+      "title": "Why First Security Audits Fail",
+      "published": "2026-12-26T23:33:06+00:00",
+      "posted": "2026-12-27T04:07:33+00:00",
+      "summary": "The short answer: Throughout my career, I have met many organizations that genuinely believed they were ready for a security or compliance assessment, only to discover significant deficiencies once it began. In my experience, the same five beliefs sit behind… The post Why First Security Audits Fail..."
     }
   ]
 }
