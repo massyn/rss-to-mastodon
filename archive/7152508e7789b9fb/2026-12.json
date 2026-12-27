@@ -22,6 +22,13 @@
       "published": "2026-12-25T10:15:10+00:00",
       "posted": "2026-12-25T15:27:04+00:00",
       "summary": "Wireshark has a new, nifty feature: distribution statistics.\r"
+    },
+    {
+      "link": "https://isc.sans.edu/diary/rss/33656",
+      "title": "Wireshark 5.0.1 Released, (Sun, Dec 27th)",
+      "published": "2026-12-27T09:37:43+00:00",
+      "posted": "2026-12-27T20:19:22+00:00",
+      "summary": "Wireshark release 5.0.1 fixes 17 vulnerabilities and 8 bugs.\r"
     }
   ]
 }

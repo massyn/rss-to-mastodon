@@ -372,6 +372,76 @@
       "published": "2026-12-26T23:33:06+00:00",
       "posted": "2026-12-27T04:07:33+00:00",
       "summary": "The short answer: Throughout my career, I have met many organizations that genuinely believed they were ready for a security or compliance assessment, only to discover significant deficiencies once it began. In my experience, the same five beliefs sit behind… The post Why First Security Audits Fail..."
+    },
+    {
+      "link": "https://securityboulevard.com/2026/12/the-top-27-security-predictions-for-2027-part-2/",
+      "title": "The Top 27 Security Predictions for 2027 (Part 2)",
+      "published": "2026-12-27T10:03:00+00:00",
+      "posted": "2026-12-27T20:19:22+00:00",
+      "summary": "Lohrmann on Cybersecurity The Top 27 Security Predictions for 2027 (Part 2) Welcome to the second installment of our comprehensive annual look at global security industry predictions, forecasts, trends and outlook reports from the top security vendors, magazines, thought leaders… The post The Top..."
+    },
+    {
+      "link": "https://securityboulevard.com/2026/12/safe-to-rely-on-cisos-to-watch-in-finland/",
+      "title": "Safe to Rely On: CISOs to Watch in Finland",
+      "published": "2026-12-27T10:46:13+00:00",
+      "posted": "2026-12-27T20:19:22+00:00",
+      "summary": "Most people judge a service by whether it works when they need it. Water should run, an insurer should answer, a game should keep a player’s details private, and new software should arrive without new risks. Each of those expectations… The post Safe to Rely On: CISOs to Watch in Finland appeared..."
+    },
+    {
+      "link": "https://securityboulevard.com/2026/12/the-security-leaders-behind-payday/",
+      "title": "The Security Leaders Behind Payday",
+      "published": "2026-12-27T10:56:43+00:00",
+      "posted": "2026-12-27T20:19:22+00:00",
+      "summary": "To the person being paid, payday is a number in a bank account. Behind it sits a chain of records and decisions: an employee’s profile in an HR platform, the payment details attached to it, the people allowed to change… The post The Security Leaders Behind Payday appeared first on Security..."
+    },
+    {
+      "link": "https://securityboulevard.com/2026/12/held-in-trust-security-leaders-to-watch-on-the-canadian-prairies/",
+      "title": "Held in Trust: Security Leaders to Watch on the Canadian Prairies",
+      "published": "2026-12-27T10:57:07+00:00",
+      "posted": "2026-12-27T20:19:22+00:00",
+      "summary": "People hand information and money to institutions they may rarely think about. A company files an application. A member pays a bill online. A teacher checks a pension estimate. Behind each of those moments is an institution with its own… The post Held in Trust: Security Leaders to Watch on the..."
+    },
+    {
+      "link": "https://securityboulevard.com/2026/12/most-innovative-enterprise-identity-security-platforms-of-2026/",
+      "title": "Most Innovative Enterprise Identity Security Platforms of 2026",
+      "published": "2026-12-27T11:44:31+00:00",
+      "posted": "2026-12-27T20:19:22+00:00",
+      "summary": "As enterprise environments become increasingly complex, identity integration has become a critical priority for cybersecurity leaders. Organizations must manage access across cloud platforms, legacy applications, hybrid infrastructure, and growing numbers of human and non-human identities. To..."
+    },
+    {
+      "link": "https://securityboulevard.com/2026/12/yubikey-explained-how-fido2-security-keys-work/",
+      "title": "YubiKey Explained: How FIDO2 Security Keys Work",
+      "published": "2026-12-27T14:00:00+00:00",
+      "posted": "2026-12-27T20:19:22+00:00",
+      "summary": "A YubiKey is a small hardware authenticator made by Yubico. You plug it into a USB port or tap it on a phone, and it proves you are the person who registered it. The YubiKey 5 series speaks several protocols,… The post YubiKey Explained: How FIDO2 Security Keys Work appeared first on Security..."
+    },
+    {
+      "link": "https://securityboulevard.com/2026/12/best-of-2026-iran-has-one-card-left-its-pointed-at-your-network/",
+      "title": "Best of 2026: Iran Has One Card Left—It’s Pointed at Your Network",
+      "published": "2026-12-27T14:00:00+00:00",
+      "posted": "2026-12-27T20:19:22+00:00",
+      "summary": "Editor’s note: Originally published February 28, 2026, this was one of Security Boulevard’s most-read stories of the year. In light of today’s attack by the U.S. and Israel on Iran, it is prudent to ask: What can Iran do? Strip away everything Iran had a year ago and ask yourself what’s left. Their..."
+    },
+    {
+      "link": "https://securityboulevard.com/2026/12/daily-ot-security-news-december-27-2026/",
+      "title": "Daily OT Security News: December 27, 2026",
+      "published": "2026-12-27T14:12:10+00:00",
+      "posted": "2026-12-27T20:19:22+00:00",
+      "summary": "Daily OT Security News: December 27, 2026 December 27, 2026 weekend edition, prepared for 06:00 PST (14:00 UTC). Today’s briefing covers recently reported OT-related risks and developments in CatDV media workflows, industrial PHP software, Linux privilege escalation, military cyber strategy… The..."
+    },
+    {
+      "link": "https://securityboulevard.com/2026/12/windows-smb-signing-flaw-has-no-patch-yet-which-workaround-to-use/",
+      "title": "Windows SMB Signing Flaw Has No Patch Yet: Which Workaround to Use",
+      "published": "2026-12-27T16:30:00+00:00",
+      "posted": "2026-12-27T20:19:22+00:00",
+      "summary": "Microsoft has confirmed a flaw in SMB signing, the check that stops file-share traffic from being altered on its way across a network. There is no Windows patch yet. An attacker who can intercept the traffic can forge signed requests,… The post Windows SMB Signing Flaw Has No Patch Yet: Which..."
+    },
+    {
+      "link": "https://securityboulevard.com/2026/12/best-of-2026-shinyhunters-claims-responsibility-for-breach-of-edtech-company-instructure/",
+      "title": "Best of 2026: ShinyHunters Claims Responsibility for Breach of EdTech Company Instructure",
+      "published": "2026-12-27T18:00:00+00:00",
+      "posted": "2026-12-27T20:19:22+00:00",
+      "summary": "The prolific extortion group ShinyHunters claimed responsibility for the breach of Edtech vendor Instructure's systems, stealing 3.65 TB of sensitive information, including names, email addresses, and messages of students, teachers, and others. ShinyHunters also reportedly behind an early attack of..."
     }
   ]
 }
