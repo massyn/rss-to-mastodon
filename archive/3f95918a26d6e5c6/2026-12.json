@@ -113,6 +113,13 @@
       "published": "2026-12-28T09:57:23+00:00",
       "posted": "2026-12-28T11:31:22+00:00",
       "summary": "The company said “limited information” about some customers was accessed and that affected users were told by email. The post UK Telecommunications Company Vodafone Says Digital Business Hit by a Cyberattack appeared first on SecurityWeek."
+    },
+    {
+      "link": "https://www.securityweek.com/mistral-ai-discloses-security-breach-affecting-vibe-users/",
+      "title": "Mistral AI Discloses Security Breach Affecting Vibe Users",
+      "published": "2026-12-28T12:15:22+00:00",
+      "posted": "2026-12-28T18:29:43+00:00",
+      "summary": "An intruder accessed some Vibe sandboxes in early November, potentially exposing customer source code, files and session histories. The post Mistral AI Discloses Security Breach Affecting Vibe Users appeared first on SecurityWeek."
     }
   ]
 }

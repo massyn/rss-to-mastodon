@@ -48,6 +48,38 @@
       "posted": "2026-12-24T15:22:45+00:00",
       "summary": "The move marks another significant shift by the Trump administration from the more restrained approach practiced by previous ones for fear of geopolitical blowback or online escalation between nation-states.",
       "image": "http://cms.therecord.media/uploads/pentagon_dod_sign_88f707b288.jpg"
+    },
+    {
+      "link": "https://therecord.media/krakow-poland-cyberattack-outages",
+      "title": "Cyberattack on Krakow disrupts parking payments, municipal services",
+      "published": "2026-12-28T13:00:00+00:00",
+      "posted": "2026-12-28T18:29:43+00:00",
+      "summary": "A cyberattack on city hall in Krakow, Poland’s second-largest city, has disrupted most of the municipal administration’s electronic services, leaving residents struggling to obtain official documents, make payments and access public transportation services.",
+      "image": "http://cms.therecord.media/uploads/Krakow_Poland_ec19b40baf.jpg"
+    },
+    {
+      "link": "https://therecord.media/france-cyberattack-ransomware-anubis",
+      "title": "French law firm whose clients include Telegram’s Durov confirms cyberattack",
+      "published": "2026-12-28T14:45:00+00:00",
+      "posted": "2026-12-28T18:29:43+00:00",
+      "summary": "A prominent French law firm whose clients have included Telegram founder Pavel Durov and former French President Nicolas Sarkozy confirmed over the weekend that it was hit by a cyberattack after a ransomware group claimed responsibility for the incident.",
+      "image": "http://cms.therecord.media/uploads/Briefcase_b22e074260.jpg"
+    },
+    {
+      "link": "https://therecord.media/coinbase-crypto-theft-cyberattack",
+      "title": "Coinbase confirms security incident after $84 million stolen on Christmas Day",
+      "published": "2026-12-28T16:45:00+00:00",
+      "posted": "2026-12-28T18:29:43+00:00",
+      "summary": "Coinbase suffered a security incident on Christmas that involved the theft of more than $80 million worth of cryptocurrency.",
+      "image": "http://cms.therecord.media/uploads/Coinbase_d8f689fd59.jpg"
+    },
+    {
+      "link": "https://therecord.media/cyberattack-targets-hamburg-hacker-conference",
+      "title": "Cyberattack targets Hamburg hacker conference, sends fake security warnings to attendees",
+      "published": "2026-12-28T17:15:00+00:00",
+      "posted": "2026-12-28T18:29:43+00:00",
+      "summary": "The fraudulent emails, sent in German and English, claimed there was a security threat to the 40th Chaos Communication Congress (40C3) and its attendees.",
+      "image": "http://cms.therecord.media/uploads/hamburg_414c6d3f75.jpg"
     }
   ]
 }

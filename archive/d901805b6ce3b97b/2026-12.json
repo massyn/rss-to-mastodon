@@ -485,6 +485,86 @@
       "posted": "2026-12-28T11:31:22+00:00",
       "summary": "By Byron V. AcohidoMy first story on this beat was about a worm called Blaster.Related: Handing AI the keys to the kingdomThis year, that gap all but vanished.On Dec. 8, Microsoft patched NemesIIS, a flaw that left its web servers… The post MY TAKE: Here’s what 2026 should teach us about AI tools,...",
       "image": "https://securityboulevard.com/wp-content/uploads/2026/08/generated-image-2.png"
+    },
+    {
+      "link": "https://securityboulevard.com/2026/12/eu-ai-act-compliance-roadmap-what-to-document-kovrr-2/",
+      "title": "EU AI Act Compliance Roadmap: What to Document | Kovrr",
+      "published": "2026-12-28T15:02:56+00:00",
+      "posted": "2026-12-28T18:29:43+00:00",
+      "summary": "The EU AI Act reached a turning point this summer, and the headlines got it half right. Obligations for high-risk AI systems were postponed to December 2027 under the Digital Omnibus, adopted in June 2026. The transparency rules under Article… The post EU AI Act Compliance Roadmap: What to Document...",
+      "image": "https://securityboulevard.com/wp-content/uploads/2026/08/generated-image-2.png"
+    },
+    {
+      "link": "https://securityboulevard.com/2026/12/eu-ai-act-deployer-liability-and-article-25-kovrr/",
+      "title": "EU AI Act Deployer Liability and Article 25 | Kovrr",
+      "published": "2026-12-28T15:19:32+00:00",
+      "posted": "2026-12-28T18:29:43+00:00",
+      "summary": "Most enterprises reading the EU AI Act place themselves in the deployer column and stop there. Deployers have a list of operational duties under Article 26, the vendor holds the heavy compliance burden, and the arrangement looks manageable.‍Article 25 is… The post EU AI Act Deployer Liability and...",
+      "image": "https://securityboulevard.com/wp-content/uploads/2026/08/generated-image-2.png"
+    },
+    {
+      "link": "https://securityboulevard.com/2026/12/gatedrelay-your-server-their-relay/",
+      "title": "GatedRelay: Your Server, Their Relay",
+      "published": "2026-12-28T15:39:42+00:00",
+      "posted": "2026-12-28T18:29:43+00:00",
+      "summary": "By Adrian Cheek, Senior Cybercrime Researcher Open working folders on suspected intrusion servers turned up in internet scan records. One led us to at least 329 relay servers, some of which appear to be operating on somebody else’s systems. We… The post GatedRelay: Your Server, Their Relay appeared...",
+      "image": "https://securityboulevard.com/wp-content/uploads/2026/12/u6757569854_dark_dreamy_photo_of_gate._Subtle_backlight_light_7a94e8be-95ff-45f0-8acd-1767a4c7a2d0_3-1024x574.jpg"
+    },
+    {
+      "link": "https://securityboulevard.com/2026/12/why-not-just-use-an-llm-to-detect-secrets/",
+      "title": "Why Not Just Use an LLM to Detect Secrets?",
+      "published": "2026-12-28T16:00:00+00:00",
+      "posted": "2026-12-28T18:29:43+00:00",
+      "summary": "TL;DR$1 million a day vs. a few tens of cents: An LLM can detect secrets such as a hardcoded password, but speed and cost alone rule it out as a standalone engine. Scanning 1 TB of data costs at least… The post Why Not Just Use an LLM to Detect Secrets? appeared first on Security Boulevard.",
+      "image": "https://securityboulevard.com/wp-content/uploads/2026/12/llm-secrets-detection-thumbnail-1024x538.png"
+    },
+    {
+      "link": "https://securityboulevard.com/2026/12/ciso-whisperer-awards-10-leading-ai-endpoint-security-companies-in-2026/",
+      "title": "CISO Whisperer Awards: 10 Leading AI Endpoint Security Companies in 2026",
+      "published": "2026-12-28T16:05:43+00:00",
+      "posted": "2026-12-28T18:29:43+00:00",
+      "summary": "Artificial intelligence is reshaping enterprise cybersecurity, introducing new risks across endpoints, applications, and increasingly autonomous AI agents. As organizations accelerate AI adoption, CISOs face growing pressure to secure new technologies without restricting innovation or slowing down...",
+      "image": "https://securityboulevard.com/wp-content/uploads/2026/12/sasun-bughdaryan-fzPusoj22AY-unsplash-1024x683.webp"
+    },
+    {
+      "link": "https://securityboulevard.com/2026/12/shinyhunters-indictment-how-a-fake-login-page-opened-the-cloud/",
+      "title": "ShinyHunters Indictment: How a Fake Login Page Opened the Cloud",
+      "published": "2026-12-28T16:30:00+00:00",
+      "posted": "2026-12-28T18:29:43+00:00",
+      "summary": "The US has charged two French men as members of ShinyHunters, and the court papers show how a run of break-ins at more than 60 companies worked. The entry point was not a rare software flaw. Developers were sent a… The post ShinyHunters Indictment: How a Fake Login Page Opened the Cloud appeared...",
+      "image": "https://securityboulevard.com/wp-content/uploads/2026/12/shinyhunters-indictment-how-breaches-worked-1024x538.jpg"
+    },
+    {
+      "link": "https://securityboulevard.com/2026/12/antons-security-blog-quarterly-q4-2026/",
+      "title": "Anton’s Security Blog Quarterly Q4 2026",
+      "published": "2026-12-28T16:31:01+00:00",
+      "posted": "2026-12-28T18:29:43+00:00",
+      "summary": "new Anton security quarterly by AntigravityWelcome to a cleaner, tighter edition of Anton’s Security Blog Quarterly, covering Anton on Security on Medium exclusively. Instead of opening with the same all-time list every 90 days, I am flipping the order: what… The post Anton’s Security Blog...",
+      "image": "https://securityboulevard.com/wp-content/uploads/2026/08/generated-image-2.png"
+    },
+    {
+      "link": "https://securityboulevard.com/2026/12/antons-security-blog-quarterly-q4-2026-2/",
+      "title": "Anton’s Security Blog Quarterly Q4 2026",
+      "published": "2026-12-28T16:31:01+00:00",
+      "posted": "2026-12-28T18:29:43+00:00",
+      "summary": "new Anton security quarterly by AntigravityWelcome to a cleaner, tighter edition of Anton’s Security Blog Quarterly, covering Anton on Security on Medium exclusively. Instead of opening with the same all-time list every 90 days, I am flipping the order: what… The post Anton’s Security Blog...",
+      "image": "https://securityboulevard.com/wp-content/uploads/2026/08/generated-image-2.png"
+    },
+    {
+      "link": "https://securityboulevard.com/2026/12/software-composition-analysis-sca-best-practices-how-to-secure-open-source-dependencies/",
+      "title": "Software Composition Analysis (SCA) Best Practices: How to Secure Open-Source Dependencies",
+      "published": "2026-12-28T17:49:03+00:00",
+      "posted": "2026-12-28T18:29:43+00:00",
+      "summary": "Modern businesses or organizations are highly dependent upon open-source software to increase the speed of developing applications. This practice will simultaneously reduce the development cost itself and improve overall efficiency. But using some open-source software components and third-party...",
+      "image": "https://securityboulevard.com/wp-content/uploads/2026/12/Web-2.0-Dec16.-Software-Composition-Ananlysis-SCA-Best-Practices_-How-to-Secure-Open-Source-Dependencies-1024x529.jpg"
+    },
+    {
+      "link": "https://securityboulevard.com/2026/12/best-of-2026-malware-campaign-abuses-booking-com-against-hospitality-sector/",
+      "title": "Best of 2026: Malware Campaign Abuses Booking.com Against Hospitality Sector",
+      "published": "2026-12-28T18:00:00+00:00",
+      "posted": "2026-12-28T18:29:43+00:00",
+      "summary": "Securonix is detailing a multi-stage campaign that starts with a bogus Booking.com message that runs through a ClickFix technique and a fake Blue Screen of Death before dropping the DCRat malware that gives the attackers full remote control of the victim's system. The post Best of 2026: Malware...",
+      "image": "https://securityboulevard.com/wp-content/uploads/2019/03/Fileless-Malware-RSAC.jpg"
     }
   ]
 }

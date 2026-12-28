@@ -15,6 +15,20 @@
       "published": "2026-12-24T16:26:38+00:00",
       "posted": "2026-12-24T20:59:41+00:00",
       "summary": "In December 2026, data from the Commission de la carte d'identité des journalistes professionnels (CCIJP) was published to a hacking forum. Responsible for issuing press cards to professional journalists in France, the CCIJP confirmed that a compromised account had been used to access other users'..."
+    },
+    {
+      "link": "https://haveibeenpwned.com/Breach/MR",
+      "title": "Mouvement Réformateur - 57,678 breached accounts",
+      "published": "2026-12-28T12:28:49+00:00",
+      "posted": "2026-12-28T18:29:43+00:00",
+      "summary": "On Christmas Day 2026, Belgian political party Mouvement Réformateur (MR) suffered a data breach. A group calling itself GoonSec subsequently set up a dedicated website to widely disseminate the data. The breach impacted over 100k current and former party members, elected officials, supporters,..."
+    },
+    {
+      "link": "https://haveibeenpwned.com/Breach/LeakedCx",
+      "title": "Leaked.cx - 327,296 breached accounts",
+      "published": "2026-12-28T14:36:58+00:00",
+      "posted": "2026-12-28T18:29:43+00:00",
+      "summary": "In December 2026, the unreleased music forum Leaked.cx suffered a data breach when an attacker copied its entire database. The data was subsequently published online and included 327k unique email addresses along with usernames, IP addresses, geographic locations, bcrypt password hashes and private..."
     }
   ]
 }
