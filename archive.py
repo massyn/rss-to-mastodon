@@ -18,13 +18,16 @@ def build_record(item, posted: datetime.datetime) -> dict:
     summary = html.unescape(item.summary)
     if len(summary) > SUMMARY_LENGTH:
         summary = summary[:SUMMARY_LENGTH].rsplit(" ", 1)[0] + "..."
-    return {
+    record = {
         "link": item.link,
         "title": html.unescape(item.title),
         "published": item.published_date.astimezone(datetime.timezone.utc).isoformat(),
         "posted": posted.isoformat(timespec="seconds"),
         "summary": summary,
     }
+    if item.image:
+        record["image"] = item.image
+    return record
 
 
 def write_item(item) -> None:

@@ -7,14 +7,16 @@
       "title": "A Valid Signature in the Wrong Zone: DNSSEC Insights From ACM CCS 2026, DNS-OARC 47 and IETF 127",
       "published": "2026-12-22T23:00:48+00:00",
       "posted": "2026-12-23T03:35:42+00:00",
-      "summary": "Analyzing DNSSEC RFCs together reveals hidden cache flaws that let attackers forge validated DNS answers, prompting fixes across major resolvers. The post A Valid Signature in the Wrong Zone: DNSSEC Insights From ACM CCS 2026, DNS-OARC 47 and IETF 127 appeared first on Unit 42."
+      "summary": "Analyzing DNSSEC RFCs together reveals hidden cache flaws that let attackers forge validated DNS answers, prompting fixes across major resolvers. The post A Valid Signature in the Wrong Zone: DNSSEC Insights From ACM CCS 2026, DNS-OARC 47 and IETF 127 appeared first on Unit 42.",
+      "image": "https://unit42.paloaltonetworks.com/wp-content/uploads/2026/12/01_Listicle_Category_1505x922-1.jpg"
     },
     {
       "link": "https://unit42.paloaltonetworks.com/2026-insights-wrapped/",
       "title": "2026 Wrapped: Unit 42 Insights Edition",
       "published": "2026-12-23T23:00:36+00:00",
       "posted": "2026-12-24T04:45:44+00:00",
-      "summary": "Unit 42 recaps its five most popular Insights blogs and offers strategies for security teams planning for 2027. The post 2026 Wrapped: Unit 42 Insights Edition appeared first on Unit 42."
+      "summary": "Unit 42 recaps its five most popular Insights blogs and offers strategies for security teams planning for 2027. The post 2026 Wrapped: Unit 42 Insights Edition appeared first on Unit 42.",
+      "image": "https://unit42.paloaltonetworks.com/wp-content/uploads/2026/12/07_Opinion_Category_1505x922-1.jpg"
     }
   ]
 }

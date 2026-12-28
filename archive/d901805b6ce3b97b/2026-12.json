@@ -427,28 +427,32 @@
       "title": "Daily OT Security News: December 27, 2026",
       "published": "2026-12-27T14:12:10+00:00",
       "posted": "2026-12-27T20:19:22+00:00",
-      "summary": "Daily OT Security News: December 27, 2026 December 27, 2026 weekend edition, prepared for 06:00 PST (14:00 UTC). Today’s briefing covers recently reported OT-related risks and developments in CatDV media workflows, industrial PHP software, Linux privilege escalation, military cyber strategy… The..."
+      "summary": "Daily OT Security News: December 27, 2026 December 27, 2026 weekend edition, prepared for 06:00 PST (14:00 UTC). Today’s briefing covers recently reported OT-related risks and developments in CatDV media workflows, industrial PHP software, Linux privilege escalation, military cyber strategy… The...",
+      "image": "https://securityboulevard.com/wp-content/uploads/2026/08/generated-image-2.png"
     },
     {
       "link": "https://securityboulevard.com/2026/12/windows-smb-signing-flaw-has-no-patch-yet-which-workaround-to-use/",
       "title": "Windows SMB Signing Flaw Has No Patch Yet: Which Workaround to Use",
       "published": "2026-12-27T16:30:00+00:00",
       "posted": "2026-12-27T20:19:22+00:00",
-      "summary": "Microsoft has confirmed a flaw in SMB signing, the check that stops file-share traffic from being altered on its way across a network. There is no Windows patch yet. An attacker who can intercept the traffic can forge signed requests,… The post Windows SMB Signing Flaw Has No Patch Yet: Which..."
+      "summary": "Microsoft has confirmed a flaw in SMB signing, the check that stops file-share traffic from being altered on its way across a network. There is no Windows patch yet. An attacker who can intercept the traffic can forge signed requests,… The post Windows SMB Signing Flaw Has No Patch Yet: Which...",
+      "image": "https://securityboulevard.com/wp-content/uploads/2026/12/smb-signing-flaw-no-windows-patch-1024x538.jpg"
     },
     {
       "link": "https://securityboulevard.com/2026/12/best-of-2026-shinyhunters-claims-responsibility-for-breach-of-edtech-company-instructure/",
       "title": "Best of 2026: ShinyHunters Claims Responsibility for Breach of EdTech Company Instructure",
       "published": "2026-12-27T18:00:00+00:00",
       "posted": "2026-12-27T20:19:22+00:00",
-      "summary": "The prolific extortion group ShinyHunters claimed responsibility for the breach of Edtech vendor Instructure's systems, stealing 3.65 TB of sensitive information, including names, email addresses, and messages of students, teachers, and others. ShinyHunters also reportedly behind an early attack of..."
+      "summary": "The prolific extortion group ShinyHunters claimed responsibility for the breach of Edtech vendor Instructure's systems, stealing 3.65 TB of sensitive information, including names, email addresses, and messages of students, teachers, and others. ShinyHunters also reportedly behind an early attack of...",
+      "image": "https://securityboulevard.com/wp-content/uploads/2018/08/C-Suite-Data-Breach.jpg"
     },
     {
       "link": "https://securityboulevard.com/2026/12/inside-the-updated-ai-governance-suite-dashboard-kovrr-2/",
       "title": "Inside the Updated AI Governance Suite Dashboard | Kovrr",
       "published": "2026-12-27T20:46:11+00:00",
       "posted": "2026-12-28T04:36:49+00:00",
-      "summary": "‍TL;DR‍Kovrr’s AI Governance Suite home dashboard has been enhanced to better reflect day-to-day operational oversight.Existing capabilities for AI visibility, quantified exposure, and governance tracking are now consolidated in a single operational view.Active GenAI models and risk scenarios are..."
+      "summary": "‍TL;DR‍Kovrr’s AI Governance Suite home dashboard has been enhanced to better reflect day-to-day operational oversight.Existing capabilities for AI visibility, quantified exposure, and governance tracking are now consolidated in a single operational view.Active GenAI models and risk scenarios are...",
+      "image": "https://securityboulevard.com/wp-content/uploads/2026/08/generated-image-2.png"
     }
   ]
 }

@@ -8,6 +8,7 @@ import re
 import shutil
 from html import escape
 from pathlib import Path
+from urllib.parse import urlsplit
 
 logger = logging.getLogger(__name__)
 
@@ -17,7 +18,7 @@ PAGE = """<!doctype html>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#202327" media="(prefers-color-scheme: light)">
-<meta name="theme-color" content="#18191c" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#2e323a" media="(prefers-color-scheme: dark)">
 <title>Security News: {month}</title>
 <script>
 // Follow the device's light/dark setting; set before the body renders so there is no flash
@@ -89,12 +90,42 @@ def load_items(archive_dir: Path) -> list[dict]:
     return items
 
 
+def is_web_address(url: str) -> bool:
+    # Addresses come from third-party feeds, so nothing else is linked or loaded
+    return url.startswith(("https://", "http://"))
+
+
+def render_avatar(item: dict) -> str:
+    """The publisher's site icon, over its initial in case the icon will not load."""
+    icon = ""
+    if is_web_address(item["link"]):
+        host = escape(urlsplit(item["link"]).netloc)
+        icon = (
+            f'<img class="feed-icon" src="https://{host}/favicon.ico" alt="" '
+            'loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()">'
+        )
+    return (
+        '<span class="rounded-circle bg-secondary text-white fw-bold d-inline-flex '
+        'align-items-center justify-content-center feed-avatar">'
+        f'{escape(item["source"][:1].upper())}{icon}</span>'
+    )
+
+
+def render_image(item: dict) -> str:
+    url = item.get("image", "")
+    if not is_web_address(url):
+        return ""
+    return (
+        f'<img class="card-image rounded mb-2" src="{escape(url)}" alt="" '
+        'loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()">'
+    )
+
+
 def render_card(item: dict) -> str:
     published = datetime.datetime.fromisoformat(item["published"])
     title = escape(item["title"])
-    # Links come from third-party feeds, so only web addresses become clickable
     more = ""
-    if item["link"].startswith(("https://", "http://")):
+    if is_web_address(item["link"]):
         link = f'href="{escape(item["link"])}" rel="noopener"'
         title = f'<a {link} class="text-decoration-none card-title-link">{title}</a>'
         more = f'<a {link} class="small fw-semibold text-decoration-none">Read full article ↗</a>'
@@ -103,13 +134,13 @@ def render_card(item: dict) -> str:
     return (
         f'<article class="card timeline-card mb-4" data-feed="{source}"><div class="card-body">'
         '<div class="d-flex align-items-center gap-2 mb-2">'
-        '<span class="rounded-circle bg-secondary text-white fw-bold d-inline-flex '
-        f'align-items-center justify-content-center feed-avatar">{escape(item["source"][:1].upper())}</span>'
+        f"{render_avatar(item)}"
         '<div class="d-flex flex-column lh-sm">'
         f'<span class="fw-semibold small">{source}</span>'
         f'<span class="small text-body-secondary">{published:%H:%M}</span>'
         "</div></div>"
         f'<h3 class="h5 fw-bold mb-2">{title}</h3>'
+        f"{render_image(item)}"
         f'<p class="card-text text-body-secondary mb-2">{summary}</p>'
         f"{more}"
         "</div></article>"

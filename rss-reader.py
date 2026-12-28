@@ -13,6 +13,7 @@ from mastodon import Mastodon
 import socket
 from dotenv import load_dotenv
 from archive import write_item
+from images import extract_image
 
 load_dotenv()
 socket.setdefaulttimeout(10)          # seconds  ← change once, applies everywhere
@@ -31,6 +32,7 @@ class FeedItem:
     published_date: datetime.datetime
     content_hash: str
     feed_url: str = ''
+    image: str = ''
     
     def __post_init__(self):
         if not self.content_hash:
@@ -111,7 +113,8 @@ class RSSReader:
                     summary=summary,
                     link=link,
                     published_date=published_date,
-                    content_hash=''
+                    content_hash='',
+                    image=extract_image(entry)
                 )
                 
                 data.append(item)
