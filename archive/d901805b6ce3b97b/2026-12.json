@@ -442,6 +442,13 @@
       "published": "2026-12-27T18:00:00+00:00",
       "posted": "2026-12-27T20:19:22+00:00",
       "summary": "The prolific extortion group ShinyHunters claimed responsibility for the breach of Edtech vendor Instructure's systems, stealing 3.65 TB of sensitive information, including names, email addresses, and messages of students, teachers, and others. ShinyHunters also reportedly behind an early attack of..."
+    },
+    {
+      "link": "https://securityboulevard.com/2026/12/inside-the-updated-ai-governance-suite-dashboard-kovrr-2/",
+      "title": "Inside the Updated AI Governance Suite Dashboard | Kovrr",
+      "published": "2026-12-27T20:46:11+00:00",
+      "posted": "2026-12-28T04:36:49+00:00",
+      "summary": "‍TL;DR‍Kovrr’s AI Governance Suite home dashboard has been enhanced to better reflect day-to-day operational oversight.Existing capabilities for AI visibility, quantified exposure, and governance tracking are now consolidated in a single operational view.Active GenAI models and risk scenarios are..."
     }
   ]
 }

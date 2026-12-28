@@ -218,6 +218,13 @@
       "published": "2026-12-26T08:47:44+00:00",
       "posted": "2026-12-26T14:39:16+00:00",
       "summary": "Italian payments group Nexi has disclosed that it detected unauthorized access to its systems, allowing the attackers to harvest sensitive payment transaction data from a \"limited number\" of customers. The incident, which it detected on December 10, 2026, allowed unknown attackers to steal certain..."
+    },
+    {
+      "link": "https://thehackernews.com/2026/12/vim-flaw-can-run-commands-when-users.html",
+      "title": "Vim Flaw Can Run Commands When Users Open a Text File Despite Strict Modeline Checks",
+      "published": "2026-12-28T03:04:29+00:00",
+      "posted": "2026-12-28T04:36:50+00:00",
+      "summary": "Opening a specially crafted text file in a vulnerable version of terminal Vim can run operating system commands with the privileges of the person who opened it, the Vim project warned yesterday. The editor's strict modeline setting, which limits what a file is allowed to change, does not prevent..."
     }
   ]
 }
