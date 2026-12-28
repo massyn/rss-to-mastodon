@@ -16,16 +16,16 @@
 }
 
 :root[data-bs-theme="dark"] {
-    --color-bg: #121315;
-    --color-card-bg: #1c1d21;
-    --color-border: #2e3036;
+    --color-bg: #24272d;
+    --color-card-bg: #2e323a;
+    --color-border: #434955;
     --color-fg: #e8e8ea;
     --color-primary: #fb923c;
     --color-primary-rgb: 251, 146, 60;
     --color-primary-hover: #fdba74;
-    --color-navbar: #18191c;
-    --color-card-shadow: rgba(0, 0, 0, .4);
-    --color-card-shadow-hover: rgba(0, 0, 0, .6);
+    --color-navbar: #2e323a;
+    --color-card-shadow: rgba(0, 0, 0, .2);
+    --color-card-shadow-hover: rgba(0, 0, 0, .35);
 }
 
 /* Point Bootstrap's own colours at the palette, in both light and dark themes. */
@@ -95,6 +95,27 @@
     height: 2rem;
     flex-shrink: 0;
     font-size: .8rem;
+    position: relative;
+    overflow: hidden;
+}
+
+/* Sits over the initial; white behind it so dark icons show in the dark theme. */
+.feed-icon {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    padding: .25rem;
+    background-color: #fff;
+}
+
+/* A fixed shape, so cards do not jump as pictures load. */
+.card-image {
+    display: block;
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
 }
 
 /* Feed filter and search, carried in the navbar. */
