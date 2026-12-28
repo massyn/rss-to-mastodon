@@ -453,6 +453,38 @@
       "posted": "2026-12-28T04:36:49+00:00",
       "summary": "‍TL;DR‍Kovrr’s AI Governance Suite home dashboard has been enhanced to better reflect day-to-day operational oversight.Existing capabilities for AI visibility, quantified exposure, and governance tracking are now consolidated in a single operational view.Active GenAI models and risk scenarios are...",
       "image": "https://securityboulevard.com/wp-content/uploads/2026/08/generated-image-2.png"
+    },
+    {
+      "link": "https://securityboulevard.com/2026/12/2026-security-predictions-what-we-got-right-wrong-and-didnt-see-coming/",
+      "title": "2026 Security Predictions: What We Got Right, Wrong, and Didn’t See Coming",
+      "published": "2026-12-28T05:00:09+00:00",
+      "posted": "2026-12-28T11:31:22+00:00",
+      "summary": "A year after putting their 2026 predictions on the record, Tom Eston, Scott Wright, and Kevin Tackett roll the tape and score the results. They revisit AI-assisted penetration testing, privacy legislation, CISA capacity, AI regulation, training-data copyright disputes, and the… The post 2026...",
+      "image": "https://securityboulevard.com/wp-content/uploads/2026/12/EP465-1400x1400x-1024x1024.jpg"
+    },
+    {
+      "link": "https://securityboulevard.com/2026/12/soc-2-and-iso-27001-without-doing-the-work-twice/",
+      "title": "SOC 2 and ISO 27001 Without Doing the Work Twice",
+      "published": "2026-12-28T08:02:30+00:00",
+      "posted": "2026-12-28T11:31:22+00:00",
+      "summary": "The short answer: SOC 2 and ISO 27001 ask for much of the same security work: access control, change management, risk assessment, vendor management, incident response, backup and monitoring. The duplicated effort comes from running them as two separate projects… The post SOC 2 and ISO 27001 Without...",
+      "image": "https://securityboulevard.com/wp-content/uploads/2026/12/soc-2-and-iso-27001-without-doing-the-work-twice-card-1024x538.webp"
+    },
+    {
+      "link": "https://securityboulevard.com/2026/12/privileged-access-workstations-and-tiering-for-a-small-active-directory-estate-common-mistakes-and-how-to-fix-them/",
+      "title": "Privileged access workstations and tiering for a small Active Directory estate: common mistakes and how to fix them",
+      "published": "2026-12-28T09:38:00+00:00",
+      "posted": "2026-12-28T11:31:22+00:00",
+      "summary": "Privileged access workstations and tiering for a small Active Directory estate work when they are treated as a hard trust boundary, not a naming convention. The common mistakes are usually practical ones, such as mixing admin and user activity, allowing… The post Privileged access workstations and...",
+      "image": "https://securityboulevard.com/wp-content/uploads/2026/12/featured_image-12-1-1024x538.jpg"
+    },
+    {
+      "link": "https://securityboulevard.com/2026/12/my-take-heres-what-2026-should-teach-us-about-ai-tools-software-flaws-and-the-work-ahead/",
+      "title": "MY TAKE: Here’s what 2026 should teach us about AI tools, software flaws and the work ahead",
+      "published": "2026-12-28T09:38:43+00:00",
+      "posted": "2026-12-28T11:31:22+00:00",
+      "summary": "By Byron V. AcohidoMy first story on this beat was about a worm called Blaster.Related: Handing AI the keys to the kingdomThis year, that gap all but vanished.On Dec. 8, Microsoft patched NemesIIS, a flaw that left its web servers… The post MY TAKE: Here’s what 2026 should teach us about AI tools,...",
+      "image": "https://securityboulevard.com/wp-content/uploads/2026/08/generated-image-2.png"
     }
   ]
 }
