@@ -120,6 +120,34 @@
       "published": "2026-12-28T12:15:22+00:00",
       "posted": "2026-12-28T18:29:43+00:00",
       "summary": "An intruder accessed some Vibe sandboxes in early November, potentially exposing customer source code, files and session histories. The post Mistral AI Discloses Security Breach Affecting Vibe Users appeared first on SecurityWeek."
+    },
+    {
+      "link": "https://www.securityweek.com/industrial-automation-giant-phoenix-contact-hit-by-cyberattack/",
+      "title": "Industrial Automation Giant Phoenix Contact Hit by Cyberattack",
+      "published": "2026-12-29T08:22:46+00:00",
+      "posted": "2026-12-29T11:58:39+00:00",
+      "summary": "The German company has taken IT systems offline after hackers stole data in what appears to be preparation for a ransomware attack. The post Industrial Automation Giant Phoenix Contact Hit by Cyberattack appeared first on SecurityWeek."
+    },
+    {
+      "link": "https://www.securityweek.com/papercut-rolls-out-patches-for-exploited-zero-days/",
+      "title": "PaperCut Rolls Out Patches for Exploited Zero-Days",
+      "published": "2026-12-29T08:42:00+00:00",
+      "posted": "2026-12-29T11:58:39+00:00",
+      "summary": "PaperCut has fixed 7 flaws, warning that attackers have been chaining up to 4 to achieve remote code execution. The post PaperCut Rolls Out Patches for Exploited Zero-Days appeared first on SecurityWeek."
+    },
+    {
+      "link": "https://www.securityweek.com/halopsa-zero-day-halo2shell-exploited-one-day-after-disclosure/",
+      "title": "HaloPSA Zero-Day Halo2Shell Exploited One Day After Disclosure",
+      "published": "2026-12-29T10:25:43+00:00",
+      "posted": "2026-12-29T11:58:39+00:00",
+      "summary": "Halo has patched all hosted instances, but threat actors are targeting self-hosted deployments. The post HaloPSA Zero-Day Halo2Shell Exploited One Day After Disclosure appeared first on SecurityWeek."
+    },
+    {
+      "link": "https://www.securityweek.com/citrix-cloud-service-hacked-via-known-apache-vulnerability/",
+      "title": "Citrix Cloud Service Hacked via Known Apache Vulnerability",
+      "published": "2026-12-29T10:50:00+00:00",
+      "posted": "2026-12-29T11:58:39+00:00",
+      "summary": "An attacker exploited an Apache Axis flaw in Citrix’s Endpoint Management cloud service, stealing customer data. The post Citrix Cloud Service Hacked via Known Apache Vulnerability appeared first on SecurityWeek."
     }
   ]
 }

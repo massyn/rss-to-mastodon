@@ -597,6 +597,62 @@
       "posted": "2026-12-29T02:44:26+00:00",
       "summary": "Most explanations of financial cyber risk modeling cover what it is. The more useful material is what surprises people once they have a model in front of them, because several of the outputs run against intuition and get misread in… The post 7 Things People Get Wrong About Cyber Risk Numbers |...",
       "image": "https://securityboulevard.com/wp-content/uploads/2026/08/generated-image-2.png"
+    },
+    {
+      "link": "https://securityboulevard.com/2026/12/what-security-risks-are-you-carrying-into-2027/",
+      "title": "What Security Risks Are You Carrying Into 2027?",
+      "published": "2026-12-29T03:05:00+00:00",
+      "posted": "2026-12-29T11:58:39+00:00",
+      "summary": "Dhaval Damania, EVP, Cybersecurity & IT December 29, 2026 “You won’t resolve every security issue before year-end, but you should know where your organization faces the greatest exposure.” Key Takeaways Changes in employees, vendors, and technology can create security risks… The post What Security...",
+      "image": "https://securityboulevard.com/wp-content/uploads/2026/12/Ryan-Greyslack-July-01-2026-at-15.24.43-21-1024x1024.png"
+    },
+    {
+      "link": "https://securityboulevard.com/2026/12/one-year-three-lenses-when-ai-learned-to-act/",
+      "title": "One Year, Three Lenses: When AI Learned to Act",
+      "published": "2026-12-29T03:05:16+00:00",
+      "posted": "2026-12-29T11:58:39+00:00",
+      "summary": "Of the bi-weekly conversations I recorded on Innovator Coffee in 2026, one of the words that stayed with me came from two of my youngest guests: fearless.They were AI founders, aged 15 and 26. One had started a company before… The post One Year, Three Lenses: When AI Learned to Act appeared first...",
+      "image": "https://securityboulevard.com/wp-content/uploads/2026/12/https3A2F2Fsubstack-post-media.s3.amazonaws.com2Fpublic2Fimages2Fc63b99ef-cad5-4cbb-a201-c8f7a99d98b7_740x490.jpg"
+    },
+    {
+      "link": "https://securityboulevard.com/2026/12/devrel-for-the-agent-era-growing-github-npm-and-community-when-agents-pick/",
+      "title": "DevRel for the Agent Era: Growing GitHub, npm and Community When Agents Pick",
+      "published": "2026-12-29T04:30:00+00:00",
+      "posted": "2026-12-29T11:58:39+00:00",
+      "summary": "Your next million users will ask an agent, not a forum Developer relations now has two audiences: the developer, and the coding agent that reads your repo, docs and package before deciding whether to use you. In Stack Overflow's 2025… The post DevRel for the Agent Era: Growing GitHub, npm and...",
+      "image": "https://securityboulevard.com/wp-content/uploads/2026/12/devrel-agent-era-1024x538.jpg"
+    },
+    {
+      "link": "https://securityboulevard.com/2026/12/who-got-hacked-in-2026-the-years-biggest-cyberattacks/",
+      "title": "Who Got Hacked in 2026? The Year’s Biggest Cyberattacks",
+      "published": "2026-12-29T06:24:13+00:00",
+      "posted": "2026-12-29T11:58:39+00:00",
+      "summary": "Cybersecurity incidents in 2026 have highlighted the growing scale and complexity of threats targeting organisations across the world. From large-scale data breaches and ransomware attacks to AI-assisted intrusions, zero-day vulnerabilities, and third-party compromises, hackers continued to exploit...",
+      "image": "https://securityboulevard.com/wp-content/uploads/2026/12/Cyber-Incidents-1024x529.webp"
+    },
+    {
+      "link": "https://securityboulevard.com/2026/12/why-fedramp-efforts-fail-before-the-assessment-begins/",
+      "title": "Why FedRAMP Efforts Fail Before the Assessment Begins",
+      "published": "2026-12-29T08:02:42+00:00",
+      "posted": "2026-12-29T11:58:39+00:00",
+      "summary": "The short answer: Most FedRAMP efforts that fail do so long before a 3PAO arrives. In my experience, the root cause is usually the design: a network that was never built for a federal boundary, an authorization boundary drawn too… The post Why FedRAMP Efforts Fail Before the Assessment Begins...",
+      "image": "https://securityboulevard.com/wp-content/uploads/2026/12/why-fedramp-efforts-fail-before-the-assessment-begins-card-1024x538.webp"
+    },
+    {
+      "link": "https://securityboulevard.com/2026/12/the-cvss-10-wake-up-call-pluto-security-uncovers-critical-vulnerability-in-bytedances-ai-agent/",
+      "title": "The CVSS 10 Wake-Up Call: Pluto Security Uncovers Critical Vulnerability in ByteDance’s AI Agent",
+      "published": "2026-12-29T09:30:07+00:00",
+      "posted": "2026-12-29T11:58:39+00:00",
+      "summary": "The rapid adoption of AI agents is creating a new category of security challenges for organizations, particularly as these tools gain the ability to interact directly with computers, execute commands, and access files. A newly disclosed vulnerability in UI-TARS, an… The post The CVSS 10 Wake-Up...",
+      "image": "https://securityboulevard.com/wp-content/uploads/2026/12/Pluto-1-1024x683.webp"
+    },
+    {
+      "link": "https://securityboulevard.com/2026/12/how-often-should-a-small-business-test-its-backups-and-what-should-each-test-prove/",
+      "title": "How often should a small business test its backups, and what should each test prove?",
+      "published": "2026-12-29T10:19:00+00:00",
+      "posted": "2026-12-29T11:58:39+00:00",
+      "summary": "This checklist helps you decide how often to test backups, and what each test should prove, so you can be confident that recovery will work when the business needs it. Use it when you are setting a backup schedule, reviewing… The post How often should a small business test its backups, and what...",
+      "image": "https://securityboulevard.com/wp-content/uploads/2026/12/featured_image-14-1024x538.jpg"
     }
   ]
 }

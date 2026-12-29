@@ -29,6 +29,13 @@
       "published": "2026-12-27T09:37:43+00:00",
       "posted": "2026-12-27T20:19:22+00:00",
       "summary": "Wireshark release 5.0.1 fixes 17 vulnerabilities and 8 bugs.\r"
+    },
+    {
+      "link": "https://isc.sans.edu/diary/rss/33658",
+      "title": "Scan or Attack? 51 ToolShell Requests Hit My Honeypot [Guest Diary], (Tue, Dec 29th)",
+      "published": "2026-12-29T11:22:43+00:00",
+      "posted": "2026-12-29T11:58:39+00:00",
+      "summary": "[This is a Guest Diary by Trevor Baumann, an ISC intern as part of the SANS.edu BACS program]\r"
     }
   ]
 }
