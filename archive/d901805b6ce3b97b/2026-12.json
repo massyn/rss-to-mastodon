@@ -565,6 +565,38 @@
       "posted": "2026-12-28T18:29:43+00:00",
       "summary": "Securonix is detailing a multi-stage campaign that starts with a bogus Booking.com message that runs through a ClickFix technique and a fake Blue Screen of Death before dropping the DCRat malware that gives the attackers full remote control of the victim's system. The post Best of 2026: Malware...",
       "image": "https://securityboulevard.com/wp-content/uploads/2019/03/Fileless-Malware-RSAC.jpg"
+    },
+    {
+      "link": "https://securityboulevard.com/2026/12/what-ceos-should-ask-their-cybersecurity-consultancy-after-deloitte/",
+      "title": "What CEOs Should Ask Their Cybersecurity Consultancy After Deloitte",
+      "published": "2026-12-28T19:03:03+00:00",
+      "posted": "2026-12-29T02:44:26+00:00",
+      "summary": "There is a particular irony in Deloitte suffering yet another cyber breach. One of the world’s largest consulting, auditing and risk management firms advises organizations on identifying and mitigating risk. Yet once again, it finds itself on the wrong side of a cyber incident — this time a...",
+      "image": "https://securityboulevard.com/wp-content/uploads/2026/12/Audit-Reports-Beside-a-Closed-Laptop-1024x400.jpeg"
+    },
+    {
+      "link": "https://securityboulevard.com/2026/12/breach-of-confidence-28-december-2026/",
+      "title": "Breach of Confidence — 28 December 2026",
+      "published": "2026-12-28T19:30:01+00:00",
+      "posted": "2026-12-29T02:44:26+00:00",
+      "summary": "I spent ten minutes this week hunting for a dentist appointment I was certain I’d booked. It turned out I had put it in the wrong calendar, which, given this week’s stories, feels oddly topical. Here’s what caught my eye.… The post Breach of Confidence — 28 December 2026 appeared first on Security...",
+      "image": "https://securityboulevard.com/wp-content/uploads/2026/08/generated-image-2.png"
+    },
+    {
+      "link": "https://securityboulevard.com/2026/12/renewing-your-passport-the-ftc-warns-about-fake-passport-websites/",
+      "title": "Renewing Your Passport? The FTC Warns About Fake Passport Websites",
+      "published": "2026-12-28T20:00:00+00:00",
+      "posted": "2026-12-29T02:44:26+00:00",
+      "summary": "Why this matters to you: A passport application holds everything an identity thief wants: your full name, birth date, Social Security number and address. The FTC is warning about websites that pretend to be connected to the U.S. State Department’s… The post Renewing Your Passport? The FTC Warns...",
+      "image": "https://securityboulevard.com/wp-content/uploads/2026/12/fake-passport-websites-ftc-warning-card-1024x538.webp"
+    },
+    {
+      "link": "https://securityboulevard.com/2026/12/7-things-people-get-wrong-about-cyber-risk-numbers-kovrr-2/",
+      "title": "7 Things People Get Wrong About Cyber Risk Numbers | Kovrr",
+      "published": "2026-12-28T21:20:54+00:00",
+      "posted": "2026-12-29T02:44:26+00:00",
+      "summary": "Most explanations of financial cyber risk modeling cover what it is. The more useful material is what surprises people once they have a model in front of them, because several of the outputs run against intuition and get misread in… The post 7 Things People Get Wrong About Cyber Risk Numbers |...",
+      "image": "https://securityboulevard.com/wp-content/uploads/2026/08/generated-image-2.png"
     }
   ]
 }

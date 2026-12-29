@@ -80,6 +80,22 @@
       "posted": "2026-12-28T18:29:43+00:00",
       "summary": "The fraudulent emails, sent in German and English, claimed there was a security threat to the 40th Chaos Communication Congress (40C3) and its attendees.",
       "image": "http://cms.therecord.media/uploads/hamburg_414c6d3f75.jpg"
+    },
+    {
+      "link": "https://therecord.media/cyberattack-disrupts-access-to-science-journals",
+      "title": "Cyberattack disrupts access to hundreds of scientific journals",
+      "published": "2026-12-28T18:59:00+00:00",
+      "posted": "2026-12-29T02:44:26+00:00",
+      "summary": "Springer Nature, which reportedly hosts more than 13 percent of the world’s scientific papers, said in a Sunday press release that there is no evidence that research records have been affected by the breach.",
+      "image": "http://cms.therecord.media/uploads/brain_1_65ffe32af5.jpg"
+    },
+    {
+      "link": "https://therecord.media/arizona-cyberattack-university-ai",
+      "title": "University of Arizona delays classes after cyberattack",
+      "published": "2026-12-28T19:15:00+00:00",
+      "posted": "2026-12-29T02:44:26+00:00",
+      "summary": "A cyberattack forced the University of Arizona to shut down most campus systems and delay winter classes.",
+      "image": "http://cms.therecord.media/uploads/U_of_Arizona_5e12a8de27.jpg"
     }
   ]
 }
