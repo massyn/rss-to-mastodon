@@ -96,6 +96,46 @@
       "posted": "2026-12-29T02:44:26+00:00",
       "summary": "A cyberattack forced the University of Arizona to shut down most campus systems and delay winter classes.",
       "image": "http://cms.therecord.media/uploads/U_of_Arizona_5e12a8de27.jpg"
+    },
+    {
+      "link": "https://therecord.media/russia-ukraine-cyber-arrest-fsb",
+      "title": "Russia arrests cybersecurity executive suspected of spying for Ukraine",
+      "published": "2026-12-29T13:00:00+00:00",
+      "posted": "2026-12-29T19:46:50+00:00",
+      "summary": "Russia’s Federal Security Service (FSB) said it arrested the head of a Russian cybersecurity company, accusing him of using his professional access to computer networks to spy for Ukraine.",
+      "image": "http://cms.therecord.media/uploads/FSB_Moscow_37efaae36d.jpg"
+    },
+    {
+      "link": "https://therecord.media/yale-new-haven-health-to-pay-7-million-for-breach",
+      "title": "Yale New Haven Health to pay $7 million for cybersecurity failings leading to 2025 breach",
+      "published": "2026-12-29T13:27:00+00:00",
+      "posted": "2026-12-29T19:46:50+00:00",
+      "summary": "The attorneys general of New York, Connecticut and Massachusetts alleged that a hacker gained access to the academic health system — and data for about 5.83 million patients — after a firewall engineer temporarily turned off multifactor identification protocols that protected its virtual private...",
+      "image": "http://cms.therecord.media/uploads/Yale_New_Haven_Hospital_1_a8b733c22b.jpg"
+    },
+    {
+      "link": "https://therecord.media/citrix-cyberattack-breach-cloud",
+      "title": "Citrix says breach exposed customers’ device management credentials",
+      "published": "2026-12-29T13:30:00+00:00",
+      "posted": "2026-12-29T19:46:50+00:00",
+      "summary": "Citrix said an attacker broke into one of its cloud services on Christmas Eve and stole customer data, potentially exposing the passwords and keys organizations use to manage their employees’ phones and laptops.",
+      "image": "http://cms.therecord.media/uploads/ave_calvar_8_8xu_Jp8_M_unsplash_a03b8ab318.jpg"
+    },
+    {
+      "link": "https://therecord.media/google-gemini-cyberattack-ai",
+      "title": "Testing environment for two AI models penetrated by attacker, Google says",
+      "published": "2026-12-29T15:45:00+00:00",
+      "posted": "2026-12-29T19:46:50+00:00",
+      "summary": "A cyber intruder was able to exploit a vulnerability involving a Google employee credential to steal copies of the Gemini 4 Hydrogen and Gemini 4 Carbon AI models from a testing environment, the company said.",
+      "image": "http://cms.therecord.media/uploads/Google_1_86308e03b0.jpg"
+    },
+    {
+      "link": "https://therecord.media/starlink-hack-vienna-students",
+      "title": "Two Vienna students hacked a Starlink dish, netting $100,000 SpaceX bounty",
+      "published": "2026-12-29T16:45:00+00:00",
+      "posted": "2026-12-29T19:46:50+00:00",
+      "summary": "Two university students in Vienna who bought second-hand Starlink dishes found a way to seize control of one of the satellite terminals’ operating systems, earning a $100,000 bug bounty from SpaceX.",
+      "image": "http://cms.therecord.media/uploads/Wien_Space_X_1_395347c586.jpg"
     }
   ]
 }

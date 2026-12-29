@@ -653,6 +653,86 @@
       "posted": "2026-12-29T11:58:39+00:00",
       "summary": "This checklist helps you decide how often to test backups, and what each test should prove, so you can be confident that recovery will work when the business needs it. Use it when you are setting a backup schedule, reviewing… The post How often should a small business test its backups, and what...",
       "image": "https://securityboulevard.com/wp-content/uploads/2026/12/featured_image-14-1024x538.jpg"
+    },
+    {
+      "link": "https://securityboulevard.com/2026/12/wyoming-declares-state-of-emergency-after-series-of-ai-driven-cyberattacks/",
+      "title": "Wyoming Declares State of Emergency After Series of AI-Driven Cyberattacks",
+      "published": "2026-12-29T15:18:29+00:00",
+      "posted": "2026-12-29T19:46:50+00:00",
+      "summary": "Wyoming's governor this week declared a state of emergency after a series of AI-powered cyberattacks against state agencies this month. Wyoming is a microcosm of a larger pattern of bad actors using AI to launch complex attacks at scale against governments at the federal, state, and local levels....",
+      "image": "https://securityboulevard.com/wp-content/uploads/2026/11/ai_cyberattacks_securityboulevard_820x320.jpg"
+    },
+    {
+      "link": "https://securityboulevard.com/2026/12/nobody-has-ever-read-your-privacy-policy/",
+      "title": "Nobody Has Ever Read Your Privacy Policy",
+      "published": "2026-12-29T15:23:00+00:00",
+      "posted": "2026-12-29T19:46:50+00:00",
+      "summary": "My email pinged while I was waiting for the kettle. Subject line: “We’ve updated our Privacy Policy.” It was from a company I’d forgotten I had an account with. I couldn’t tell you what I bought from them. Possibly a… The post Nobody Has Ever Read Your Privacy Policy appeared first on Security...",
+      "image": "https://securityboulevard.com/wp-content/uploads/2026/08/generated-image-2.png"
+    },
+    {
+      "link": "https://securityboulevard.com/2026/12/what-2026-taught-us-about-social-engineering-7-lessons/",
+      "title": "What 2026 Taught Us About Social Engineering: 7 Lessons",
+      "published": "2026-12-29T15:50:17+00:00",
+      "posted": "2026-12-29T19:46:50+00:00",
+      "summary": "TL;DR: Many 2026 social engineering attacks could have been stopped one step earlier than the moment an employee had to decide, such as at a hotel switchboard, a help desk, or a hiring handoff. Look for the first routine favor… The post What 2026 Taught Us About Social Engineering: 7 Lessons...",
+      "image": "https://securityboulevard.com/wp-content/uploads/2026/12/doppel-hero-attack-timeline-2400x126020_6_201-1024x538.jpg"
+    },
+    {
+      "link": "https://securityboulevard.com/2026/12/paying-a-parking-ticket-or-tax-bill-online-card-thieves-were-hiding-on-300-real-payment-pages/",
+      "title": "Paying a Parking Ticket or Tax Bill Online? Card Thieves Were Hiding on 300+ Real Payment Pages",
+      "published": "2026-12-29T16:00:00+00:00",
+      "posted": "2026-12-29T19:46:50+00:00",
+      "summary": "Bottom line up front Criminals hid card-stealing code inside more than 300 genuine payment pages, including pages for parking fines, utility bills and county property taxes. The websites were real, so checking the address or looking for the lock icon… The post Paying a Parking Ticket or Tax Bill...",
+      "image": "https://securityboulevard.com/wp-content/uploads/2026/12/card-thieves-real-payment-pages-667-featured-1024x576.jpg"
+    },
+    {
+      "link": "https://securityboulevard.com/2026/12/what-the-aws-credential-daemon-means-for-ai-agent-secrets/",
+      "title": "What the AWS Credential Daemon Means for AI Agent Secrets",
+      "published": "2026-12-29T16:05:46+00:00",
+      "posted": "2026-12-29T19:46:50+00:00",
+      "summary": "TL;DRTwo vendors, one instruction: Anthropic and AWS each told enterprises to take standing credentials away from AI coding agents.Plaintext keys stay readable: credsd protects the credentials you move into it. Old copies in files and backups work until someone rotates… The post What the AWS...",
+      "image": "https://securityboulevard.com/wp-content/uploads/2026/12/aws-credential-daemon-thumbnail-coral-1024x538.png"
+    },
+    {
+      "link": "https://securityboulevard.com/2026/12/from-code-to-ai-the-appsec-and-ai-risks-that-defined-2026/",
+      "title": "From code to AI: the AppSec and AI risks that defined 2026",
+      "published": "2026-12-29T16:25:59+00:00",
+      "posted": "2026-12-29T19:46:50+00:00",
+      "summary": "2026 was the year AppSec risk and AI risk stopped living in separate places. Here are the five risks that shaped the year and the questions to ask before you plan 2027.A developer runs npm install on a Monday morning.… The post From code to AI: the AppSec and AI risks that defined 2026 appeared...",
+      "image": "https://securityboulevard.com/wp-content/uploads/2026/12/2026-Security-Risks-e1798560377909.png"
+    },
+    {
+      "link": "https://securityboulevard.com/2026/12/my-2026-tech-predictions-scored-6-of-16-right-10-for-2027/",
+      "title": "My 2026 Tech Predictions Scored: 6 of 16 Right, 10 for 2027",
+      "published": "2026-12-29T16:30:00+00:00",
+      "posted": "2026-12-29T19:46:50+00:00",
+      "summary": "I scored 16 public predictions I made with a test date in or before 2026: 6 came true, 3 came partly true, 2 have not happened yet, and 5 were wrong. The calls that held were about identity and regulation,… The post My 2026 Tech Predictions Scored: 6 of 16 Right, 10 for 2027 appeared first on...",
+      "image": "https://securityboulevard.com/wp-content/uploads/2026/12/predictions-scorecard-2026-1024x538.jpg"
+    },
+    {
+      "link": "https://securityboulevard.com/2026/12/best-of-2026-threat-group-running-espionage-operations-against-dozens-of-governments/",
+      "title": "Best of 2026: Threat Group Running Espionage Operations Against Dozens of Governments",
+      "published": "2026-12-29T18:00:00+00:00",
+      "posted": "2026-12-29T19:46:50+00:00",
+      "summary": "Unit 42 researchers say an Asian threat group behind what they call the Shadow Campaigns has targeted government agencies in 37 countries in a wide-ranging global cyberespionage campaign that has involved phishing attacks and the exploitation of a more than a dozen known vulnerabilities. The post...",
+      "image": "https://securityboulevard.com/wp-content/uploads/2019/04/Economic-Espionage-GE.jpg"
+    },
+    {
+      "link": "https://securityboulevard.com/2026/12/this-year-in-ai-security-2026-firetail-blog/",
+      "title": "This year in AI security 2026 – FireTail Blog",
+      "published": "2026-12-29T18:58:07+00:00",
+      "posted": "2026-12-29T19:46:50+00:00",
+      "summary": "Dec 29, 2026 - Jeremy Snyder - This year in AI security, what we learned in 2026 I’ve been making “This week in AI Security” for more than 1 year now, 59 episodes. In this quiet week over the holidays… The post This year in AI security 2026 – FireTail Blog appeared first on Security Boulevard.",
+      "image": "https://securityboulevard.com/wp-content/uploads/2026/08/generated-image-2.png"
+    },
+    {
+      "link": "https://securityboulevard.com/2026/12/the-ai-cyber-tax-has-arrived-whos-going-to-pay-it/",
+      "title": "The AI Cyber Tax Has Arrived. Who’s Going to Pay It?",
+      "published": "2026-12-29T19:46:12+00:00",
+      "posted": "2026-12-29T19:46:50+00:00",
+      "summary": "Wall Street is redirecting technology budgets to defend against AI-powered attacks. What happens when the cost of AI's advancement becomes everybody else's problem? The post The AI Cyber Tax Has Arrived. Who’s Going to Pay It? appeared first on Security Boulevard.",
+      "image": "https://securityboulevard.com/wp-content/uploads/2026/12/ai-cyber-tax-featured-1024x576.jpg"
     }
   ]
 }

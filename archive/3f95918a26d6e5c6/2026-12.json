@@ -148,6 +148,27 @@
       "published": "2026-12-29T10:50:00+00:00",
       "posted": "2026-12-29T11:58:39+00:00",
       "summary": "An attacker exploited an Apache Axis flaw in Citrix’s Endpoint Management cloud service, stealing customer data. The post Citrix Cloud Service Hacked via Known Apache Vulnerability appeared first on SecurityWeek."
+    },
+    {
+      "link": "https://www.securityweek.com/red-hat-investigating-ansible-galaxy-hack/",
+      "title": "Red Hat Investigating Ansible Galaxy Hack",
+      "published": "2026-12-29T13:00:19+00:00",
+      "posted": "2026-12-29T19:46:50+00:00",
+      "summary": "A zero-day flaw let an attacker run code during collection imports and expose API tokens, GitHub tokens, and admin credentials in public logs. The post Red Hat Investigating Ansible Galaxy Hack appeared first on SecurityWeek."
+    },
+    {
+      "link": "https://www.securityweek.com/ciso-conversations-james-blake-ciso-of-cisos/",
+      "title": "CISO Conversations: James Blake, CISO of CISOs",
+      "published": "2026-12-29T13:02:30+00:00",
+      "posted": "2026-12-29T19:46:50+00:00",
+      "summary": "James Blake is a British – one could say ‘very British’ – cybersecurity expert. The post CISO Conversations: James Blake, CISO of CISOs appeared first on SecurityWeek."
+    },
+    {
+      "link": "https://www.securityweek.com/google-working-to-identify-hacker-who-stole-gemini-ai-code/",
+      "title": "Google Working to Identify Hacker Who Stole Gemini AI Code",
+      "published": "2026-12-29T17:58:28+00:00",
+      "posted": "2026-12-29T19:46:50+00:00",
+      "summary": "A hacker broke into a Google cloud testing environment and took code from two widely available Gemini 4 models. The post Google Working to Identify Hacker Who Stole Gemini AI Code appeared first on SecurityWeek."
     }
   ]
 }
