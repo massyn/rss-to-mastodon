@@ -765,6 +765,86 @@
       "posted": "2026-12-30T01:10:08+00:00",
       "summary": "‍TL;DR‍Data-driven cyber risk management is essential to navigate the current threat landscape and proactively mitigate the potential impacts that accompany even the most non-malicious of incidents.While CRQ frameworks like FAIR can provide a structured methodology for analyzing an organization's...",
       "image": "https://securityboulevard.com/wp-content/uploads/2026/08/generated-image-2.png"
+    },
+    {
+      "link": "https://securityboulevard.com/2026/12/the-llm-should-write-the-machine-not-be-the-machine-why-pure-agent-ai-socs-will-lose/",
+      "title": "The LLM Should Write the Machine, Not Be the Machine: Why Pure-Agent AI SOCs Will Lose",
+      "published": "2026-12-30T01:56:34+00:00",
+      "posted": "2026-12-30T11:31:03+00:00",
+      "summary": "Back in November 2026, I argued that pointing an LLM straight at raw firewall logs is a great way to light money on fire: the model should write the parser, not be the parser. A month later, I keep watching… The post The LLM Should Write the Machine, Not Be the Machine: Why Pure-Agent AI SOCs Will...",
+      "image": "https://securityboulevard.com/wp-content/uploads/2026/08/generated-image-2.png"
+    },
+    {
+      "link": "https://securityboulevard.com/2026/12/the-llm-should-write-the-machine-not-be-the-machine-why-pure-agent-ai-socs-will-lose-2/",
+      "title": "The LLM Should Write the Machine, Not Be the Machine: Why Pure-Agent AI SOCs Will Lose",
+      "published": "2026-12-30T01:56:34+00:00",
+      "posted": "2026-12-30T11:31:03+00:00",
+      "summary": "Back in November 2026, I argued that pointing an LLM straight at raw firewall logs is a great way to light money on fire: the model should write the parser, not be the parser. A month later, I keep watching… The post The LLM Should Write the Machine, Not Be the Machine: Why Pure-Agent AI SOCs Will...",
+      "image": "https://securityboulevard.com/wp-content/uploads/2026/08/generated-image-2.png"
+    },
+    {
+      "link": "https://securityboulevard.com/2026/12/best-api-security-testing-tools-for-auth-flaws-2027/",
+      "title": "Best API Security Testing Tools for Auth Flaws (2027)",
+      "published": "2026-12-30T02:00:00+00:00",
+      "posted": "2026-12-30T11:31:03+00:00",
+      "summary": "Most API scanners are good at injection and misconfiguration. Few can tell you that user A can read user B’s invoice, or that an ordinary user can call an admin endpoint. Those flaws only appear when the tool holds two… The post Best API Security Testing Tools for Auth Flaws (2027) appeared first...",
+      "image": "https://securityboulevard.com/wp-content/uploads/2026/12/best-api-security-testing-tools-auth-authorization-1024x538.jpg"
+    },
+    {
+      "link": "https://securityboulevard.com/2026/12/outage-scams-how-fraudsters-exploit-a-crisis-and-how-to-spot-them/",
+      "title": "Outage Scams: How Fraudsters Exploit a Crisis and How to Spot Them",
+      "published": "2026-12-30T04:30:00+00:00",
+      "posted": "2026-12-30T11:31:03+00:00",
+      "summary": "Outage scams start within hours Scammers move faster than the fix. On July 19, 2024, a faulty CrowdStrike update crashed Windows machines around the world. That same day the US Cybersecurity and Infrastructure Security Agency (CISA) warned that it had… The post Outage Scams: How Fraudsters Exploit...",
+      "image": "https://securityboulevard.com/wp-content/uploads/2026/12/outage-scams-1024x538.jpg"
+    },
+    {
+      "link": "https://securityboulevard.com/2026/12/cloud-security-monitoring/",
+      "title": "Cloud Security Monitoring",
+      "published": "2026-12-30T07:08:33+00:00",
+      "posted": "2026-12-30T11:31:03+00:00",
+      "summary": "Cloud adoption has transformed how organizations store information, operate applications, manage infrastructure, and deliver digital services. Businesses increasingly depend on public, private, and hybrid cloud environments to support remote work, digital transformation, customer experiences, and...",
+      "image": "https://securityboulevard.com/wp-content/uploads/2026/12/Cloud-Security-Monitoring-1024x536.jpg"
+    },
+    {
+      "link": "https://securityboulevard.com/2026/12/todays-ai-product-is-tomorrows-platform-feature-how-cios-should-rethink-enterprise-ai-investments-in-2027/",
+      "title": "Today’s AI Product Is Tomorrow’s Platform Feature: How CIOs Should Rethink Enterprise AI Investments in 2027",
+      "published": "2026-12-30T07:26:50+00:00",
+      "posted": "2026-12-30T11:31:03+00:00",
+      "summary": "The enterprise AI market is entering a period of consolidation. Capabilities that once justified an independent software subscription are increasingly being incorporated into platforms businesses already own. Microsoft, Google, Salesforce, ServiceNow, OpenAI and other technology providers are...",
+      "image": "https://securityboulevard.com/wp-content/uploads/2026/12/Enterprise-AI-Investments.png"
+    },
+    {
+      "link": "https://securityboulevard.com/2026/12/why-companies-fail-their-first-cmmc-level-2-assessment/",
+      "title": "Why Companies Fail Their First CMMC Level 2 Assessment",
+      "published": "2026-12-30T08:00:29+00:00",
+      "posted": "2026-12-30T11:31:03+00:00",
+      "summary": "The short answer: Most companies that struggle with their first CMMC Level 2 assessment don’t lack security tools. They draw the wrong scope, fail to flow requirements down to the subcontractors and suppliers that handle their FCI and CUI, write… The post Why Companies Fail Their First CMMC Level 2...",
+      "image": "https://securityboulevard.com/wp-content/uploads/2026/12/why-companies-fail-first-cmmc-level-2-assessment-card-1024x538.webp"
+    },
+    {
+      "link": "https://securityboulevard.com/2026/12/how-machine-learning-detects-unknown-cyber-threats/",
+      "title": "How Machine Learning Detects Unknown Cyber Threats",
+      "published": "2026-12-30T08:19:11+00:00",
+      "posted": "2026-12-30T11:31:03+00:00",
+      "summary": "How Machine Learning Detects Unknown Cyber Threats Cyberattacks are becoming increasingly sophisticated. Attackers continuously change their techniques, exploit newly discovered vulnerabilities, misuse legitimate accounts, and develop malware designed to avoid traditional security controls. As...",
+      "image": "https://securityboulevard.com/wp-content/uploads/2026/12/How-Machine-Learning-Detects-Unknown-Cyber-Threats-1024x536.jpg"
+    },
+    {
+      "link": "https://securityboulevard.com/2026/12/detecting-registry-run-key-and-startup-folder-persistence-with-kql/",
+      "title": "Detecting registry Run key and startup folder persistence with KQL",
+      "published": "2026-12-30T09:30:00+00:00",
+      "posted": "2026-12-30T11:31:03+00:00",
+      "summary": "Detecting registry Run key and startup folder persistence with KQL means using Windows telemetry to spot changes that make software start automatically after logon. By the end, you will have a working hunt, a tuned Sentinel analytics rule, and a… The post Detecting registry Run key and startup...",
+      "image": "https://securityboulevard.com/wp-content/uploads/2026/12/featured_image-16-1-1024x538.jpg"
+    },
+    {
+      "link": "https://securityboulevard.com/2026/12/my-take-ai-agents-are-now-answering-our-email-as-us-convenience-just-blew-past-the-creepy-line/",
+      "title": "MY TAKE: AI agents are now answering our email as us — convenience just blew past the creepy line",
+      "published": "2026-12-30T09:53:22+00:00",
+      "posted": "2026-12-30T11:31:03+00:00",
+      "summary": "MY TAKE: AI agents are now answering our email as us — convenience just blew past the creepy line By Byron V. AcohidoTwo emails landed in my inbox on Dec. 15, both stamped 12:44 p.m.Related: No one can really control… The post MY TAKE: AI agents are now answering our email as us — convenience just...",
+      "image": "https://securityboulevard.com/wp-content/uploads/2026/08/generated-image-2.png"
     }
   ]
 }
