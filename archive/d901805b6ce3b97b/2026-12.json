@@ -845,6 +845,86 @@
       "posted": "2026-12-30T11:31:03+00:00",
       "summary": "MY TAKE: AI agents are now answering our email as us — convenience just blew past the creepy line By Byron V. AcohidoTwo emails landed in my inbox on Dec. 15, both stamped 12:44 p.m.Related: No one can really control… The post MY TAKE: AI agents are now answering our email as us — convenience just...",
       "image": "https://securityboulevard.com/wp-content/uploads/2026/08/generated-image-2.png"
+    },
+    {
+      "link": "https://securityboulevard.com/2026/12/github-actions-security-best-practices-cheat-sheet-included-3/",
+      "title": "GitHub Actions Security Best Practices [cheat sheet included]",
+      "published": "2026-12-30T14:00:00+00:00",
+      "posted": "2026-12-30T18:59:34+00:00",
+      "summary": "TL;DRPin everything: reference third-party actions by full commit SHA, never a floating tag. Tags move, and attackers move them.Scope the token: declare a permissions block so GITHUB_TOKEN starts read-only and only widens where a job needs it.Treat pull request input… The post GitHub Actions...",
+      "image": "https://securityboulevard.com/wp-content/uploads/2026/12/github-actions-security-cheat-sheet-thumbnail-1024x538.png"
+    },
+    {
+      "link": "https://securityboulevard.com/2026/12/best-of-2026-vulnerability-in-anthropics-claude-code-shows-up-in-cowork/",
+      "title": "Best of 2026: Vulnerability in Anthropic’s Claude Code Shows Up in Cowork",
+      "published": "2026-12-30T14:00:00+00:00",
+      "posted": "2026-12-30T18:59:34+00:00",
+      "summary": "PromptArmor threat researchers uncovered a vulnerability in Anthropic's new Cowork that already was detected in the AI company's Claude Code developer tool, and which allows a threat actor to trick the agent into uploading a victim's sensitive files to their own Anthropic account. The post Best of...",
+      "image": "https://securityboulevard.com/wp-content/uploads/2019/05/Cyber-Aware-Micro-Learning.jpg"
+    },
+    {
+      "link": "https://securityboulevard.com/2026/12/a-90-day-ai-access-security-plan-for-2027/",
+      "title": "A 90-Day AI Access Security Plan for 2027",
+      "published": "2026-12-30T14:00:01+00:00",
+      "posted": "2026-12-30T18:59:34+00:00",
+      "summary": "A 90-day AI access security plan turns a broad goal into a sequence of owned, testable outcomes. It establishes a scoped inventory, connects AI use cases to identities and resources, resolves priority access decisions, and tests response and verification. Success… The post A 90-Day AI Access...",
+      "image": "https://securityboulevard.com/wp-content/uploads/2026/12/6b046fee6103e1eb6f79d6e7_6b046f8e06f20000d9ea1fb7_2026-12-30-90-day-ai-security-plan-1024x576.png"
+    },
+    {
+      "link": "https://securityboulevard.com/2026/12/daily-ot-security-news-december-30-2026/",
+      "title": "Daily OT Security News: December 30, 2026",
+      "published": "2026-12-30T14:09:56+00:00",
+      "posted": "2026-12-30T18:59:34+00:00",
+      "summary": "Daily OT Security News: December 30, 2026 December 30, 2026 edition, prepared for 06:00 PST (14:00 UTC). This briefing covers OT-related developments reported December 21–29: NIST’s final guide for manufacturing cyberattack response and recovery, public exploit code for a Teltonika… The post Daily...",
+      "image": "https://securityboulevard.com/wp-content/uploads/2026/08/generated-image-2.png"
+    },
+    {
+      "link": "https://securityboulevard.com/2026/12/microsoft-365-copilot-oversharing-finding-and-fixing-sharepoint-permissions-before-rollout/",
+      "title": "Microsoft 365 Copilot oversharing: finding and fixing SharePoint permissions before rollout",
+      "published": "2026-12-30T14:51:00+00:00",
+      "posted": "2026-12-30T18:59:34+00:00",
+      "summary": "Microsoft 365 Copilot oversharing is usually a permissions problem, not a Copilot problem. If SharePoint already exposes the wrong documents to the wrong people, Copilot can surface that content faster and more convincingly, so the rollout decision depends on fixing… The post Microsoft 365 Copilot...",
+      "image": "https://securityboulevard.com/wp-content/uploads/2026/12/featured_image-18-1-1024x538.jpg"
+    },
+    {
+      "link": "https://securityboulevard.com/2026/12/ridgegen-vs-artex-equal-power-built-for-enterprise-control/",
+      "title": "RidgeGen vs. ARTEX: Equal Power, Built for Enterprise Control",
+      "published": "2026-12-30T15:58:10+00:00",
+      "posted": "2026-12-30T18:59:34+00:00",
+      "summary": "Same-model comparison across efficacy, efficiency, safety, explainability, and remediation, with token and time records marked not comparable Table of contentsExecutive summaryWhy this comparison matters nowSame model, different platform settingsEfficacy: deeper coverage across the...",
+      "image": "https://securityboulevard.com/wp-content/uploads/2026/12/ARTEX-RIDGEGEN-autonomous-penetration-testing-scaled-1-1024x576.jpeg"
+    },
+    {
+      "link": "https://securityboulevard.com/2026/12/when-hackers-email-you-directly-what-to-do-if-criminals-say-they-leaked-your-data/",
+      "title": "When Hackers Email You Directly: What to Do If Criminals Say They Leaked Your Data",
+      "published": "2026-12-30T16:00:00+00:00",
+      "posted": "2026-12-30T18:59:34+00:00",
+      "summary": "Bottom line up front A new extortion group called Redwire emailed Liberty Mutual customers in early December 2026 to tell them their insurance records and photos of their homes had been published on a criminal website. Liberty Mutual says the… The post When Hackers Email You Directly: What to Do If...",
+      "image": "https://securityboulevard.com/wp-content/uploads/2026/12/hackers-email-leaked-data-665-featured-1024x576.jpg"
+    },
+    {
+      "link": "https://securityboulevard.com/2026/12/google-deleted-its-ai-search-clicks-post-check-your-own-data/",
+      "title": "Google Deleted Its AI Search Clicks Post. Check Your Own Data",
+      "published": "2026-12-30T16:30:00+00:00",
+      "posted": "2026-12-30T18:59:34+00:00",
+      "summary": "Google published a post saying AI answers mean \"far fewer people click through to see the source,\" then deleted it. The company says the post was framed too broadly and does not reflect Google Search's guidance. It carried no data,… The post Google Deleted Its AI Search Clicks Post. Check Your Own...",
+      "image": "https://securityboulevard.com/wp-content/uploads/2026/12/google-deleted-post-ai-search-clicks-1024x538.jpg"
+    },
+    {
+      "link": "https://securityboulevard.com/2026/12/sonicwall-sma-1000-cve-2026-152654-the-management-api-that-did-not-ask-for-a-login/",
+      "title": "SonicWall SMA 1000 CVE-2026-152654: The Management API That Did Not Ask for a Login",
+      "published": "2026-12-30T16:38:58+00:00",
+      "posted": "2026-12-30T18:59:34+00:00",
+      "summary": "Summary CVE-2026-152654 is an authentication bypass in the management console REST API of SonicWall SMA 1000 Series appliances running 12.4.x firmware. A remote, unauthenticated attacker who can reach the management interface can read the appliance configuration and change security-relevant...",
+      "image": "https://securityboulevard.com/wp-content/uploads/2026/12/Security-advisory-banner-for-SonicWall-SMA-1000-authentication-bypass-CVE-2026-152654-1024x640.png"
+    },
+    {
+      "link": "https://securityboulevard.com/2026/12/best-of-2026-linux-kernel-tcp-flaw-rated-9-8-gets-a-remote-root-exploit-from-an-ai-model/",
+      "title": "Best of 2026: Linux Kernel TCP Flaw Rated 9.8 Gets a Remote-Root Exploit From an AI Model",
+      "published": "2026-12-30T18:00:00+00:00",
+      "posted": "2026-12-30T18:59:34+00:00",
+      "summary": "A critical Linux kernel vulnerability, CVE-2026-98432, could enable attackers to compromise servers remotely without credentials or user interaction. With a CVSS score of 9.8 and patches arriving unevenly across major distributions, administrators face an urgent race to secure exposed Linux...",
+      "image": "https://securityboulevard.com/wp-content/uploads/2026/11/linux_tcp_cve_2026_98432_820x320.jpg"
     }
   ]
 }

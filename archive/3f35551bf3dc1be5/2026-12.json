@@ -144,6 +144,30 @@
       "posted": "2026-12-30T01:10:08+00:00",
       "summary": "The director of Wyoming's Department of Enterprise Technology Service said the state had “experienced a series of separate, similarly styled cyberattacks targeting state websites and infrastructure.”",
       "image": "http://cms.therecord.media/uploads/pete_alexopoulos_ce5kz0_Ztw_PI_unsplash_786c3fce27.jpg"
+    },
+    {
+      "link": "https://therecord.media/ai-agents-hit-dozens-of-systems-uzbekistan",
+      "title": "AI agents breached dozens of systems in Uzbekistan hacking campaign",
+      "published": "2026-12-30T13:00:00+00:00",
+      "posted": "2026-12-30T18:59:34+00:00",
+      "summary": "A hacker used autonomous artificial intelligence to scan Uzbekistan’s internet infrastructure and reportedly gained access to dozens of systems in approximately 16 hours, according to new research.",
+      "image": "http://cms.therecord.media/uploads/Screenshot_2026_12_30_at_12_56_07_9b45739a12.png"
+    },
+    {
+      "link": "https://therecord.media/slovakia-cyberattack-government-office",
+      "title": "Slovakia confirms cyberattack on government systems",
+      "published": "2026-12-30T13:15:00+00:00",
+      "posted": "2026-12-30T18:59:34+00:00",
+      "summary": "Slovakia’s Government Office — a body supporting the prime minister and cabinet — has taken some services offline as a precaution following a cyberattack.",
+      "image": "http://cms.therecord.media/uploads/Slovakia_Government_Office_8ee0095352.jpg"
+    },
+    {
+      "link": "https://therecord.media/singapore-cyberattacks-hiv-ai",
+      "title": "Singapore grapples with wave of cyberattacks as HIV treatment provider discloses ransom demand",
+      "published": "2026-12-30T18:30:00+00:00",
+      "posted": "2026-12-30T18:59:34+00:00",
+      "summary": "A Singapore nonprofit providing HIV prevention and treatment on Tuesday said it received a ransom demand from a hacker claiming to have breached its testing registration system, the latest in a string of cyber incidents affecting the country.",
+      "image": "http://cms.therecord.media/uploads/Singapore_23fda7d4e3.jpg"
     }
   ]
 }

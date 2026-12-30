@@ -29,6 +29,13 @@
       "published": "2026-12-28T14:36:58+00:00",
       "posted": "2026-12-28T18:29:43+00:00",
       "summary": "In December 2026, the unreleased music forum Leaked.cx suffered a data breach when an attacker copied its entire database. The data was subsequently published online and included 327k unique email addresses along with usernames, IP addresses, geographic locations, bcrypt password hashes and private..."
+    },
+    {
+      "link": "https://haveibeenpwned.com/Breach/Vail",
+      "title": "Vail Resorts - 8,945,406 breached accounts",
+      "published": "2026-12-30T14:30:42+00:00",
+      "posted": "2026-12-30T18:59:34+00:00",
+      "summary": "In December 2026, ski resort operator Vail Resorts confirmed a data breach. The company had been named by the Inception extortion group, which subsequently published the data on its leak site. The breach exposed 8.9M unique email addresses. Other data varied by individual and included names,..."
     }
   ]
 }
