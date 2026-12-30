@@ -733,6 +733,38 @@
       "posted": "2026-12-29T19:46:50+00:00",
       "summary": "Wall Street is redirecting technology budgets to defend against AI-powered attacks. What happens when the cost of AI's advancement becomes everybody else's problem? The post The AI Cyber Tax Has Arrived. Who’s Going to Pay It? appeared first on Security Boulevard.",
       "image": "https://securityboulevard.com/wp-content/uploads/2026/12/ai-cyber-tax-featured-1024x576.jpg"
+    },
+    {
+      "link": "https://securityboulevard.com/2026/12/cloud-threat-detection/",
+      "title": "Cloud Threat Detection",
+      "published": "2026-12-29T19:53:18+00:00",
+      "posted": "2026-12-30T01:10:08+00:00",
+      "summary": "Cloud computing has changed how organizations build, manage, and secure their digital infrastructure. Businesses now depend on Amazon Web Services (AWS), Microsoft Azure, Google Cloud Platform (GCP), SaaS applications, virtual machines, containers, APIs, and hybrid cloud environments. Although...",
+      "image": "https://securityboulevard.com/wp-content/uploads/2026/12/Cloud-Threat-Detection-1024x536.jpg"
+    },
+    {
+      "link": "https://securityboulevard.com/2026/12/update-your-iphone-and-android-now-a-flaw-let-strangers-push-files-through-airdrop/",
+      "title": "Update Your iPhone and Android Now: A Flaw Let Strangers Push Files Through AirDrop",
+      "published": "2026-12-29T20:00:00+00:00",
+      "posted": "2026-12-30T01:10:08+00:00",
+      "summary": "Why this matters to you: Researchers showed that someone standing near you could make an iPhone accept and open a file over AirDrop without a single tap from you. Apple fixed that flaw on December 21. The update takes a… The post Update Your iPhone and Android Now: A Flaw Let Strangers Push Files...",
+      "image": "https://securityboulevard.com/wp-content/uploads/2026/12/update-iphone-android-airdrop-flaw-card-1024x538.webp"
+    },
+    {
+      "link": "https://securityboulevard.com/2026/12/when-does-telemetry-become-spyware-ask-anthropic/",
+      "title": "When Does Telemetry Become Spyware? Ask Anthropic.",
+      "published": "2026-12-29T21:03:58+00:00",
+      "posted": "2026-12-30T01:10:08+00:00",
+      "summary": "If I hired CrowdStrike to monitor my endpoints, I’d be damned disappointed if it didn’t monitor my endpoints. When did I hire Anthropic to do that? The post When Does Telemetry Become Spyware? Ask Anthropic. appeared first on Security Boulevard.",
+      "image": "https://securityboulevard.com/wp-content/uploads/2026/12/Telemetry-Spyware-Ask-Anthropic-Shimmytoon-1600x900-1-1024x576.jpg"
+    },
+    {
+      "link": "https://securityboulevard.com/2026/12/why-crq-models-are-better-than-crq-frameworks-kovrr-2/",
+      "title": "Why CRQ Models Are Better than CRQ Frameworks | Kovrr",
+      "published": "2026-12-29T21:13:51+00:00",
+      "posted": "2026-12-30T01:10:08+00:00",
+      "summary": "‍TL;DR‍Data-driven cyber risk management is essential to navigate the current threat landscape and proactively mitigate the potential impacts that accompany even the most non-malicious of incidents.While CRQ frameworks like FAIR can provide a structured methodology for analyzing an organization's...",
+      "image": "https://securityboulevard.com/wp-content/uploads/2026/08/generated-image-2.png"
     }
   ]
 }
