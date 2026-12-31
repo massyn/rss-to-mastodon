@@ -1053,6 +1053,54 @@
       "posted": "2026-12-31T11:54:40+00:00",
       "summary": "MY TAKE: Google’s stolen code sounds the alarm — is it enough to let the cat guard AI’s cream? By Byron V. AcohidoAll through 2026, artificial intelligence played two roles in cybersecurity. Attackers used AI as a weapon. Defenders used… The post MY TAKE: Google’s stolen code sounds the alarm — is...",
       "image": "https://securityboulevard.com/wp-content/uploads/2026/08/generated-image-2.png"
+    },
+    {
+      "link": "https://securityboulevard.com/2026/12/best-of-2026-use-of-xmrig-cryptominer-by-threat-actors-expanding-expel/",
+      "title": "Best of 2026: Use of XMRig Cryptominer by Threat Actors Expanding: Expel",
+      "published": "2026-12-31T14:00:00+00:00",
+      "posted": "2026-12-31T19:28:31+00:00",
+      "summary": "Security researchers last year wrote about a surge in the use by threat actors of the legitimate XMRig cryptominer, and cybersecurity firm Expel is now outlining the widening number of malicious ways they're deploying the open-source tool against corporate IT operations. The post Best of 2026: Use...",
+      "image": "https://securityboulevard.com/wp-content/uploads/2020/09/cryptography.jpg"
+    },
+    {
+      "link": "https://securityboulevard.com/2026/12/daily-ot-security-news-december-31-2026/",
+      "title": "Daily OT Security News: December 31, 2026",
+      "published": "2026-12-31T14:06:58+00:00",
+      "posted": "2026-12-31T19:28:31+00:00",
+      "summary": "Daily OT Security News: December 31, 2026 December 31, 2026 edition, prepared for 06:00 PST (14:00 UTC). This briefing covers OT-related developments reported December 25–31: CISA’s December 30 KEV additions for VMware vCenter and Trellix HX, online billing outages at… The post Daily OT Security...",
+      "image": "https://securityboulevard.com/wp-content/uploads/2026/08/generated-image-2.png"
+    },
+    {
+      "link": "https://securityboulevard.com/2026/12/immutable-backups-explained-object-lock-air-gaps-and-how-to-prove-a-copy-cannot-be-altered/",
+      "title": "Immutable backups explained: object lock, air gaps and how to prove a copy cannot be altered",
+      "published": "2026-12-31T14:13:00+00:00",
+      "posted": "2026-12-31T19:28:31+00:00",
+      "summary": "Immutable backups are backup copies that cannot be changed or deleted for a defined retention period, even by an administrator who normally has broad storage access. In practice, immutability is a control outcome, not a single product feature, and it… The post Immutable backups explained: object...",
+      "image": "https://securityboulevard.com/wp-content/uploads/2026/12/featured_image-20-1-1024x538.jpg"
+    },
+    {
+      "link": "https://securityboulevard.com/2026/12/us-carriers-must-now-offer-a-free-sim-lock-turn-yours-on/",
+      "title": "US Carriers Must Now Offer a Free SIM Lock: Turn Yours On",
+      "published": "2026-12-31T16:30:00+00:00",
+      "posted": "2026-12-31T19:28:31+00:00",
+      "summary": "US phone carriers must now give every customer a free lock that stops SIM swaps and number transfers. The FCC rules became mandatory on December 17 and 18, 2026. They cover prepaid and postpaid lines, and smaller brands that resell… The post US Carriers Must Now Offer a Free SIM Lock: Turn Yours On...",
+      "image": "https://securityboulevard.com/wp-content/uploads/2026/12/us-carrier-free-sim-lock-2026-1024x538.jpg"
+    },
+    {
+      "link": "https://securityboulevard.com/2026/12/nsa-cisa-urge-accelerated-adoption-of-post-quantum-cryptography/",
+      "title": "NSA, CISA Urge Accelerated Adoption of Post-Quantum Cryptography",
+      "published": "2026-12-31T17:59:44+00:00",
+      "posted": "2026-12-31T19:28:31+00:00",
+      "summary": "The NSA, CISA, and other federal agencies are reiterating the need for organizations and critical infrastructure companies to accelerate their adoption of post-quantum cryptography (PQC) in the wake of AI models finding weaknesses in current algorithms. The post NSA, CISA Urge Accelerated Adoption...",
+      "image": "https://securityboulevard.com/wp-content/uploads/2026/12/pqc_cover.jpg"
+    },
+    {
+      "link": "https://securityboulevard.com/2026/12/best-of-2026-the-lock-not-the-alarm-how-palo-altos-koi-acquisition-rewrites-endpoint-security/",
+      "title": "Best of 2026: The Lock, Not the Alarm: How Palo Alto’s Koi Acquisition Rewrites Endpoint Security",
+      "published": "2026-12-31T18:00:00+00:00",
+      "posted": "2026-12-31T19:28:31+00:00",
+      "summary": "Editor’s note: Originally published February 18, 2026, this was one of Security Boulevard’s most-read stories of the year. The acquisition of Koi Security isn’t just a product play — it’s a declaration that the agentic era has created an entirely new threat surface, and the vendor who governs it...",
+      "image": "https://securityboulevard.com/wp-content/uploads/2026/02/770-330-2026-02-18T140659.319.png"
     }
   ]
 }

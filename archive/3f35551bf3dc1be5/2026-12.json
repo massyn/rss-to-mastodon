@@ -192,6 +192,30 @@
       "posted": "2026-12-31T00:51:57+00:00",
       "summary": "The NSA and several other agencies took an extra step in trying to warn about specific vulnerable cryptologic algorithms, saying organizations should replace four for higher-security, post-quantum encryption.",
       "image": "http://cms.therecord.media/uploads/paul_campbell_BTV_Mk_Bwi_T88_unsplash_76264f7989.jpg"
+    },
+    {
+      "link": "https://therecord.media/spain-football-rfef-cyberattack",
+      "title": "Spanish soccer federation hit by cyberattack ahead of winter transfer window",
+      "published": "2026-12-31T13:15:00+00:00",
+      "posted": "2026-12-31T19:28:31+00:00",
+      "summary": "Spain’s national soccer federation disclosed a cyberattack that affected the digital platform used to register players and issue licenses.",
+      "image": "http://cms.therecord.media/uploads/Spain_WC_557cb184e2.jpg"
+    },
+    {
+      "link": "https://therecord.media/france-cyberattacks-website-offline",
+      "title": "France pulls the plug on state websites amid ‘unprecedented’ hacks",
+      "published": "2026-12-31T14:15:00+00:00",
+      "posted": "2026-12-31T19:28:31+00:00",
+      "summary": "The French government took its tax website offline and suspended driver’s license applications following a cyber intrusion, with Prime Minister Sébastien Lecornu warning that an unprecedented wave of cyberattacks is disrupting public services.",
+      "image": "http://cms.therecord.media/uploads/ANSSI_9afa0eb9cf.jpg"
+    },
+    {
+      "link": "https://therecord.media/brunello-cucinelli-confirms-data-breach-ransom",
+      "title": "Italian luxury brand Brunello Cucinelli confirms data theft, ransom demand",
+      "published": "2026-12-31T14:37:00+00:00",
+      "posted": "2026-12-31T19:28:31+00:00",
+      "summary": "The company said it received the demand on December 30 and was investigating whether the attack was linked to a breach disclosed earlier this month, when a ransomware group claimed to have stolen data from four major Italian luxury brands.",
+      "image": "http://cms.therecord.media/uploads/brunello_cucinelli_0641ef1e89.jpg"
     }
   ]
 }
