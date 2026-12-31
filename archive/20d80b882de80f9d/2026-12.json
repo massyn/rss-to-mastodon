@@ -25,6 +25,14 @@
       "posted": "2026-12-28T18:29:43+00:00",
       "summary": "Discover how attackers exploit legitimate RMM tools like ScreenConnect and AnyDesk to deploy malware, and how defenders can hunt malicious RMM abuse. The post Abuse With RMMs: The Needle in a Haystack appeared first on Unit 42.",
       "image": "https://unit42.paloaltonetworks.com/wp-content/uploads/2026/12/05_Malware_Category_1920x900-3.jpg"
+    },
+    {
+      "link": "https://unit42.paloaltonetworks.com/what-using-artex-teaches-us-about-guardrails/",
+      "title": "Clear Rules, Creative Excuses: What Using ARTEX Teaches Us About Guardrails",
+      "published": "2026-12-30T21:00:43+00:00",
+      "posted": "2026-12-31T00:51:57+00:00",
+      "summary": "Our fictional fintech test proves ARTEX ignores prompt-based guardrails. For AOFs, defenders must enforce hard, external limits. The post Clear Rules, Creative Excuses: What Using ARTEX Teaches Us About Guardrails appeared first on Unit 42.",
+      "image": "https://unit42.paloaltonetworks.com/wp-content/uploads/2026/12/01_Interview_Category_1505x922-2.jpg"
     }
   ]
 }

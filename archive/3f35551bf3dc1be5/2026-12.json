@@ -168,6 +168,30 @@
       "posted": "2026-12-30T18:59:34+00:00",
       "summary": "A Singapore nonprofit providing HIV prevention and treatment on Tuesday said it received a ransom demand from a hacker claiming to have breached its testing registration system, the latest in a string of cyber incidents affecting the country.",
       "image": "http://cms.therecord.media/uploads/Singapore_23fda7d4e3.jpg"
+    },
+    {
+      "link": "https://therecord.media/rhode-island-cancels-court-dates-after-incident",
+      "title": "Rhode Island cancels New Year court dates after cyberattack",
+      "published": "2026-12-30T19:55:00+00:00",
+      "posted": "2026-12-31T00:51:57+00:00",
+      "summary": "The Rhode Island Judiciary said the incident began on Sunday, December 27 and forced the court’s Chief Justice to issue an executive order suspending court dates until January 6.",
+      "image": "http://cms.therecord.media/uploads/Providence_county_courthouse_Rhode_Island_1_ebada5c62c.jpg"
+    },
+    {
+      "link": "https://therecord.media/snapchat-state-attorney-generals-lawsuit-proposed-settlement",
+      "title": "Snap to pay $350 million and make sweeping changes in deal over child safety harms",
+      "published": "2026-12-30T20:52:00+00:00",
+      "posted": "2026-12-31T00:51:57+00:00",
+      "summary": "A proposed settlement with dozens of state attorneys general includes significant changes to how Snapchat will treat minors.",
+      "image": "http://cms.therecord.media/uploads/snapchat_joshua_hoehne_M0gebv_RN_Fb_Y_unsplash_672178d1c3.jpg"
+    },
+    {
+      "link": "https://therecord.media/nsa-cisa-dni-nist-specify-four-cryptologic-algorithms-for-upgrades",
+      "title": "Intelligence and security agencies specify four cryptologic algorithms that need attention now",
+      "published": "2026-12-30T22:00:00+00:00",
+      "posted": "2026-12-31T00:51:57+00:00",
+      "summary": "The NSA and several other agencies took an extra step in trying to warn about specific vulnerable cryptologic algorithms, saying organizations should replace four for higher-security, post-quantum encryption.",
+      "image": "http://cms.therecord.media/uploads/paul_campbell_BTV_Mk_Bwi_T88_unsplash_76264f7989.jpg"
     }
   ]
 }

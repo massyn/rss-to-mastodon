@@ -1,0 +1,27 @@
+{
+  "feed_url": "https://aws.amazon.com/security/security-bulletins/rss/feed/",
+  "feed_title": "Latest Bulletins",
+  "items": [
+    {
+      "link": "https://aws.amazon.com/security/security-bulletins/rss/2026-239-aws/",
+      "title": "CVE-2026-151871 - Missing authorization in the kernel-internal supervisor calls in the Arm Cortex-R82 MPU port in FreeRTOS-Kernel",
+      "published": "2026-12-30T19:43:52+00:00",
+      "posted": "2026-12-31T00:51:57+00:00",
+      "summary": "Bulletin ID: 2026-239-AWS Publication Date: 12/30/2026 11:30 AM PST Description: FreeRTOS-Kernel is an open-source real-time operating system kernel for microcontrollers and small microprocessors. We are aware of CVE-2026-151871, an issue in the Arm Cortex-R82 MPU port in FreeRTOS-Kernel versions..."
+    },
+    {
+      "link": "https://aws.amazon.com/security/security-bulletins/rss/2026-240-aws/",
+      "title": "CVE-2026-156608 - Improper verification of a communication endpoint in web experience auto-discovery in the Amazon Q Business browser extension",
+      "published": "2026-12-30T20:05:33+00:00",
+      "posted": "2026-12-31T00:51:57+00:00",
+      "summary": "Bulletin ID: 2026-240-AWS Publication Date: 12/30/2026 12:00 PM PST Description: The Amazon Q Business browser extension is a browser add-on for Chrome and Firefox that lets enterprise users interact with their organization's Amazon Q Business web experience from the browser sidebar. We identified..."
+    },
+    {
+      "link": "https://aws.amazon.com/security/security-bulletins/rss/2026-241-aws/",
+      "title": "CVE-2026-156607 - Document-Level Security bypass via aggregations in the OpenSearch Security Plugin",
+      "published": "2026-12-30T20:57:17+00:00",
+      "posted": "2026-12-31T00:51:57+00:00",
+      "summary": "Bulletin ID: 2026-241-AWS Publication Date: 12/30/2026 12:30 PM PST Description: The OpenSearch Security Plugin is the open-source plugin that provides fine-grained access control, including Document-Level Security (DLS), for OpenSearch and Amazon OpenSearch Service. We identified CVE-2026-156607,..."
+    }
+  ]
+}

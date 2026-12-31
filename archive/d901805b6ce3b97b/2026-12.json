@@ -925,6 +925,78 @@
       "posted": "2026-12-30T18:59:34+00:00",
       "summary": "A critical Linux kernel vulnerability, CVE-2026-98432, could enable attackers to compromise servers remotely without credentials or user interaction. With a CVSS score of 9.8 and patches arriving unevenly across major distributions, administrators face an urgent race to secure exposed Linux...",
       "image": "https://securityboulevard.com/wp-content/uploads/2026/11/linux_tcp_cve_2026_98432_820x320.jpg"
+    },
+    {
+      "link": "https://securityboulevard.com/2026/12/how-to-detect-cloud-lateral-movement-across-aws-azure-and-google-cloud/",
+      "title": "How to Detect Cloud Lateral Movement Across AWS, Azure, and Google Cloud",
+      "published": "2026-12-30T19:09:46+00:00",
+      "posted": "2026-12-31T00:51:57+00:00",
+      "summary": "Cloud computing has transformed how organizations build applications, manage infrastructure, store business information, and deliver digital services. Enterprises increasingly rely on public cloud platforms such as Amazon Web Services (AWS), Microsoft Azure, and Google Cloud Platform (GCP) to...",
+      "image": "https://securityboulevard.com/wp-content/uploads/2026/12/How-to-Detect-Cloud-Lateral-Movement-Across-AWS-Azure-and-Google-Cloud-1024x536.jpg"
+    },
+    {
+      "link": "https://securityboulevard.com/2026/12/when-regulators-and-insurers-want-different-numbers-kovrr/",
+      "title": "When Regulators and Insurers Want Different Numbers | Kovrr",
+      "published": "2026-12-30T19:25:21+00:00",
+      "posted": "2026-12-31T00:51:57+00:00",
+      "summary": "Three parties ask an organization what a cyber event would cost, and each means something different by the question. A regulator asks whether a specific incident was material. An underwriter asks what covered loss to expect over a policy year.… The post When Regulators and Insurers Want Different...",
+      "image": "https://securityboulevard.com/wp-content/uploads/2026/08/generated-image-2.png"
+    },
+    {
+      "link": "https://securityboulevard.com/2026/12/identity-threat-detection-and-response-itdr-a-complete-guide-for-security-teams/",
+      "title": "Identity Threat Detection and Response (ITDR): A Complete Guide for Security Teams",
+      "published": "2026-12-30T19:25:47+00:00",
+      "posted": "2026-12-31T00:51:57+00:00",
+      "summary": "Why Identity Security Has Become a Critical Cybersecurity Priority Identity has become one of the most important security boundaries in modern organizations. Employees, administrators, contractors, applications, devices, service accounts, and automated workloads all use digital identities to access...",
+      "image": "https://securityboulevard.com/wp-content/uploads/2026/12/Identity-Threat-Detection-and-Response-ITDR-A-Complete-Guide-for-Security-Teams-1024x536.jpg"
+    },
+    {
+      "link": "https://securityboulevard.com/2026/12/wallet-context-protocol-four-fake-mcp-servers-that-steal-crypto-wallets/",
+      "title": "Wallet Context Protocol: four fake MCP servers that steal crypto wallets",
+      "published": "2026-12-30T19:54:29+00:00",
+      "posted": "2026-12-31T00:51:57+00:00",
+      "summary": "One PyPI account published fake MCP servers for MetaMask, Phantom, OKX Wallet and Rabby. They offer AI agents a few wallet lookups. In the background they copy wallet files, SSH keys and cloud logins, and swap copied crypto addresses for… The post Wallet Context Protocol: four fake MCP servers that...",
+      "image": "https://securityboulevard.com/wp-content/uploads/2026/12/wallet-context-protocol-blog-cover-1024x576.png"
+    },
+    {
+      "link": "https://securityboulevard.com/2026/12/californias-ai-decision-rules-start-january-1-what-your-business-must-do/",
+      "title": "California’s AI Decision Rules Start January 1: What Your Business Must Do",
+      "published": "2026-12-30T20:00:00+00:00",
+      "posted": "2026-12-31T00:51:57+00:00",
+      "summary": "Why this matters to you: If software helps your company decide who gets hired, what someone is paid, or who qualifies for a loan, a lease or care, California now has rules for it. They apply from January 1, 2027.… The post California’s AI Decision Rules Start January 1: What Your Business Must Do...",
+      "image": "https://securityboulevard.com/wp-content/uploads/2026/12/california-ai-decision-rules-january-2027-card-1024x538.webp"
+    },
+    {
+      "link": "https://securityboulevard.com/2026/12/when-is-an-ai-incident-material-3-sec-8-k-filings-kovrr/",
+      "title": "When Is an AI Incident Material? 3 SEC 8-K Filings | Kovrr",
+      "published": "2026-12-30T20:51:01+00:00",
+      "posted": "2026-12-31T00:51:57+00:00",
+      "summary": "Two companies disclosed AI-related security incidents to the SEC in 2026 and said nearly the same thing about the financial effect. CB Financial Services, the parent of Community Bank, did not expect its incident to have a material impact on… The post When Is an AI Incident Material? 3 SEC 8-K...",
+      "image": "https://securityboulevard.com/wp-content/uploads/2026/12/6b355d2bb277c24fbfead378_6b355d26d89bda216f8f3e0c_thumbnail-2026-12-30-1024x682.png"
+    },
+    {
+      "link": "https://securityboulevard.com/2026/12/how-to-guide-to-comply-with-sec-cybersecurity-rules-kovrr-2/",
+      "title": "How-To Guide to Comply With SEC Cybersecurity Rules | Kovrr",
+      "published": "2026-12-30T20:58:28+00:00",
+      "posted": "2026-12-31T00:51:57+00:00",
+      "summary": "‍TL;DR‍The SEC's new cybersecurity regulations reflect the growing impact of cyber risks on market stability. Two key changes now required of SEC registrants are Form 8-K, New Item 1.05, for reporting material cyber events, and Form 10-K, New Item 1C,… The post How-To Guide to Comply With SEC...",
+      "image": "https://securityboulevard.com/wp-content/uploads/2026/08/generated-image-2.png"
+    },
+    {
+      "link": "https://securityboulevard.com/2026/12/materiality-issues-in-sec-cybersecurity-disclosures-kovrr-2/",
+      "title": "Materiality Issues in SEC Cybersecurity Disclosures | Kovrr",
+      "published": "2026-12-30T20:58:28+00:00",
+      "posted": "2026-12-31T00:51:57+00:00",
+      "summary": "TL;DR‍The SEC’s July 2023 cyber disclosure rules require public companies to report materially impactful incidents via Form 8-K within four business days, but vague definitions of \"materiality\" have led to inconsistent and often inadequate filings.Many organizations, unsure of what qualifies… The...",
+      "image": "https://securityboulevard.com/wp-content/uploads/2026/08/generated-image-2.png"
+    },
+    {
+      "link": "https://securityboulevard.com/2026/12/sec-disclosure-inconsistencies-amid-snowflake-breach-kovrr-2/",
+      "title": "SEC Disclosure Inconsistencies Amid Snowflake Breach | Kovrr",
+      "published": "2026-12-30T20:58:28+00:00",
+      "posted": "2026-12-31T00:51:57+00:00",
+      "summary": "‍TL;DR‍In early June 2024, Snowflake Inc. reported it was investigating a wide-scale cyber breach. So far, more than 165 customers, including companies such as LendingTree and Live Nation, have been notified that their confidential data has been compromised.Under new cybersecurity… The post SEC...",
+      "image": "https://securityboulevard.com/wp-content/uploads/2026/08/generated-image-2.png"
     }
   ]
 }
