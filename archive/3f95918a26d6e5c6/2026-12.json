@@ -204,6 +204,34 @@
       "published": "2026-12-30T17:34:33+00:00",
       "posted": "2026-12-30T18:59:34+00:00",
       "summary": "The cybersecurity agency added GLPI, Carel boss, Nu.Validator, Movable Type, SonicWall SMA 1000, and Rocket flaws to the KEV catalog. The post CISA Urges Immediate Patching of Seven Exploited Vulnerabilities appeared first on SecurityWeek."
+    },
+    {
+      "link": "https://www.securityweek.com/us-government-names-crypto-algorithms-at-risk-from-ai-discoveries/",
+      "title": "US Government Names Crypto Algorithms at Risk From AI Discoveries",
+      "published": "2026-12-31T08:33:19+00:00",
+      "posted": "2026-12-31T11:54:40+00:00",
+      "summary": "Agencies say DSA, old Diffie-Hellman groups and pairing-based cryptography need immediate attention, with P-256 and Ed25519 next. The post US Government Names Crypto Algorithms at Risk From AI Discoveries appeared first on SecurityWeek."
+    },
+    {
+      "link": "https://www.securityweek.com/zoho-customer-data-exfiltrated-in-social-engineering-attack/",
+      "title": "Zoho Customer Data Exfiltrated in Social Engineering Attack",
+      "published": "2026-12-31T10:11:07+00:00",
+      "posted": "2026-12-31T11:54:40+00:00",
+      "summary": "Hackers compromised two employee accounts and used them to copy customer information from Zoho’s systems. The post Zoho Customer Data Exfiltrated in Social Engineering Attack appeared first on SecurityWeek."
+    },
+    {
+      "link": "https://www.securityweek.com/third-vmware-vcenter-flaw-flagged-as-exploited-in-two-months/",
+      "title": "Third VMware vCenter Flaw Flagged as Exploited in Two Months",
+      "published": "2026-12-31T10:30:44+00:00",
+      "posted": "2026-12-31T11:54:40+00:00",
+      "summary": "CVE-2026-149566 is a high-severity authenticated command injection in sendmail workflow that leads to arbitrary command execution. The post Third VMware vCenter Flaw Flagged as Exploited in Two Months appeared first on SecurityWeek."
+    },
+    {
+      "link": "https://www.securityweek.com/in-other-news-anthropic-foils-cyberattacks-100k-starlink-hack-linux-backdoor/",
+      "title": "In Other News: Anthropic Foils Cyberattacks, $100K Starlink Hack, Linux Backdoor",
+      "published": "2026-12-31T10:47:21+00:00",
+      "posted": "2026-12-31T11:54:40+00:00",
+      "summary": "Other noteworthy stories that might have slipped under the radar: Pentagon unveils new cyber strategy, ZeroTier hacked via suspected zero-day, Google adds cryptanalysis safeguards. The post In Other News: Anthropic Foils Cyberattacks, $100K Starlink Hack, Linux Backdoor appeared first on..."
     }
   ]
 }
