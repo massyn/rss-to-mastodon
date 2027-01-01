@@ -1,0 +1,20 @@
+{
+  "feed_url": "https://www.itnews.com.au/RSS/rss.ashx?type=Category&ID=32",
+  "feed_title": "iTnews - Security",
+  "items": [
+    {
+      "link": "https://www.itnews.com.au/news/chemist-warehouse-finds-breach-of-declined-payments-dataset-631300?utm_source=feed&utm_medium=rss&utm_campaign=iTnews+Security+feed",
+      "title": "Chemist Warehouse finds breach of declined payments dataset",
+      "published": "2027-01-01T06:58:00+00:00",
+      "posted": "2027-01-01T12:07:28+00:00",
+      "summary": "As mycar, Smiggle also joins the hack casualty list."
+    },
+    {
+      "link": "https://www.itnews.com.au/news/nsa-identifies-vulnerablecryptographic-algorithms-631301?utm_source=feed&utm_medium=rss&utm_campaign=iTnews+Security+feed",
+      "title": "NSA identifies vulnerable cryptographic algorithms",
+      "published": "2027-01-01T09:05:00+00:00",
+      "posted": "2027-01-01T12:07:28+00:00",
+      "summary": "After weeks of speculation."
+    }
+  ]
+}
