@@ -1,0 +1,13 @@
+{
+  "feed_url": "https://blog.malwarebytes.com/feed/",
+  "feed_title": "Malwarebytes",
+  "items": [
+    {
+      "link": "https://www.malwarebytes.com/blog/how-to/2027/01/the-30-minute-new-year-security-reset",
+      "title": "The 30-minute New Year security reset",
+      "published": "2027-01-01T12:10:00+00:00",
+      "posted": "2027-01-01T21:56:28+00:00",
+      "summary": "Seven steps you can start in half an hour to help you stay safer online in the new year."
+    }
+  ]
+}

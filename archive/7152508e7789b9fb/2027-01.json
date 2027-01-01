@@ -1,0 +1,13 @@
+{
+  "feed_url": "https://isc.sans.edu/rssfeed.xml",
+  "feed_title": "SANS Internet Storm Center, InfoCON: green",
+  "items": [
+    {
+      "link": "https://isc.sans.edu/diary/rss/33666",
+      "title": "Another site impersonating a legitimate software company to distribute malware, (Fri, Jan 1st)",
+      "published": "2027-01-01T13:20:57+00:00",
+      "posted": "2027-01-01T21:56:28+00:00",
+      "summary": "Introduction\r"
+    }
+  ]
+}

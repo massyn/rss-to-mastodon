@@ -33,6 +33,70 @@
       "posted": "2027-01-01T12:07:28+00:00",
       "summary": "AI risk appetite is the point where a board decides which uses of AI are worth the business benefit, which need tighter controls, and which should not be used at all. Use this checklist when you are planning a new… The post AI risk appetite: how a board decides which uses of AI are acceptable...",
       "image": "https://securityboulevard.com/wp-content/uploads/2027/01/featured_image-21-1024x538.jpg"
+    },
+    {
+      "link": "https://securityboulevard.com/2027/01/mcp-tool-poisoning-how-it-works-and-how-to-stop-it/",
+      "title": "MCP Tool Poisoning: How It Works and How to Stop It",
+      "published": "2027-01-01T14:00:00+00:00",
+      "posted": "2027-01-01T21:56:28+00:00",
+      "summary": "MCP tool poisoning is an attack where a Model Context Protocol server puts hidden instructions in a tool’s name, description or schema, and the model follows them as if the user had written them. You stop it by treating tool… The post MCP Tool Poisoning: How It Works and How to Stop It appeared...",
+      "image": "https://securityboulevard.com/wp-content/uploads/2027/01/mcp-tool-poisoning-1024x538.jpg"
+    },
+    {
+      "link": "https://securityboulevard.com/2027/01/best-of-2026-openai-readies-rollout-of-new-cyber-model-as-industry-shifts-to-defense/",
+      "title": "Best of 2026: OpenAI Readies Rollout of New Cyber Model as Industry Shifts to Defense",
+      "published": "2027-01-01T14:00:00+00:00",
+      "posted": "2027-01-01T21:56:28+00:00",
+      "summary": "Editor’s note: Originally published April 9, 2026, this was one of Security Boulevard’s most-read stories of the year. OpenAI is finalizing a cybersecurity product slated for a restricted release to select partners. The new model, as reported by Axios, could signal growing anxiety among developers...",
+      "image": "https://securityboulevard.com/wp-content/uploads/2018/12/AI-Data-Management.jpg"
+    },
+    {
+      "link": "https://securityboulevard.com/2027/01/daily-ot-security-news-january-01-2027/",
+      "title": "Daily OT Security News: January 01, 2027",
+      "published": "2027-01-01T14:11:03+00:00",
+      "posted": "2027-01-01T21:56:28+00:00",
+      "summary": "Daily OT Security News: January 01, 2027 January 1, 2027 New Year’s Day edition, prepared for 06:00 PST (14:00 UTC). Today’s briefing covers CISA’s addition of the exploited HaloPSA Halo2Shell flaw to its KEV catalog, A2A’s confirmation of customer data… The post Daily OT Security News: January 01,...",
+      "image": "https://securityboulevard.com/wp-content/uploads/2026/08/generated-image-2.png"
+    },
+    {
+      "link": "https://securityboulevard.com/2027/01/countering-ai-with-ai-how-nsfocus-waf-builds-a-new-line-of-defense-against-autonomous-ai-intrusions/",
+      "title": "Countering AI with AI: How NSFOCUS WAF Builds a New Line of Defense Against Autonomous AI Intrusions",
+      "published": "2027-01-01T14:41:00+00:00",
+      "posted": "2027-01-01T21:56:28+00:00",
+      "summary": "Why Are AI-Automated Attacks So Hard to Stop? A login page, a query endpoint, an admin directory, or a long-forgotten page still online—automated tools probe these exposed entry points one by one, much like checking doors to see which have… The post Countering AI with AI: How NSFOCUS WAF Builds a...",
+      "image": "https://securityboulevard.com/wp-content/uploads/2027/01/WAF-1024x1024.png"
+    },
+    {
+      "link": "https://securityboulevard.com/2027/01/containment-playbooks-that-limit-blast-radius-isolating-hosts-accounts-and-segments-in-the-right-order/",
+      "title": "Containment playbooks that limit blast radius: isolating hosts, accounts and segments in the right order",
+      "published": "2027-01-01T14:44:00+00:00",
+      "posted": "2027-01-01T21:56:28+00:00",
+      "summary": "Containment playbooks that limit blast radius work by stopping spread in the right order, starting with the most exposed systems and moving to identity and network controls once you understand scope. The goal is to keep evidence intact, reduce attacker… The post Containment playbooks that limit...",
+      "image": "https://securityboulevard.com/wp-content/uploads/2027/01/featured_image-22-1024x538.jpg"
+    },
+    {
+      "link": "https://securityboulevard.com/2027/01/nist-deprecates-ed25519-how-to-update-your-dkim-keys-in-2027/",
+      "title": "NIST Deprecates Ed25519: How to Update Your DKIM Keys in 2027",
+      "published": "2027-01-01T15:31:52+00:00",
+      "posted": "2027-01-01T21:56:28+00:00",
+      "summary": "Key Takeaways NIST has deprecated Ed25519: Organizations following NIST guidance should stop creating new Ed25519 signatures by December 31, 2027. This change does not automatically affect DKIM verification. Upgrade your keys from 1024 to 2048: 1024-bit keys are easier to… The post NIST Deprecates...",
+      "image": "https://securityboulevard.com/wp-content/uploads/2026/08/generated-image-2.png"
+    },
+    {
+      "link": "https://securityboulevard.com/2027/01/most-read-stories-of-2026/",
+      "title": "Most-Read Stories of 2026",
+      "published": "2027-01-01T16:00:00+00:00",
+      "posted": "2027-01-01T21:56:28+00:00",
+      "summary": "The 20 stories Security Boulevard readers turned to most in 2026, ranked in order. The post Most-Read Stories of 2026 appeared first on Security Boulevard.",
+      "image": "https://securityboulevard.com/wp-content/uploads/2026/12/most-read-stories-2026-featured-1024x576.jpg"
+    },
+    {
+      "link": "https://securityboulevard.com/2027/01/best-of-2026-ai-agents-used-by-railway-breach-systems-of-rival-primcloud/",
+      "title": "Best of 2026: AI Agents Used by Railway Breach Systems of Rival Primcloud",
+      "published": "2027-01-01T18:00:00+00:00",
+      "posted": "2027-01-01T21:56:28+00:00",
+      "summary": "AI agents being run through internal tests by cloud platform provider Railway breached the systems of competitor Primcloud, Railway's CEO apologized, but Primcloud's founder said it was \"done on purpose and scripted.\" The post Best of 2026: AI Agents Used by Railway Breach Systems of Rival...",
+      "image": "https://securityboulevard.com/wp-content/uploads/2026/09/ai_agents_breach_820x320.jpg"
     }
   ]
 }
