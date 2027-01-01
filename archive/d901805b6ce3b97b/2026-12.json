@@ -1101,6 +1101,22 @@
       "posted": "2026-12-31T19:28:31+00:00",
       "summary": "Editor’s note: Originally published February 18, 2026, this was one of Security Boulevard’s most-read stories of the year. The acquisition of Koi Security isn’t just a product play — it’s a declaration that the agentic era has created an entirely new threat surface, and the vendor who governs it...",
       "image": "https://securityboulevard.com/wp-content/uploads/2026/02/770-330-2026-02-18T140659.319.png"
+    },
+    {
+      "link": "https://securityboulevard.com/2026/12/when-a-trusted-software-update-is-the-attack-how-to-limit-the-damage/",
+      "title": "When a Trusted Software Update Is the Attack: How to Limit the Damage",
+      "published": "2026-12-31T20:00:00+00:00",
+      "posted": "2027-01-01T01:10:33+00:00",
+      "summary": "The short answer: We teach everyone to install updates, and that advice still stands. But criminals now break into the companies that deliver updates and send their own code through that trusted channel. You can’t inspect every update yourself. You… The post When a Trusted Software Update Is the...",
+      "image": "https://securityboulevard.com/wp-content/uploads/2026/12/trusted-software-update-attack-card-1024x538.webp"
+    },
+    {
+      "link": "https://securityboulevard.com/2026/12/the-incident-crisis-hurricane-made-landfall/",
+      "title": "The Incident Crisis Hurricane Made Landfall",
+      "published": "2026-12-31T21:39:38+00:00",
+      "posted": "2027-01-01T01:10:34+00:00",
+      "summary": "In June, we warned of an incident crisis. By October, it was here. The Economist counted more than 1,500 reported cyberattacks in November, 64% more than in “Black October” and seven times the number a year earlier. Marsh, the world’s… The post The Incident Crisis Hurricane Made Landfall appeared...",
+      "image": "https://securityboulevard.com/wp-content/uploads/2026/12/BreachRx-Hurricane-Incident-Wait-Times-1024x576.png"
     }
   ]
 }
