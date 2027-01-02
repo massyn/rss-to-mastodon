@@ -1,0 +1,13 @@
+{
+  "feed_url": "https://techcrunch.com/category/security/feed/",
+  "feed_title": "Security News | TechCrunch",
+  "items": [
+    {
+      "link": "https://techcrunch.com/2027/01/02/a-bad-week-for-anthropic-and-privacy/",
+      "title": "A bad week for Anthropic and privacy",
+      "published": "2027-01-02T18:12:30+00:00",
+      "posted": "2027-01-02T20:28:29+00:00",
+      "summary": "Oops."
+    }
+  ]
+}

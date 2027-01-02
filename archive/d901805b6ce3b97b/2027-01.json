@@ -121,6 +121,30 @@
       "posted": "2027-01-02T15:01:24+00:00",
       "summary": "There may be many elements of an organization’s security posture in place, but significant security weaknesses still exist. Lack of or inadequate access controls, along with other deficient security practices, can leave an organization vulnerable to attack. More needs to… The post NIST Framework...",
       "image": "https://securityboulevard.com/wp-content/uploads/2027/01/Web-2.0-Dec20.-NIST-Framework-Assessment_-How-to-Identify-Cybersecurity-Gaps-1024x529.jpg"
+    },
+    {
+      "link": "https://securityboulevard.com/2027/01/dagster-pypi-compromise-16-packages-published-with-a-credential-stealer/",
+      "title": "Dagster PyPI compromise: 16 packages published with a credential stealer",
+      "published": "2027-01-02T15:43:47+00:00",
+      "posted": "2027-01-02T20:28:29+00:00",
+      "summary": "On January 2, 2027, between 14:11 and 14:13 UTC, 16 official Dagster packages on PyPI got a release that steals credentials. Cycode’s malware detection raised its first alert, for dagster-pipes, at 14:13 UTC. A public report was opened on Dagster’s… The post Dagster PyPI compromise: 16 packages...",
+      "image": "https://securityboulevard.com/wp-content/uploads/2027/01/dagster-blog-cover-1024x576.png"
+    },
+    {
+      "link": "https://securityboulevard.com/2027/01/trellix-hx-cve-2026-13403-and-two-related-flaws-when-the-security-console-is-the-way-in/",
+      "title": "Trellix HX CVE-2026-13403 and Two Related Flaws: When the Security Console Is the Way In",
+      "published": "2027-01-02T17:20:15+00:00",
+      "posted": "2027-01-02T20:28:29+00:00",
+      "summary": "Summary Trellix has patched three critical, unauthenticated flaws in its HX endpoint-security appliances after confirming zero-day exploitation against a small number of customers on December 5, 2026. The lead flaw, CVE-2026-13403 (CVSS 4.0: 10.0), is a server-side request forgery in… The post...",
+      "image": "https://securityboulevard.com/wp-content/uploads/2027/01/Security-advisory-banner-for-Trellix-HX-vulnerability-CVE-2026-13403-1024x640.png"
+    },
+    {
+      "link": "https://securityboulevard.com/2027/01/saturday-security-2027-kickoff-whos-liable-when-your-ai-agent-goes-rogue/",
+      "title": "Saturday Security 2027 Kickoff: Who’s Liable When Your AI Agent Goes Rogue?",
+      "published": "2027-01-02T17:34:12+00:00",
+      "posted": "2027-01-02T20:28:29+00:00",
+      "summary": "As we kick off Saturday Security Stories for 2027, it’s a reminder that while AI agents are supposed to make our lives easier, the question is: who’s responsible when they make a mistake or misbehave and cause a security threat?… The post Saturday Security 2027 Kickoff: Who’s Liable When Your AI...",
+      "image": "https://securityboulevard.com/wp-content/uploads/2026/08/generated-image-2.png"
     }
   ]
 }

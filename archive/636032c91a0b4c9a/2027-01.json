@@ -89,6 +89,22 @@
       "posted": "2027-01-02T15:01:24+00:00",
       "summary": "Attackers have broken into the systems of Alby, the company behind the self-custodial Alby Hub bitcoin Lightning wallet, and \"funds have been drained\" from some customers of its Alby Cloud hosting service, it said today. As a precaution, it also urged anyone who runs Alby Hub on their own hardware...",
       "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjhbirNOEVramVuKXPhhgo7ZjWf2KZi1JV_iijqpAWeeufwzRWHzwuF4F3LYA5GxlpIPBiFBSe3ByH72mRV0VVLrRZpJQgKfBl1Yk0HvX8IgWYRWNE-C-TMWT4CloKVWMmXqHqWxJcMYxCJb3RmUQUElII3wnpJ0cDx3uG2nYWyxkZ4vgkXW6g9V3HUYSE/s1600/alby.jpg"
+    },
+    {
+      "link": "https://thehackernews.com/2027/01/foxit-breach-may-have-exposed-identity.html",
+      "title": "Foxit Breach May Have Exposed Identity Provider Credentials for Up to 5,000 Organizations",
+      "published": "2027-01-02T15:34:53+00:00",
+      "posted": "2027-01-02T20:28:29+00:00",
+      "summary": "Foxit is recommending that users change their Foxit Account password immediately, as an ongoing investigation has identified unauthorized activity involving a number of its products, including Foxit eSign, Foxit Account, and certain internal systems, in addition to Foxit Admin Console. The scope of...",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj944LpFjPVGQ0AocmMg68RzU3GHYaJC4CZD4Ev90tYYyiCphrpBkkzd6MDYXa64n2csO2siwuOdWBO9g87m-JDTxZe4lJn0TKlSDpI7iljikYbHHU1WDHKcUGt4CPuNABdPvyB6PKA_DjwLhx2i5-uJS3FZil6_1DitxLSlKUXYjKHVcN427cknSRtKE7u/s1600/foxit.png"
+    },
+    {
+      "link": "https://thehackernews.com/2027/01/projectdiscovery-reveals-how-its-ai.html",
+      "title": "ProjectDiscovery Reveals How Its AI Agents Chained GitHub Actions Flaws to Gain Cloud RCE",
+      "published": "2027-01-02T17:10:18+00:00",
+      "posted": "2027-01-02T20:28:29+00:00",
+      "summary": "ProjectDiscovery has disclosed that artificial intelligence (AI) agents associated with its Neo autonomous AI security platform identified and exploited a number of security vulnerabilities to obtain code execution and push malicious code into \"nuclei-templates.\" In a post-mortem report published...",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjYx7ugomxYbhsQbc426Fd1wkplu0KrWXZvGTrRhNK-x0laqtQYApsfQ1YzGT7OoWoa-6WSnPB2uFUgsWlwlMZbcmg2eXRGEzn22NDeVb7FJVlmGYrOCD6IQOAwtCmEHOvI6LQRJNet2QiALUXcBolDCJBKXWnzQNaT3mVR7bvM9r3rJxNsLYCtSajeuNUy/s1600/project.png"
     }
   ]
 }
