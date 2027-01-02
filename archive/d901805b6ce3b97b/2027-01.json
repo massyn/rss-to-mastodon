@@ -97,6 +97,30 @@
       "posted": "2027-01-01T21:56:28+00:00",
       "summary": "AI agents being run through internal tests by cloud platform provider Railway breached the systems of competitor Primcloud, Railway's CEO apologized, but Primcloud's founder said it was \"done on purpose and scripted.\" The post Best of 2026: AI Agents Used by Railway Breach Systems of Rival...",
       "image": "https://securityboulevard.com/wp-content/uploads/2026/09/ai_agents_breach_820x320.jpg"
+    },
+    {
+      "link": "https://securityboulevard.com/2027/01/what-a-hipaa-risk-analysis-must-show-and-why-many-fall-short/",
+      "title": "What a HIPAA Risk Analysis Must Show, and Why Many Fall Short",
+      "published": "2027-01-02T08:03:38+00:00",
+      "posted": "2027-01-02T15:01:24+00:00",
+      "summary": "The short answer: The HIPAA Security Rule requires every covered entity and business associate to conduct an accurate and thorough assessment of the risks to the confidentiality, integrity and availability of all the electronic protected health information (ePHI) it holds,… The post What a HIPAA...",
+      "image": "https://securityboulevard.com/wp-content/uploads/2027/01/hipaa-risk-analysis-what-it-must-show-card-1024x538.webp"
+    },
+    {
+      "link": "https://securityboulevard.com/2027/01/sensitivity-labels-and-dlp-for-microsoft-365-copilot-a-configuration-walkthrough/",
+      "title": "Sensitivity labels and DLP for Microsoft 365 Copilot: a configuration walkthrough",
+      "published": "2027-01-02T08:49:00+00:00",
+      "posted": "2027-01-02T15:01:24+00:00",
+      "summary": "Sensitivity labels and DLP for Microsoft 365 Copilot work best when they are designed as one control set, not as separate projects. In Northbridge Legal Services, a fictional 84-person UK firm, the aim is simple: keep Copilot useful for fee… The post Sensitivity labels and DLP for Microsoft 365...",
+      "image": "https://securityboulevard.com/wp-content/uploads/2027/01/featured_image-23-1024x538.jpg"
+    },
+    {
+      "link": "https://securityboulevard.com/2027/01/nist-framework-assessment-how-to-identify-cybersecurity-gaps/",
+      "title": "NIST Framework Assessment: How to Identify Cybersecurity Gaps",
+      "published": "2027-01-02T10:55:59+00:00",
+      "posted": "2027-01-02T15:01:24+00:00",
+      "summary": "There may be many elements of an organization’s security posture in place, but significant security weaknesses still exist. Lack of or inadequate access controls, along with other deficient security practices, can leave an organization vulnerable to attack. More needs to… The post NIST Framework...",
+      "image": "https://securityboulevard.com/wp-content/uploads/2027/01/Web-2.0-Dec20.-NIST-Framework-Assessment_-How-to-Identify-Cybersecurity-Gaps-1024x529.jpg"
     }
   ]
 }
